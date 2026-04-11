@@ -31,21 +31,15 @@ describe("NavItem", () => {
     expect(mockPush).toHaveBeenCalledWith("/");
   });
 
-  it("renders with active styling", () => {
+  it("marks the active button with aria-current", () => {
     render(<NavItem route={route} isActive={true} />);
-    const button = screen.getByText("Home");
-    expect(button).toHaveStyle({
-      backgroundColor: "var(--btn-hover-bg)",
-      color: "var(--btn-hover-text)",
-    });
+    const button = screen.getByRole("button", { name: "Home" });
+    expect(button).toHaveAttribute("aria-current", "page");
   });
 
-  it("renders with inactive styling", () => {
+  it("does not set aria-current when inactive", () => {
     render(<NavItem route={route} isActive={false} />);
-    const button = screen.getByText("Home");
-    expect(button).toHaveStyle({
-      backgroundColor: "var(--btn-bg)",
-      color: "var(--btn-text)",
-    });
+    const button = screen.getByRole("button", { name: "Home" });
+    expect(button).not.toHaveAttribute("aria-current");
   });
 });

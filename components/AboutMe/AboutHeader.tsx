@@ -8,11 +8,11 @@ export default function AboutHeader() {
 
   return (
     <motion.h2
-      initial={{ opacity: 0, y: -20 }}
+      initial={{ opacity: 0, y: -10 }}
       whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6 }}
+      transition={{ duration: 0.5 }}
       viewport={{ once: true }}
-      className="text-4xl font-bold mb-2 text-center text-gradient-animated"
+      className="display text-4xl md:text-5xl mb-2 text-center text-balance"
     >
       {t("title")}
     </motion.h2>

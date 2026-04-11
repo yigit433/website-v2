@@ -5,23 +5,14 @@ import { motion } from 'framer-motion';
 export default function NameBadge() {
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.9, y: -10 }}
+      initial={{ opacity: 0, scale: 0.96, y: -4 }}
       whileInView={{ opacity: 1, scale: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.45 }}
       viewport={{ once: true }}
-      className="flex justify-center mb-4 mt-4"
+      className="flex justify-center mb-6 mt-3"
     >
-      <div
-        className="px-4 py-2 rounded-full text-sm font-bold shadow-md"
-        style={{
-          backgroundColor: 'rgba(255, 255, 255, 0.1)',
-          backdropFilter: 'blur(10px)',
-          WebkitBackdropFilter: 'blur(10px)',
-          color: 'var(--btn-text)',
-          boxShadow: '0 4px 10px rgba(0, 0, 0, 0.25)',
-          border: '1px solid rgba(255, 255, 255, 0.3)',
-        }}
-      >
+      <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium tracking-wide text-[color:var(--muted-foreground)] border border-[color:var(--card-border)] bg-[color:var(--card-bg)] backdrop-blur-md">
+        <span className="w-1.5 h-1.5 rounded-full bg-[color:var(--accent)]" />
         Yiğit Efe Avcı
       </div>
     </motion.div>

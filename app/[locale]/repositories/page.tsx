@@ -36,35 +36,37 @@ export default function RepositoriesPage() {
 
     if (error || !Array.isArray(data)) {
         return (
-            <section className="py-32 px-4 max-w-6xl mx-auto text-center">
+            <section className="py-32 px-6 max-w-md mx-auto text-center">
                 <motion.div
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="text-xl font-semibold text-red-500"
+                    className="card p-8"
                 >
-                    {t("error")}
+                    <p className="display text-lg mb-1 text-[color:var(--foreground)]">
+                        {t("error")}
+                    </p>
                 </motion.div>
             </section>
         );
     }
 
     return (
-        <section className="py-16 px-4 max-w-6xl mx-auto">
+        <section className="py-16 px-6 max-w-6xl mx-auto">
             <motion.h2
-                initial={{ opacity: 0, y: -20 }}
+                initial={{ opacity: 0, y: -10 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6 }}
+                transition={{ duration: 0.5 }}
                 viewport={{ once: true }}
-                className="text-4xl font-bold mb-12 text-center text-gradient-animated"
+                className="display text-4xl md:text-5xl mb-10 text-balance"
             >
                 {t("title")}
             </motion.h2>
 
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-2 gap-5">
                 {data.filter((repo: GitHubRepo) => !["bolt.new", "yigit433"].includes(repo.name)).sort(
                     (a: GitHubRepo, b: GitHubRepo) => new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime()
-                ).map((repo: GitHubRepo) => {
+                ).map((repo: GitHubRepo, idx: number) => {
                     const isPortfolio = repo.name === "website-v2";
                     const isOldPortfolio = repo.name === "website";
                     const isArchived = repo.archived;
@@ -75,41 +77,49 @@ export default function RepositoriesPage() {
                             href={repo.html_url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            initial={{ opacity: 0, y: 20 }}
-                            whileHover={{ scale: isPortfolio ? 1.05 : 1.02 }}
+                            initial={{ opacity: 0, y: 16 }}
+                            whileHover={{ y: -3 }}
                             whileInView={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.3 }}
-                            viewport={{ once: true }}
-                            className={`relative p-5 rounded-xl transition duration-300 shadow-md hover:shadow-lg flex flex-col justify-between
-                ${isPortfolio ? "border-2 border-yellow-400/40" : ""}
-                ${isOldPortfolio ? "opacity-60 hover:opacity-80 border border-gray-400/30" : ""}
-                ${isArchived ? "opacity-40 hover:opacity-100 border border-red-300/30 transition-opacity duration-300" : ""}
-                bg-[color:var(--card-bg)] text-[color:var(--foreground)]`}
+                            transition={{ duration: 0.35, delay: idx * 0.03 }}
+                            viewport={{ once: true, margin: "-40px" }}
+                            className={`card card-hover group relative p-6 flex flex-col justify-between gap-4 ${
+                                isPortfolio ? "ring-1 ring-[color:var(--accent-ring)]" : ""
+                            } ${isOldPortfolio ? "opacity-70 hover:opacity-100" : ""} ${
+                                isArchived ? "opacity-50 hover:opacity-100" : ""
+                            }`}
                         >
                             {isPortfolio && (
-                                <div className="absolute top-3 right-3 bg-yellow-300 text-black text-[10px] font-bold px-2 py-1 rounded-full uppercase shadow-sm">
+                                <span className="absolute top-4 right-4 text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-md bg-[color:var(--accent-soft)] text-[color:var(--accent)] border border-[color:var(--accent-ring)]">
                                     {t("portfolio")}
-                                </div>
+                                </span>
                             )}
                             {isOldPortfolio && (
-                                <div className="absolute top-3 right-3 bg-gray-400 text-white text-[10px] font-semibold px-2 py-1 rounded-full uppercase shadow-sm">
+                                <span className="absolute top-4 right-4 text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-md bg-[color:var(--card-bg)] text-[color:var(--muted-foreground)] border border-[color:var(--card-border)]">
                                     {t("oldVersion")}
-                                </div>
+                                </span>
                             )}
                             {isArchived && (
-                                <div className="absolute top-3 left-3 bg-red-400 text-white text-[10px] font-semibold px-2 py-1 rounded-full uppercase shadow-sm">
+                                <span className="absolute top-4 left-4 text-[10px] font-medium uppercase tracking-wider px-2 py-0.5 rounded-md bg-[color:var(--card-bg)] text-[color:var(--muted-foreground)] border border-[color:var(--card-border)]">
                                     {t("archived")}
-                                </div>
+                                </span>
                             )}
 
                             <div>
-                                <h3 className="text-lg font-semibold mb-1">{repo.name}</h3>
-                                <p className="text-sm opacity-80 mb-3">{repo.description || t("noDescription")}</p>
+                                <h3 className="display text-lg mb-1.5 group-hover:text-[color:var(--accent)] transition-colors">
+                                    {repo.name}
+                                </h3>
+                                <p className="text-sm text-[color:var(--muted-foreground)] text-pretty leading-relaxed">
+                                    {repo.description || t("noDescription")}
+                                </p>
                             </div>
 
-                            <div className="flex justify-between items-center text-xs font-medium">
-                                <span className="opacity-70">{repo.language || t("unknown")}</span>
-                                <span className="opacity-70">⭐ {repo.stargazers_count}</span>
+                            <div className="flex justify-between items-center text-xs font-medium tabular pt-3 border-t border-[color:var(--card-border)]">
+                                <span className="text-[color:var(--muted-foreground)]">
+                                    {repo.language || t("unknown")}
+                                </span>
+                                <span className="text-[color:var(--muted-foreground)]">
+                                    ★ {repo.stargazers_count}
+                                </span>
                             </div>
                         </motion.a>
                     );

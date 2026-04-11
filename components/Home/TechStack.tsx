@@ -24,16 +24,20 @@ export const TechStackHorizontal = () => {
   const tTech = useTranslations("TechStack");
 
   return (
-    <motion.div
-      className="flex flex-col items-center gap-4 mt-16"
+    <motion.section
+      className="flex flex-col items-center gap-3 mt-24 px-6 max-w-6xl w-full"
       initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}>
-      <h2 className="text-2xl font-bold px-2">{tHome("techStackTitle")}</h2>
-      <p className="text-muted-foreground text-sm min-[360px]:text-lg text-center max-w-lg">
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-80px" }}
+      transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+    >
+      <h2 className="display text-2xl md:text-3xl text-balance">
+        {tHome("techStackTitle")}
+      </h2>
+      <p className="text-[color:var(--muted-foreground)] text-sm md:text-base text-center max-w-lg text-pretty">
         {tHome("techStackDescription")}
       </p>
-      <div className="relative w-full max-w-6xl px-4">
+      <div className="relative w-full mt-6">
         <div
           className="
             grid
@@ -43,17 +47,17 @@ export const TechStackHorizontal = () => {
             max-[940px]:grid-cols-3
             md:grid-cols-4
             xl:grid-cols-6
-            gap-4 py-4"
+            gap-3"
         >
-          {techStackItems.map((tech) => (
+          {techStackItems.map((tech, i) => (
             <motion.div
               key={tech.name}
-              whileHover={{
-                scale: 1.08,
-              }}
-              transition={{ duration: 0.3, ease: "easeInOut" }}
-              style={{ backgroundColor: "var(--card-bg)" }}
-              className="relative group flex flex-col items-center justify-center text-center w-[130px] h-[130px] px-4 py-4 rounded-2xl border border-transparent backdrop-blur-sm transition-all duration-300 hover:bg-background/60 hover:shadow-[0_0_14px_rgba(0,255,160,0.25)] hover:border-cyan-400 hover:backdrop-blur-md will-change-transform will-change-filter"
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.35, delay: i * 0.03 }}
+              whileHover={{ y: -3 }}
+              className="card card-hover relative group flex flex-col items-center justify-center text-center w-[130px] h-[130px] p-4"
             >
               <Image
                 src={tech.icon}
@@ -62,18 +66,18 @@ export const TechStackHorizontal = () => {
                 height={40}
                 className="mb-2 w-10 h-10"
               />
-              <p className="text-sm font-semibold text-foreground">
+              <p className="text-xs font-medium text-[color:var(--foreground)]">
                 {tech.name}
               </p>
 
               {/* Tooltip */}
-              <div className="absolute bottom-full mb-2 w-40 px-2 py-1 text-xs text-center bg-muted/80 backdrop-blur-sm text-foreground rounded opacity-0 group-hover:opacity-100 transition pointer-events-none z-50">
+              <div className="absolute bottom-full mb-2 w-40 px-2.5 py-1.5 text-[11px] text-center rounded-md bg-[color:var(--color-nightblue-dark)] text-[color:var(--color-icewhite)] shadow-[var(--shadow-md)] opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-50">
                 {tTech(tech.key)}
               </div>
             </motion.div>
           ))}
         </div>
       </div>
-    </motion.div>
+    </motion.section>
   );
 };

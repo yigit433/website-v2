@@ -9,10 +9,11 @@ type Props = {
 };
 
 const DesktopMenu = ({ routes, currentPath, router }: Props) => (
-  <ul className="max-[940px]:hidden block flex items-center gap-4">
+  <ul className="max-[940px]:hidden flex items-center gap-1">
     {routes.map((route, i) => (
       <NavItem key={i} route={route} isActive={currentPath === route.to} router={router} />
     ))}
+    <li className="mx-2 h-5 w-px bg-[color:var(--card-border)]" aria-hidden="true" />
     <LocaleSwitcher />
     <ThemeButton />
   </ul>

@@ -23,7 +23,7 @@ describe("DetailList", () => {
 
   it("renders 5 detail items", () => {
     const { container } = render(<DetailList />);
-    const items = container.querySelectorAll(".rounded-xl");
+    const items = container.querySelectorAll(".card");
     expect(items.length).toBe(5);
   });
 });

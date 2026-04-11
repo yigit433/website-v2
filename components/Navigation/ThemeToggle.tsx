@@ -22,35 +22,33 @@ const ThemeToggle = () => {
   if (!mounted) {
     return (
       <div
-        className="w-10 h-10 rounded-full bg-[var(--btn-bg)] shadow-md animate-pulse flex items-center justify-center"
+        className="w-9 h-9 rounded-lg border border-[color:var(--card-border)] bg-[color:var(--card-bg)] animate-pulse"
         aria-hidden="true"
-      >
-        <div className="w-4 h-4 rounded-full bg-gray-400/50 dark:bg-zinc-500/50" />
-      </div>
+      />
     );
   }
 
   return (
     <button
       onClick={toggleTheme}
-      className="relative w-10 h-10 flex items-center justify-center rounded-full bg-muted hover:scale-105 transition-transform shadow-md"
+      className="relative w-9 h-9 flex items-center justify-center rounded-lg border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)] hover:bg-[color:var(--accent-soft)] transition-colors"
       aria-label={t("label")}
     >
       <AnimatePresence mode="wait" initial={false}>
-        <motion.div
+        <motion.span
           key={theme}
-          initial={{ rotate: -90, scale: 0, opacity: 0 }}
+          initial={{ rotate: -90, scale: 0.6, opacity: 0 }}
           animate={{ rotate: 0, scale: 1, opacity: 1 }}
-          exit={{ rotate: 90, scale: 0, opacity: 0 }}
-          transition={{ type: "spring", stiffness: 700, damping: 20 }}
+          exit={{ rotate: 90, scale: 0.6, opacity: 0 }}
+          transition={{ type: "spring", stiffness: 500, damping: 22 }}
           className="absolute"
         >
           {theme === "dark" ? (
-            <Moon className="w-5 h-5 text-purple-300 drop-shadow-md" />
+            <Moon className="w-[18px] h-[18px]" strokeWidth={1.75} />
           ) : (
-            <Sun className="w-5 h-5 text-orange-500 drop-shadow" />
+            <Sun className="w-[18px] h-[18px]" strokeWidth={1.75} />
           )}
-        </motion.div>
+        </motion.span>
       </AnimatePresence>
     </button>
   );

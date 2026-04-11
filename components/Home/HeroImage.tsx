@@ -52,8 +52,8 @@ export default function HeroImage() {
   return (
     <div
       id="hero-avatar"
-      className={`relative h-52 w-52 rounded-lg bg-gray-600 ${
-        finalImageUrl ? "" : "animate-pulse"
+      className={`relative h-56 w-56 md:h-64 md:w-64 rounded-2xl overflow-hidden ring-1 ring-[color:var(--card-border)] shadow-[var(--shadow-lg)] ${
+        finalImageUrl ? "" : "animate-pulse bg-[color:var(--card-bg)]"
       }`}
     >
       {finalImageUrl && (
@@ -61,7 +61,9 @@ export default function HeroImage() {
           src={finalImageUrl}
           alt="Profile Picture"
           fill
-          className="rounded-lg object-cover"
+          className="object-cover"
+          sizes="(min-width: 768px) 256px, 224px"
+          priority
         />
       )}
     </div>

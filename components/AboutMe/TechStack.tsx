@@ -34,35 +34,39 @@ export default function TechStack() {
   return (
     <>
       <motion.h3
-        initial={{ opacity: 0 }}
-        whileInView={{ opacity: 1 }}
-        transition={{ delay: 0.1, duration: 0.6 }}
+        initial={{ opacity: 0, y: -6 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.05, duration: 0.45 }}
         viewport={{ once: true }}
-        className="text-2xl font-bold mb-6 text-center text-gradient-animated"
+        className="display text-2xl md:text-3xl mb-8 text-center text-balance"
       >
         {tAbout("techStackTitle")}
       </motion.h3>
 
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 mb-16">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 mb-16">
         {techStackItems.map((tech, index) => (
           <motion.div
             key={index}
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: index * 0.05 }}
-            viewport={{ once: true }}
-            className="flex flex-col items-center p-4 rounded-xl shadow-md hover:shadow-lg transition duration-300 text-center"
-            style={{ backgroundColor: 'var(--card-bg)', color: 'var(--foreground)' }}
+            transition={{ duration: 0.35, delay: index * 0.035 }}
+            viewport={{ once: true, margin: "-40px" }}
+            whileHover={{ y: -2 }}
+            className="card card-hover flex flex-col items-center p-5 text-center"
           >
             <Image
               src={tech.icon}
-              alt={tech.name}
-              width={40}
-              height={40}
-              className="mb-2 w-10 h-10"
+              alt=""
+              width={36}
+              height={36}
+              className="mb-2.5 w-9 h-9"
             />
-            <h4 className="font-semibold">{tech.name}</h4>
-            <p className="text-sm opacity-70 mt-1">{t(tech.key)}</p>
+            <h4 className="text-sm font-medium text-[color:var(--foreground)]">
+              {tech.name}
+            </h4>
+            <p className="text-xs text-[color:var(--muted-foreground)] mt-1 text-pretty leading-snug">
+              {t(tech.key)}
+            </p>
           </motion.div>
         ))}
       </div>

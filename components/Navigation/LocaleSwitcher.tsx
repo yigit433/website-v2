@@ -36,18 +36,16 @@ export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean })
 
   if (mobile) {
     return (
-      <div className="flex items-center gap-1">
+      <div className="flex items-center gap-1.5">
         {routing.locales.map((loc) => (
           <button
             key={loc}
             onClick={() => handleChange(loc)}
-            className={`px-2 py-1 text-xs font-bold rounded transition-opacity ${
-              locale === loc ? "opacity-100" : "opacity-50 hover:opacity-75"
+            className={`px-2.5 py-1.5 text-xs font-medium rounded-md border transition-colors ${
+              locale === loc
+                ? "border-[color:var(--accent-ring)] bg-[color:var(--accent-soft)] text-[color:var(--foreground)]"
+                : "border-[color:var(--card-border)] text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)]"
             }`}
-            style={{
-              backgroundColor: locale === loc ? "var(--btn-hover-bg)" : "var(--btn-bg)",
-              color: locale === loc ? "var(--btn-hover-text)" : "var(--btn-text)",
-            }}
           >
             <span className="mr-1">{localeData[loc].flag}</span>
             {localeData[loc].label}
@@ -61,16 +59,12 @@ export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean })
     <div ref={ref} className="relative">
       <button
         onClick={() => setOpen((prev) => !prev)}
-        className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-sm font-medium transition-all duration-200 hover:opacity-80"
-        style={{
-          backgroundColor: "var(--btn-bg)",
-          color: "var(--btn-text)",
-        }}
+        className="flex items-center gap-1.5 h-9 px-2.5 rounded-lg text-xs font-medium border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)] hover:bg-[color:var(--accent-soft)] transition-colors"
       >
-        <span className="text-base leading-none">{localeData[locale].flag}</span>
+        <span className="text-sm leading-none">{localeData[locale].flag}</span>
         <span>{localeData[locale].label}</span>
         <svg
-          className={`w-3 h-3 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`w-3 h-3 opacity-60 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
           fill="none"
           stroke="currentColor"
           strokeWidth="2.5"
@@ -81,25 +75,18 @@ export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean })
       </button>
 
       {open && (
-        <div
-          className="absolute right-0 mt-2 w-36 rounded-xl shadow-lg border border-white/10 backdrop-blur-xl overflow-hidden z-50"
-          style={{ backgroundColor: "var(--card-bg)" }}
-        >
+        <div className="absolute right-0 mt-2 w-36 rounded-xl overflow-hidden z-50 border border-[color:var(--card-border)] bg-[color:var(--card-bg)] backdrop-blur-xl shadow-[var(--shadow-lg)]">
           {routing.locales.map((loc) => (
             <button
               key={loc}
               onClick={() => handleChange(loc)}
-              className={`w-full flex items-center gap-2.5 px-3 py-2.5 text-sm transition-colors duration-150 ${
+              className={`w-full flex items-center gap-2.5 px-3 py-2.5 text-sm transition-colors ${
                 locale === loc
-                  ? "font-semibold opacity-100"
-                  : "opacity-70 hover:opacity-100"
+                  ? "font-medium text-[color:var(--foreground)] bg-[color:var(--accent-soft)]"
+                  : "text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] hover:bg-[color:var(--accent-soft)]"
               }`}
-              style={{
-                backgroundColor: locale === loc ? "var(--btn-hover-bg)" : "transparent",
-                color: locale === loc ? "var(--btn-hover-text)" : "var(--foreground)",
-              }}
             >
-              <span className="text-lg leading-none">{localeData[loc].flag}</span>
+              <span className="text-base leading-none">{localeData[loc].flag}</span>
               <span>{localeData[loc].label}</span>
             </button>
           ))}

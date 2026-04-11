@@ -6,20 +6,21 @@ import { Mail } from 'lucide-react';
 export default function ContactCard() {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.45 }}
       viewport={{ once: true }}
-      className="flex justify-center mb-10"
+      className="flex justify-center mb-12"
     >
-      <motion.div
-        whileHover={{ scale: 1.05, boxShadow: '0px 10px 20px rgba(0, 0, 0, 0.2)' }}
-        className="flex items-center gap-3 px-6 py-4 rounded-xl shadow-md transition duration-300"
-        style={{ backgroundColor: 'var(--card-bg)', color: 'var(--foreground)' }}
+      <motion.a
+        href="mailto:yigit433.devs@gmail.com"
+        whileHover={{ y: -2 }}
+        whileTap={{ scale: 0.98 }}
+        className="card card-hover inline-flex items-center gap-3 px-5 py-3"
       >
-        <Mail className="w-6 h-6" />
-        <span className="text-sm font-semibold">yigit433.devs@gmail.com</span>
-      </motion.div>
+        <Mail className="w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={1.75} />
+        <span className="text-sm font-medium tabular">yigit433.devs@gmail.com</span>
+      </motion.a>
     </motion.div>
   );
 }

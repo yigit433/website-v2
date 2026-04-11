@@ -24,8 +24,11 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 w-full z-50 backdrop-blur-xl shadow-md px-6 py-3 lg:px-8 flex justify-between items-center">
-      <h1 className="text-2xl font-bold text-yigit433-nightblue-light">
+    <nav
+      className="fixed top-0 left-0 w-full z-50 px-6 lg:px-10 py-3.5 flex justify-between items-center backdrop-blur-xl border-b border-[color:var(--card-border)]"
+      style={{ backgroundColor: "color-mix(in srgb, var(--background) 70%, transparent)" }}
+    >
+      <h1 className="display text-xl md:text-[1.35rem] tracking-tight text-[color:var(--color-nightblue-light)] dark:text-[color:var(--color-babyblue)]">
         {Config.siteName}
       </h1>
 
