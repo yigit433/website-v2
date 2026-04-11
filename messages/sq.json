@@ -12,12 +12,17 @@
     },
     "projects": {
       "suffix": "Projekt – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Kontakt – Yiğit Efe Avcı",
+      "description": "Le të ndërtojmë diçka së bashku. Dërgo një mesazh, kopjo emailin tim ose më gjej në rrjetet sociale."
     }
   },
   "Navigation": {
     "home": "Ballina",
     "projects": "Projektet",
-    "aboutMe": "Rreth Meje"
+    "aboutMe": "Rreth Meje",
+    "contact": "Kontakti"
   },
   "Home": {
     "selfTaught": "Vetëmësuar",
@@ -121,6 +126,34 @@
       "codeshareMilestone1": "Zhvillimi i platformës filloi",
       "codeshareMilestone2": "Publikimi publik me veçoritë e ndarjes së kodit"
     }
+  },
+  "Contact": {
+    "availability": "I disponueshëm për projekte të reja",
+    "title": "Le të ndërtojmë diçka së bashku",
+    "subtitle": "Ke një projekt në mendje, një ide interesante për të eksploruar, apo thjesht dëshiron të thuash përshëndetje? Shkruaj një rresht — i lexoj të gjitha mesazhet dhe zakonisht përgjigjem brenda një dite.",
+    "formAriaLabel": "Formulari i kontaktit",
+    "fields": {
+      "name": "Emri",
+      "email": "Email",
+      "message": "Mesazhi"
+    },
+    "placeholders": {
+      "name": "Emri yt",
+      "email": "ti@shembull.com",
+      "message": "Më trego për idenë ose projektin tënd..."
+    },
+    "errors": {
+      "name": "Ju lutem shkruaj emrin tënd.",
+      "email": "Ju lutem shkruaj një adresë emaili të vlefshme.",
+      "message": "Mesazhi duhet të ketë të paktën 10 karaktere."
+    },
+    "submit": "Dërgo mesazhin",
+    "submitted": "Po hapet klienti yt i postës",
+    "disclaimer": "Kur shtyp Dërgo, klienti yt i parazgjedhur i postës hapet me mesazhin tashmë të plotësuar.",
+    "mailSubject": "Mesazh i ri nga {name} përmes portfolit",
+    "copyEmail": "Kopjo emailin në clipboard",
+    "copied": "U kopjua në clipboard",
+    "socialTitle": "Ose më gjej në"
   },
   "NotFound": {
     "title": "404",

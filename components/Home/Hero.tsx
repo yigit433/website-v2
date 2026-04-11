@@ -55,13 +55,10 @@ export default function Hero() {
                         {tHome("viewProjects")}
                         <ArrowRight className="w-4 h-4" strokeWidth={2} />
                     </Link>
-                    <a
-                        href={`mailto:${Config.personal.email}`}
-                        className="btn"
-                    >
+                    <Link href="/contact" className="btn">
                         <Mail className="w-4 h-4" strokeWidth={1.75} />
                         {tHome("getInTouch")}
-                    </a>
+                    </Link>
                 </div>
             </div>
             <HeroImage />

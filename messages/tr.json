@@ -12,12 +12,17 @@
     },
     "projects": {
       "suffix": "Proje – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "İletişim – Yiğit Efe Avcı",
+      "description": "Birlikte bir şeyler inşa edelim. Mesaj gönder, e-posta adresimi kopyala veya sosyal medyada beni bul."
     }
   },
   "Navigation": {
     "home": "Ana Sayfa",
     "projects": "Projeler",
-    "aboutMe": "Hakkımda"
+    "aboutMe": "Hakkımda",
+    "contact": "İletişim"
   },
   "Home": {
     "selfTaught": "Otodidakt",
@@ -121,6 +126,34 @@
       "codeshareMilestone1": "Platform geliştirme başladı",
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
     }
+  },
+  "Contact": {
+    "availability": "Yeni projelere açık",
+    "title": "Birlikte bir şeyler inşa edelim",
+    "subtitle": "Aklında bir proje, keşfedilecek ilginç bir fikir var mı — ya da sadece merhaba demek mi istiyorsun? Yaz gitsin. Her mesajı okuyor ve genellikle bir gün içinde cevap veriyorum.",
+    "formAriaLabel": "İletişim formu",
+    "fields": {
+      "name": "İsim",
+      "email": "E-posta",
+      "message": "Mesaj"
+    },
+    "placeholders": {
+      "name": "Adın",
+      "email": "sen@ornek.com",
+      "message": "Fikrini veya projeni anlat..."
+    },
+    "errors": {
+      "name": "Lütfen adını gir.",
+      "email": "Lütfen geçerli bir e-posta adresi gir.",
+      "message": "Mesajın en az 10 karakter olmalı."
+    },
+    "submit": "Mesajı gönder",
+    "submitted": "Mail uygulaman açılıyor",
+    "disclaimer": "Gönder'e basınca varsayılan mail uygulaman mesaj dolu olarak açılır.",
+    "mailSubject": "{name} portfolyo üzerinden yeni bir mesaj gönderdi",
+    "copyEmail": "E-postayı panoya kopyala",
+    "copied": "Panoya kopyalandı",
+    "socialTitle": "Veya beni şuralarda bul"
   },
   "NotFound": {
     "title": "404",

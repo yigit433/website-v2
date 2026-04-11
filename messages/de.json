@@ -12,12 +12,17 @@
     },
     "projects": {
       "suffix": "Projekt – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Kontakt – Yiğit Efe Avcı",
+      "description": "Lass uns gemeinsam etwas bauen. Schreib mir eine Nachricht, kopiere meine E-Mail oder finde mich in den sozialen Netzwerken."
     }
   },
   "Navigation": {
     "home": "Startseite",
     "projects": "Projekte",
-    "aboutMe": "Über mich"
+    "aboutMe": "Über mich",
+    "contact": "Kontakt"
   },
   "Home": {
     "selfTaught": "Autodidakt",
@@ -121,6 +126,34 @@
       "codeshareMilestone1": "Plattformentwicklung gestartet",
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
     }
+  },
+  "Contact": {
+    "availability": "Verfügbar für neue Projekte",
+    "title": "Lass uns gemeinsam etwas bauen",
+    "subtitle": "Hast du ein Projekt im Kopf, eine interessante Idee zum Erkunden oder möchtest einfach nur Hallo sagen? Schreib mir eine Zeile — ich lese jede Nachricht und antworte meistens innerhalb eines Tages.",
+    "formAriaLabel": "Kontaktformular",
+    "fields": {
+      "name": "Name",
+      "email": "E-Mail",
+      "message": "Nachricht"
+    },
+    "placeholders": {
+      "name": "Dein Name",
+      "email": "du@beispiel.com",
+      "message": "Erzähl mir von deiner Idee oder deinem Projekt..."
+    },
+    "errors": {
+      "name": "Bitte gib deinen Namen ein.",
+      "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "message": "Deine Nachricht sollte mindestens 10 Zeichen lang sein."
+    },
+    "submit": "Nachricht senden",
+    "submitted": "Mail-Client wird geöffnet",
+    "disclaimer": "Beim Senden öffnet sich dein Standard-Mail-Client mit der vorausgefüllten Nachricht.",
+    "mailSubject": "Neue Nachricht von {name} über das Portfolio",
+    "copyEmail": "E-Mail in die Zwischenablage kopieren",
+    "copied": "In die Zwischenablage kopiert",
+    "socialTitle": "Oder finde mich auf"
   },
   "NotFound": {
     "title": "404",

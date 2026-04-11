@@ -11,6 +11,7 @@ import {
   Home,
   User,
   FolderOpen,
+  Mail,
   Sun,
   Moon,
   Languages,
@@ -109,6 +110,14 @@ export default function CommandPalette({
         keywords: "about hakkımda über mich rreth meje",
         section: "navigation",
         action: () => router.push("/about-me"),
+      },
+      {
+        id: "nav-contact",
+        icon: <Mail className="w-[18px] h-[18px]" />,
+        label: navT("contact"),
+        keywords: "contact iletişim kontakt kontakto email mail",
+        section: "navigation",
+        action: () => router.push("/contact"),
       },
     ];
 

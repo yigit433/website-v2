@@ -12,12 +12,17 @@
     },
     "projects": {
       "suffix": "Project – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Contact – Yiğit Efe Avcı",
+      "description": "Let's build something together. Send a message, copy my email, or find me on social."
     }
   },
   "Navigation": {
     "home": "Home",
     "projects": "Projects",
-    "aboutMe": "About me"
+    "aboutMe": "About me",
+    "contact": "Contact"
   },
   "Home": {
     "selfTaught": "Self-taught",
@@ -121,6 +126,34 @@
       "codeshareMilestone1": "Platform development started",
       "codeshareMilestone2": "Public release with code sharing features"
     }
+  },
+  "Contact": {
+    "availability": "Available for new projects",
+    "title": "Let's build something together",
+    "subtitle": "Have a project in mind, an interesting idea to explore, or just want to say hi? Drop a line — I read every message and usually reply within a day.",
+    "formAriaLabel": "Contact form",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "you@example.com",
+      "message": "Tell me about your idea or project..."
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "message": "Your message should be at least 10 characters."
+    },
+    "submit": "Send message",
+    "submitted": "Opening your mail client",
+    "disclaimer": "Submitting opens your default mail client with the message pre-filled.",
+    "mailSubject": "New message from {name} via portfolio",
+    "copyEmail": "Copy email to clipboard",
+    "copied": "Copied to clipboard",
+    "socialTitle": "Or find me on"
   },
   "NotFound": {
     "title": "404",

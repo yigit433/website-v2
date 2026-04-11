@@ -21,6 +21,7 @@ const Navbar = () => {
     { name: t("home"), to: "/" },
     { name: t("projects"), to: "/projects" },
     { name: t("aboutMe"), to: "/about-me" },
+    { name: t("contact"), to: "/contact" },
   ];
 
   useEffect(() => {
