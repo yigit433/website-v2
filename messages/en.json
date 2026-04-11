@@ -25,6 +25,9 @@
     "availability": "Available for new projects",
     "viewProjects": "View Projects",
     "getInTouch": "Get in touch",
+    "featuredProjectsTitle": "Featured Work",
+    "featuredProjectsDescription": "A selection of projects I'm most proud of — shipped, maintained, and still running.",
+    "seeAllProjects": "See all projects",
     "techStackTitle": "Tech Stack",
     "techStackDescription": "Core technologies I rely on throughout the design, development, and delivery lifecycle."
   },

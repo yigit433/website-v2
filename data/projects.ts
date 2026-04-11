@@ -11,6 +11,7 @@ export type Project = {
   screenshots: string[];
   startDate: string;
   milestones: Milestone[];
+  featured?: boolean;
 };
 
 export const projects: Project[] = [
@@ -32,6 +33,7 @@ export const projects: Project[] = [
       { date: "2024-08", labelKey: "wsuppMilestone2" },
       { date: "2024-11", labelKey: "wsuppMilestone3" },
     ],
+    featured: true,
   },
   {
     title: "Pickin.co",
@@ -48,6 +50,7 @@ export const projects: Project[] = [
       { date: "2024-05", labelKey: "pickinMilestone2" },
       { date: "2024-07", labelKey: "pickinMilestone3" },
     ],
+    featured: true,
   },
   {
     title: "DORA AI",
@@ -67,6 +70,7 @@ export const projects: Project[] = [
       { date: "2024-04", labelKey: "doraaiMilestone2" },
       { date: "2024-09", labelKey: "doraaiMilestone3" },
     ],
+    featured: true,
   },
   {
     title: "Ticaret İstatistik",
@@ -108,6 +112,16 @@ export const projects: Project[] = [
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
+}
+
+export function getFeaturedProjects(maxCount = 3): Project[] {
+  const flagged = projects.filter((p) => p.featured);
+  if (flagged.length >= maxCount) return flagged.slice(0, maxCount);
+  // Fallback: top up with the most recent projects so the section always fills
+  const rest = projects
+    .filter((p) => !p.featured)
+    .sort((a, b) => b.startDate.localeCompare(a.startDate));
+  return [...flagged, ...rest].slice(0, maxCount);
 }
 
 export function getAllProjectSlugs(): string[] {
