@@ -22,6 +22,9 @@
   },
   "Home": {
     "selfTaught": "Otodidakt",
+    "availability": "Yeni projelere açık",
+    "viewProjects": "Projeleri Gör",
+    "getInTouch": "İletişime Geç",
     "techStackTitle": "Teknoloji Yığını",
     "techStackDescription": "Tasarım, geliştirme ve dağıtım yaşam döngüsü boyunca güvendiğim temel teknolojiler."
   },

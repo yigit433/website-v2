@@ -22,6 +22,9 @@
   },
   "Home": {
     "selfTaught": "Autodidakt",
+    "availability": "Verfügbar für neue Projekte",
+    "viewProjects": "Projekte ansehen",
+    "getInTouch": "Kontakt aufnehmen",
     "techStackTitle": "Technologie-Stack",
     "techStackDescription": "Kerntechnologien, auf die ich während des gesamten Design-, Entwicklungs- und Bereitstellungszyklus setze."
   },

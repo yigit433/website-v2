@@ -22,6 +22,9 @@
   },
   "Home": {
     "selfTaught": "Self-taught",
+    "availability": "Available for new projects",
+    "viewProjects": "View Projects",
+    "getInTouch": "Get in touch",
     "techStackTitle": "Tech Stack",
     "techStackDescription": "Core technologies I rely on throughout the design, development, and delivery lifecycle."
   },
