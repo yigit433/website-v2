@@ -23,31 +23,39 @@ function isRemoteUrl(url: string): boolean {
   return /^https?:\/\//i.test(url);
 }
 
+interface RemoteData {
+  [key: string]: unknown;
+}
+
 export default function HeroImage() {
   const [finalImageUrl, setFinalImageUrl] = useState<string | null>(null);
 
   const profileSrc = Config.profilePicture.src;
   const fieldPath = Config.profilePicture.field;
-  const isRemote = profileSrc && isRemoteUrl(profileSrc);
+  const isRemote = Boolean(profileSrc && isRemoteUrl(profileSrc));
 
-  interface RemoteData {
-    [key: string]: unknown;
-  }
-
-  const { data, error } = useSWR<RemoteData>(isRemote ? profileSrc : null, fetcher);
+  const { data } = useSWR<RemoteData>(
+    isRemote ? profileSrc : null,
+    fetcher
+  );
 
   useEffect(() => {
-    if (isRemote && data && fieldPath) {
-      const extracted = getNestedValue<string>(data, fieldPath);
-      if (extracted) {
-        setFinalImageUrl(extracted);
+    // Remote: wait for SWR to return data, then pluck the field
+    if (isRemote) {
+      if (data && fieldPath) {
+        const extracted = getNestedValue<string>(data, fieldPath);
+        if (extracted) setFinalImageUrl(extracted);
       }
-    } else {
+      return;
+    }
+
+    // Local: use the path as-is, ensuring a leading slash
+    if (profileSrc) {
       setFinalImageUrl(
-        profileSrc?.startsWith("/") ? profileSrc : `/${profileSrc}`
+        profileSrc.startsWith("/") ? profileSrc : `/${profileSrc}`
       );
     }
-  }, [data, error, profileSrc, isRemote, fieldPath]);
+  }, [data, profileSrc, isRemote, fieldPath]);
 
   return (
     <div

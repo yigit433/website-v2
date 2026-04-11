@@ -156,6 +156,7 @@
     "mailSubject": "Neue Nachricht von {name} über das Portfolio",
     "copyEmail": "E-Mail in die Zwischenablage kopieren",
     "copied": "In die Zwischenablage kopiert",
+    "downloadResume": "Lebenslauf herunterladen",
     "socialTitle": "Oder finde mich auf"
   },
   "NotFound": {

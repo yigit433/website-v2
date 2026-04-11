@@ -156,6 +156,7 @@
     "mailSubject": "Mesazh i ri nga {name} përmes portfolit",
     "copyEmail": "Kopjo emailin në clipboard",
     "copied": "U kopjua në clipboard",
+    "downloadResume": "Shkarko CV-në",
     "socialTitle": "Ose më gjej në"
   },
   "NotFound": {

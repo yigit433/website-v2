@@ -4,6 +4,7 @@ import Image from "next/image";
 import Config from "@/yigit433.config";
 import ContactForm from "@/components/Contact/ContactForm";
 import CopyEmail from "@/components/Contact/CopyEmail";
+import ResumeLink from "@/components/Contact/ResumeLink";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -57,8 +58,9 @@ export default async function ContactPage({ params }: Props) {
         </p>
       </div>
 
-      <div className="mb-10">
+      <div className="mb-10 flex flex-wrap items-center gap-3">
         <CopyEmail email={Config.personal.email} />
+        <ResumeLink label={t("downloadResume")} variant="ghost" />
       </div>
 
       <ContactForm />

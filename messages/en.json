@@ -156,6 +156,7 @@
     "mailSubject": "New message from {name} via portfolio",
     "copyEmail": "Copy email to clipboard",
     "copied": "Copied to clipboard",
+    "downloadResume": "Download resume",
     "socialTitle": "Or find me on"
   },
   "NotFound": {

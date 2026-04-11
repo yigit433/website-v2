@@ -4,6 +4,10 @@ export default {
         src: "https://api.github.com/users/yigit433",
         field: "avatar_url"
     },
+    // Set to a path under /public (e.g. "/yigit-efe-avci-cv.pdf") to expose a
+    // resume download button on the contact and about-me pages. Leave as null
+    // to hide the CTA entirely.
+    resumePath: null as string | null,
     personal: {
         name: "Yiğit",
         position: "Full-stack Developer",
