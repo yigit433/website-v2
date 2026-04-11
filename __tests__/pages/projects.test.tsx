@@ -22,13 +22,13 @@ describe("ProjectsPage", () => {
   it("renders technology badges as buttons", () => {
     render(<ProjectsPage />);
     // Tech badges are now buttons for filtering
-    const bunButtons = screen.getAllByText("Bun");
-    expect(bunButtons.length).toBeGreaterThanOrEqual(1);
+    const redisButtons = screen.getAllByText("Redis");
+    expect(redisButtons.length).toBeGreaterThanOrEqual(1);
   });
 
   it("renders project description translation keys", () => {
     render(<ProjectsPage />);
-    expect(screen.getByText("descriptions.wsupp")).toBeInTheDocument();
+    expect(screen.getByText("descriptions.doraai")).toBeInTheDocument();
     expect(screen.getByText("descriptions.pickin")).toBeInTheDocument();
   });
 
@@ -58,10 +58,10 @@ describe("ProjectsPage", () => {
     render(<ProjectsPage />);
 
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
-    // Wsupp should be visible
-    expect(screen.getByRole("link", { name: "Wsupp.co" })).toBeInTheDocument();
+    // Pickin should be visible
+    expect(screen.getByRole("link", { name: "Pickin.co" })).toBeInTheDocument();
     // Other projects should not be visible
     expect(screen.queryByRole("link", { name: "DORA AI" })).not.toBeInTheDocument();
   });
@@ -81,7 +81,7 @@ describe("ProjectsPage", () => {
     render(<ProjectsPage />);
 
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
     // Mock useTranslations returns the key with values replaced in the key string
     // showingCount with {count} and {total} in the key returns "showingCount"
@@ -93,7 +93,7 @@ describe("ProjectsPage", () => {
     render(<ProjectsPage />);
 
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
     // Clear filters
     await user.click(screen.getByText("clearFilters"));
@@ -108,11 +108,11 @@ describe("ProjectsPage", () => {
     const user = userEvent.setup();
     render(<ProjectsPage />);
 
-    // Find Bun badge in the filter section and click it
+    // Find a tech badge in the filter section and click it
     const filterSection = screen.getByText("filterByTech").parentElement!;
-    const bunBadge = filterSection.querySelector("button");
-    if (bunBadge) {
-      await user.click(bunBadge);
+    const techBadge = filterSection.querySelector("button");
+    if (techBadge) {
+      await user.click(techBadge);
     }
   });
 

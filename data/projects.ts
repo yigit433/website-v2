@@ -16,26 +16,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Wsupp.co",
-    slug: "wsupp",
-    descriptionKey: "wsupp",
-    detailDescriptionKey: "wsuppDetail",
-    technologies: ["Bun", "Hono", "Typescript", "Tailwind CSS", "Svelte"],
-    image: "/WsuppBanner.webp",
-    buttons: [
-      { nameKey: "github", to: "https://github.com/Wsupp" },
-      { nameKey: "visitSite", to: "https://wsupp.co" },
-    ],
-    screenshots: ["/WsuppBanner.webp", "/WsuppBanner.webp", "/WsuppBanner.webp"],
-    startDate: "2024-06",
-    milestones: [
-      { date: "2024-06", labelKey: "wsuppMilestone1" },
-      { date: "2024-08", labelKey: "wsuppMilestone2" },
-      { date: "2024-11", labelKey: "wsuppMilestone3" },
-    ],
-    featured: true,
-  },
-  {
     title: "Pickin.co",
     slug: "pickin",
     descriptionKey: "pickin",

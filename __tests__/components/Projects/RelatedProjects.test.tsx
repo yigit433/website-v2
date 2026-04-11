@@ -4,7 +4,7 @@ import RelatedProjects from "@/components/Projects/RelatedProjects";
 
 describe("RelatedProjects", () => {
   it("renders related projects heading", () => {
-    render(<RelatedProjects currentSlug="wsupp" />);
+    render(<RelatedProjects currentSlug="pickin" />);
     expect(screen.getByText("relatedProjects")).toBeInTheDocument();
   });
 

@@ -86,14 +86,12 @@
     "backToProjects": "Back to Projects",
     "aboutProject": "About This Project",
     "descriptions": {
-      "wsupp": "WhatsApp marketing automation.",
       "pickin": "A minimalist and fast lottery system. It offers real-time updates, a secure participation structure, and a modern interface.",
       "doraai": "For lives that start tomorrows in health.",
       "ticaretIstatistik": "This project highlights the Istanbul Commerce University Statistics Program, offering a concise overview of its structure, scope, and opportunities for students and stakeholders.",
       "codeShare": "A platform where you can share your code and earn money."
     },
     "detailDescriptions": {
-      "wsuppDetail": "Wsupp.co is a WhatsApp marketing automation platform built with Bun, Hono, and Svelte. It enables businesses to manage bulk messaging campaigns, track delivery analytics, and automate customer engagement workflows through a fast, modern interface styled with Tailwind CSS.",
       "pickinDetail": "Pickin.co is a minimalist and high-performance lottery system powered by Redis and PostgreSQL on the backend with a Next.js frontend. It provides real-time draw updates, a secure and transparent participation structure, and a sleek modern interface designed for speed and reliability.",
       "doraaiDetail": "DORA AI (Doğumda Risk Analizi) is an AI-powered birth risk analysis system built with Python and FastAPI on the backend and Next.js on the frontend. It uses machine learning models to predict and assess health risks during childbirth, helping medical professionals make data-driven decisions for safer deliveries.",
       "ticaretIstatistikDetail": "Ticaret İstatistik is a web project showcasing the Istanbul Commerce University Statistics Program. Built with Next.js and Tailwind CSS, it presents the program's curriculum, faculty, research areas, and career opportunities in a clean, accessible format for prospective students and stakeholders.",
@@ -113,9 +111,6 @@
     "nextImage": "Next image",
     "closeGallery": "Close gallery",
     "milestones": {
-      "wsuppMilestone1": "Initial development and architecture setup",
-      "wsuppMilestone2": "Messaging automation engine completed",
-      "wsuppMilestone3": "Analytics dashboard and public launch",
       "pickinMilestone1": "Backend infrastructure and database design",
       "pickinMilestone2": "Real-time draw system implemented",
       "pickinMilestone3": "Public beta release",
