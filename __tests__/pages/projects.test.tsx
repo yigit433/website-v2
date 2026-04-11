@@ -10,8 +10,20 @@ describe("ProjectsPage", () => {
     expect(screen.getByText("title")).toBeInTheDocument();
   });
 
-  it("renders all project titles as links", () => {
+  it("renders only featured project titles by default", () => {
     render(<ProjectsPage />);
+    const featured = projects.filter((p) => p.featured);
+    for (const project of featured) {
+      const link = screen.getByRole("link", { name: project.title });
+      expect(link).toBeInTheDocument();
+      expect(link).toHaveAttribute("href", `/projects/${project.slug}`);
+    }
+  });
+
+  it("renders all project titles after switching to the All tab", async () => {
+    const user = userEvent.setup();
+    render(<ProjectsPage />);
+    await user.click(screen.getByRole("tab", { name: /all/i }));
     for (const project of projects) {
       const link = screen.getByRole("link", { name: project.title });
       expect(link).toBeInTheDocument();
@@ -22,13 +34,13 @@ describe("ProjectsPage", () => {
   it("renders technology badges as buttons", () => {
     render(<ProjectsPage />);
     // Tech badges are now buttons for filtering
-    const bunButtons = screen.getAllByText("Bun");
-    expect(bunButtons.length).toBeGreaterThanOrEqual(1);
+    const redisButtons = screen.getAllByText("Redis");
+    expect(redisButtons.length).toBeGreaterThanOrEqual(1);
   });
 
   it("renders project description translation keys", () => {
     render(<ProjectsPage />);
-    expect(screen.getByText("descriptions.wsupp")).toBeInTheDocument();
+    expect(screen.getByText("descriptions.doraai")).toBeInTheDocument();
     expect(screen.getByText("descriptions.pickin")).toBeInTheDocument();
   });
 
@@ -58,10 +70,10 @@ describe("ProjectsPage", () => {
     render(<ProjectsPage />);
 
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
-    // Wsupp should be visible
-    expect(screen.getByRole("link", { name: "Wsupp.co" })).toBeInTheDocument();
+    // Pickin should be visible
+    expect(screen.getByRole("link", { name: "Pickin.co" })).toBeInTheDocument();
     // Other projects should not be visible
     expect(screen.queryByRole("link", { name: "DORA AI" })).not.toBeInTheDocument();
   });
@@ -81,7 +93,7 @@ describe("ProjectsPage", () => {
     render(<ProjectsPage />);
 
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
     // Mock useTranslations returns the key with values replaced in the key string
     // showingCount with {count} and {total} in the key returns "showingCount"
@@ -92,13 +104,16 @@ describe("ProjectsPage", () => {
     const user = userEvent.setup();
     render(<ProjectsPage />);
 
+    // Switch to All first so the post-clear assertion can cover every project.
+    await user.click(screen.getByRole("tab", { name: /all/i }));
+
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
-    await user.type(searchInput, "Wsupp");
+    await user.type(searchInput, "Pickin");
 
     // Clear filters
     await user.click(screen.getByText("clearFilters"));
 
-    // All projects should be visible again
+    // All projects should be visible again (still in All mode)
     for (const project of projects) {
       expect(screen.getByRole("link", { name: project.title })).toBeInTheDocument();
     }
@@ -108,11 +123,11 @@ describe("ProjectsPage", () => {
     const user = userEvent.setup();
     render(<ProjectsPage />);
 
-    // Find Bun badge in the filter section and click it
+    // Find a tech badge in the filter section and click it
     const filterSection = screen.getByText("filterByTech").parentElement!;
-    const bunBadge = filterSection.querySelector("button");
-    if (bunBadge) {
-      await user.click(bunBadge);
+    const techBadge = filterSection.querySelector("button");
+    if (techBadge) {
+      await user.click(techBadge);
     }
   });
 

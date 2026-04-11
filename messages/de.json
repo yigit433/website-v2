@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portfolio",
-      "description": "Ein Portfolio, das meine Träume durch Code erzählt"
+      "title": "Yiğit Efe Avcı — Full-Stack-Entwickler",
+      "description": "Portfolio von Yiğit Efe Avcı — ein Full-Stack-Entwickler und Statistikstudent, der Webprodukte mit Next.js, Go und Python erstellt."
     },
     "aboutMe": {
       "title": "Über mich – Yiğit Efe Avcı",
@@ -11,17 +12,29 @@
       "twitterDescription": "Detaillierte Informationen über einen Entwickler mit Fokus auf Full-Stack und KI-Projekte."
     },
     "projects": {
+      "title": "Projekte – Yiğit Efe Avcı",
+      "description": "Eine kuratierte Auswahl von Projekten, die ich erstellt habe — veröffentlichte Webanwendungen, Datenwerkzeuge und Experimente aus Full-Stack und maschinellem Lernen.",
       "suffix": "Projekt – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Kontakt – Yiğit Efe Avcı",
+      "description": "Lass uns gemeinsam etwas bauen. Schreib mir eine Nachricht, kopiere meine E-Mail oder finde mich in den sozialen Netzwerken."
     }
   },
   "Navigation": {
     "home": "Startseite",
-    "aboutMe": "Über mich",
     "projects": "Projekte",
-    "repositories": "Repositories"
+    "aboutMe": "Über mich",
+    "contact": "Kontakt"
   },
   "Home": {
     "selfTaught": "Autodidakt",
+    "availability": "Verfügbar für neue Projekte",
+    "viewProjects": "Projekte ansehen",
+    "getInTouch": "Kontakt aufnehmen",
+    "featuredProjectsTitle": "Ausgewählte Arbeiten",
+    "featuredProjectsDescription": "Eine Auswahl veröffentlichter Projekte — aktiv gepflegt und im Produktivbetrieb.",
+    "seeAllProjects": "Alle Projekte ansehen",
     "techStackTitle": "Technologie-Stack",
     "techStackDescription": "Kerntechnologien, auf die ich während des gesamten Design-, Entwicklungs- und Bereitstellungszyklus setze."
   },
@@ -50,6 +63,13 @@
   "AboutMe": {
     "title": "Über mich",
     "techStackTitle": "Technologie-Stack",
+    "techStackDescription": "Eine kategorisierte Übersicht der Tools, zu denen ich greife — vom Ausliefern von Weboberflächen bis zur Datenverarbeitung.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Infrastruktur",
+      "dataScience": "Daten & Maschinelles Lernen",
+      "apps": "Apps & Plattformübergreifend"
+    },
     "bio": "Ich bin ein Statistik-Student mit starkem Interesse an Data Science, Softwareentwicklung und statistischer Modellierung. Ich bin darauf spezialisiert, Daten mit Tools wie Python, R und SPSS in umsetzbare Erkenntnisse umzuwandeln.",
     "bio2": "Mein technischer Fokus erstreckt sich auf Full-Stack-Entwicklung, wo ich Technologien wie React, Next.js, Go und PostgreSQL nutze, um skalierbare, effiziente und benutzerorientierte Webanwendungen zu erstellen.",
     "details": {
@@ -73,19 +93,34 @@
     "backToProjects": "Zurück zu Projekten",
     "aboutProject": "Über dieses Projekt",
     "descriptions": {
-      "wsupp": "WhatsApp-Marketing-Automatisierung.",
       "pickin": "Ein minimalistisches und schnelles Lotteriesystem. Es bietet Echtzeit-Updates, eine sichere Teilnahmestruktur und eine moderne Benutzeroberfläche.",
       "doraai": "Für ein Leben, das morgen gesund beginnt.",
       "ticaretIstatistik": "Dieses Projekt hebt das Statistik-Programm der Istanbul Commerce University hervor und bietet einen prägnanten Überblick über Struktur, Umfang und Möglichkeiten für Studierende und Interessengruppen.",
       "codeShare": "Eine Plattform, auf der Sie Ihren Code teilen und Geld verdienen können."
     },
     "detailDescriptions": {
-      "wsuppDetail": "Wsupp.co ist eine WhatsApp-Marketing-Automatisierungsplattform, die mit Bun, Hono und Svelte entwickelt wurde. Sie ermöglicht Unternehmen, Massen-Messaging-Kampagnen zu verwalten, Zustellungsanalysen zu verfolgen und Kundeninteraktions-Workflows über eine schnelle, moderne Oberfläche mit Tailwind CSS zu automatisieren.",
       "pickinDetail": "Pickin.co ist ein minimalistisches und leistungsstarkes Lotteriesystem, das im Backend auf Redis und PostgreSQL und im Frontend auf Next.js setzt. Es bietet Echtzeit-Ziehungsupdates, eine sichere und transparente Teilnahmestruktur sowie eine elegante moderne Oberfläche, die auf Geschwindigkeit und Zuverlässigkeit ausgelegt ist.",
       "doraaiDetail": "DORA AI (Doğumda Risk Analizi) ist ein KI-gestütztes Geburtsrisikoanalysesystem, das im Backend mit Python und FastAPI und im Frontend mit Next.js entwickelt wurde. Es nutzt maschinelle Lernmodelle, um Gesundheitsrisiken während der Geburt vorherzusagen und zu bewerten, und hilft medizinischen Fachkräften, datengestützte Entscheidungen für sicherere Entbindungen zu treffen.",
       "ticaretIstatistikDetail": "Ticaret İstatistik ist ein Webprojekt, das das Statistik-Programm der Istanbul Commerce University präsentiert. Es wurde mit Next.js und Tailwind CSS erstellt und stellt den Lehrplan, das Lehrpersonal, die Forschungsbereiche und Karrieremöglichkeiten in einem übersichtlichen, zugänglichen Format für Studieninteressierte und Stakeholder dar.",
       "codeShareDetail": "Code Share ist eine mit React.js und Tailwind CSS entwickelte Webplattform, auf der Entwickler ihre Code-Snippets öffentlich teilen können. Sie bietet eine einfache, intuitive Oberfläche zum Veröffentlichen, Entdecken und Organisieren von Codebeispielen in verschiedenen Programmiersprachen."
     },
+    "caseStudyTitle": "Fallstudie",
+    "caseStudy": {
+      "problemTitle": "Problem",
+      "approachTitle": "Ansatz",
+      "outcomeTitle": "Ergebnis"
+    },
+    "caseStudies": {
+      "pickinProblem": "Traditionelle Lotteriesysteme kämpften mit intransparenten Ziehungen, verzögerten Teilnehmer-Updates und Integritätsfragen, die das Vertrauen bereits vor der ersten Preisverleihung untergruben.",
+      "pickinApproach": "Redis übernimmt die Echtzeit-Ziehungsübertragung im Sekundenbruchteil, während PostgreSQL das maßgebliche Teilnehmerverzeichnis führt. Ein Next.js-Frontend streamt Live-Updates, und die Gewinnerauswahl erfolgt in einer einzigen atomaren Transaktion — so können UI und Datenbank niemals auseinanderlaufen.",
+      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen.",
+      "doraaiProblem": "Die Geburtsrisikobewertung stützt sich in vielen Kliniken noch immer auf Intuition und verstreute Aufzeichnungen, sodass messbare Risikosignale ungenutzt bleiben und Übergaben zwischen Fachleuten inkonsistent verlaufen.",
+      "doraaiApproach": "Auf anonymisierten historischen Geburtsdaten trainierte Machine-Learning-Modelle werden über einen FastAPI-Inferenzendpunkt bereitgestellt, mit einem Next.js-Klinik-Dashboard, das die wichtigsten beitragenden Risikofaktoren hinter jeder Vorhersage sichtbar macht — die Empfehlung ist nie eine Black Box.",
+      "doraaiOutcome": "Lieferte einen funktionierenden Prototyp, der erklärbare Vorhersagen in Echtzeit ausgibt. Die Aufschlüsselung der Risikofaktoren pro Vorhersage — nicht der reine Wahrscheinlichkeitswert — war die Funktion, die Kliniker in Feedback-Runden konsequent hervorhoben."
+    },
+    "featured": "Ausgewählt",
+    "all": "Alle",
+    "searchInAll": "In allen Projekten suchen",
     "searchPlaceholder": "Projekte suchen...",
     "noProjectsFound": "Keine Projekte entsprechen Ihren Filtern.",
     "showingCount": "{count} von {total} Projekten werden angezeigt",
@@ -100,9 +135,6 @@
     "nextImage": "Nächstes Bild",
     "closeGallery": "Galerie schließen",
     "milestones": {
-      "wsuppMilestone1": "Erstentwicklung und Architektur-Setup",
-      "wsuppMilestone2": "Messaging-Automatisierungsmotor fertiggestellt",
-      "wsuppMilestone3": "Analytics-Dashboard und öffentlicher Start",
       "pickinMilestone1": "Backend-Infrastruktur und Datenbankdesign",
       "pickinMilestone2": "Echtzeit-Ziehungssystem implementiert",
       "pickinMilestone3": "Öffentliche Beta-Version",
@@ -115,15 +147,34 @@
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
     }
   },
-  "Repositories": {
-    "title": "Repositories",
-    "loading": "Repositories werden geladen...",
-    "error": "Repositories konnten nicht geladen werden.",
-    "noDescription": "Keine Beschreibung angegeben.",
-    "unknown": "Unbekannt",
-    "portfolio": "Portfolio",
-    "oldVersion": "ALTE VERSION",
-    "archived": "ARCHIVIERT"
+  "Contact": {
+    "availability": "Verfügbar für neue Projekte",
+    "title": "Lass uns gemeinsam etwas bauen",
+    "subtitle": "Hast du ein Projekt im Kopf, eine interessante Idee zum Erkunden oder möchtest einfach nur Hallo sagen? Schreib mir eine Zeile — ich lese jede Nachricht und antworte meistens innerhalb eines Tages.",
+    "formAriaLabel": "Kontaktformular",
+    "fields": {
+      "name": "Name",
+      "email": "E-Mail",
+      "message": "Nachricht"
+    },
+    "placeholders": {
+      "name": "Dein Name",
+      "email": "du@beispiel.com",
+      "message": "Erzähl mir von deiner Idee oder deinem Projekt..."
+    },
+    "errors": {
+      "name": "Bitte gib deinen Namen ein.",
+      "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "message": "Deine Nachricht sollte mindestens 10 Zeichen lang sein."
+    },
+    "submit": "Nachricht senden",
+    "submitted": "Mail-Client wird geöffnet",
+    "disclaimer": "Beim Senden öffnet sich dein Standard-Mail-Client mit der vorausgefüllten Nachricht.",
+    "mailSubject": "Neue Nachricht von {name} über das Portfolio",
+    "copyEmail": "E-Mail in die Zwischenablage kopieren",
+    "copied": "In die Zwischenablage kopiert",
+    "downloadResume": "Lebenslauf herunterladen",
+    "socialTitle": "Oder finde mich auf"
   },
   "NotFound": {
     "title": "404",
@@ -142,6 +193,11 @@
     "select": "Auswählen"
   },
   "Footer": {
+    "tagline": "Maßgeschneiderte Produkte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
+    "availability": "Verfügbar für neue Projekte",
+    "location": "Istanbul, Türkei",
+    "quickLinks": "Navigation",
+    "socialLinks": "Anderswo",
     "cmdkHint": "Befehlspalette öffnen",
     "rights": "Alle Rechte vorbehalten."
   },
@@ -155,19 +211,24 @@
     "tailwindcss": "Utility-First-CSS-Framework für schnelle UI-Entwicklung.",
     "typescript": "Typisierte Obermenge von JavaScript.",
     "golang": "Kompilierte Sprache für Backend und Systeme.",
+    "rust": "Systemsprache mit Speichersicherheit und Zero-Cost-Abstraktionen.",
+    "bun": "Schnelles All-in-One-JavaScript-Runtime und Toolkit.",
+    "tauri": "Framework für schlanke, schnelle Desktop-Apps mit Web-Frontends.",
     "flutter": "Plattformübergreifendes UI-Toolkit zum Erstellen von Apps mit Dart.",
+    "reactNative": "Native mobile Apps mit React entwickeln.",
     "supabase": "Open-Source-Firebase-Alternative mit Postgres.",
     "docker": "Container-Plattform zum Erstellen und Bereitstellen von Anwendungen.",
     "drizzle": "Leichtgewichtiges und typsicheres ORM für TypeScript.",
     "mongodb": "NoSQL-Datenbank für JSON-ähnliche Dokumente mit hohem Volumen.",
     "postgresql": "Fortgeschrittene relationale Open-Source-Datenbank mit SQL-Unterstützung.",
-    "tensorflow": "Bibliothek für maschinelles Lernen.",
-    "pytorch": "Deep-Learning-Framework.",
     "python": "Allzweck-Programmiersprache.",
     "pandas": "Datenmanipulationsbibliothek für Python.",
+    "polars": "Schnelle DataFrame-Bibliothek auf Rust-Basis.",
+    "matplotlib": "Grundlegende Plotting-Bibliothek für Python.",
+    "seaborn": "Statistische Datenvisualisierung auf Basis von matplotlib.",
+    "tensorflow": "Bibliothek für maschinelles Lernen.",
+    "pytorch": "Deep-Learning-Framework.",
     "scikitlearn": "Maschinelles Lernen in Python.",
-    "jupyter": "Interaktive Notebooks für Python und Data Science.",
-    "opencv": "Computer-Vision-Bibliothek.",
     "r": "Sprache für statistische Berechnung und Grafiken."
   }
 }

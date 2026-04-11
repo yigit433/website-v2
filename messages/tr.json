@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portfolyo",
-      "description": "Hayallerimi kodla anlatan portfolyo"
+      "title": "Yiğit Efe Avcı — Full-stack Geliştirici",
+      "description": "Yiğit Efe Avcı'nın portfolyosu — Next.js, Go ve Python ile web ürünleri geliştiren bir full-stack geliştirici ve istatistik öğrencisi."
     },
     "aboutMe": {
       "title": "Hakkımda – Yiğit Efe Avcı",
@@ -11,23 +12,35 @@
       "twitterDescription": "Full-stack ve yapay zeka projelerine odaklanan bir geliştirici hakkında detaylı bilgi."
     },
     "projects": {
+      "title": "Projeler – Yiğit Efe Avcı",
+      "description": "Geliştirdiğim projelerden özenle seçilmiş bir koleksiyon — yayınlanan web uygulamaları, veri araçları ve full-stack ile makine öğrenmesi alanında deneyler.",
       "suffix": "Proje – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "İletişim – Yiğit Efe Avcı",
+      "description": "Birlikte bir şeyler inşa edelim. Mesaj gönder, e-posta adresimi kopyala veya sosyal medyada beni bul."
     }
   },
   "Navigation": {
     "home": "Ana Sayfa",
-    "aboutMe": "Hakkımda",
     "projects": "Projeler",
-    "repositories": "Depolar"
+    "aboutMe": "Hakkımda",
+    "contact": "İletişim"
   },
   "Home": {
     "selfTaught": "Otodidakt",
+    "availability": "Yeni projelere açık",
+    "viewProjects": "Projeleri Gör",
+    "getInTouch": "İletişime Geç",
+    "featuredProjectsTitle": "Öne Çıkan Projeler",
+    "featuredProjectsDescription": "Üretim ortamında çalışan, aktif bakımı sürdürülen projelerden bir seçki.",
+    "seeAllProjects": "Tüm projeleri gör",
     "techStackTitle": "Teknoloji Yığını",
     "techStackDescription": "Tasarım, geliştirme ve dağıtım yaşam döngüsü boyunca güvendiğim temel teknolojiler."
   },
   "Config": {
     "position": "Full-stack Geliştirici",
-    "description": "Merhaba 👋, Ben bir öğrenciyim. Şu an {age} yaşındayım ve bazı küçük projelerim var. Derslerden daha fazla zamanımı projelerime ve bisiklet sürmeye harcıyorum."
+    "description": "Merhaba 👋, Ben bir öğrenciyim. Şu an {age} yaşındayım ve bazı küçük projelerim var. Derslerden artan fazla zamanımı projelerime ve bisiklet sürmeye harcıyorum."
   },
   "Education": {
     "title": "Eğitim Hayatı",
@@ -50,6 +63,13 @@
   "AboutMe": {
     "title": "Hakkımda",
     "techStackTitle": "Teknoloji Yığını",
+    "techStackDescription": "Web arayüzü yayınlamaktan veri işlemeye kadar başvurduğum araçların kategorize görünümü.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Altyapı",
+      "dataScience": "Veri & Makine Öğrenmesi",
+      "apps": "Uygulamalar & Çapraz Platform"
+    },
     "bio": "Veri bilimi, yazılım geliştirme ve istatistiksel modelleme alanlarında güçlü bir ilgiye sahip istatistik lisans öğrencisiyim. Python, R ve SPSS gibi araçları kullanarak verileri eyleme dönüştürülebilir içgörülere dönüştürme konusunda uzmanlaşıyorum.",
     "bio2": "Teknik odağım, React, Next.js, Go ve PostgreSQL gibi teknolojileri kullanarak ölçeklenebilir, verimli ve kullanıcı odaklı web uygulamaları oluşturduğum full-stack geliştirmeye uzanıyor.",
     "details": {
@@ -73,19 +93,34 @@
     "backToProjects": "Projelere Dön",
     "aboutProject": "Bu Proje Hakkında",
     "descriptions": {
-      "wsupp": "WhatsApp pazarlama otomasyonu.",
       "pickin": "Minimalist ve hızlı bir çekiliş sistemi. Gerçek zamanlı güncellemeler, güvenli bir katılım yapısı ve modern bir arayüz sunar.",
       "doraai": "Sağlıkta yarınlara başlayan hayatlar için.",
       "ticaretIstatistik": "Bu proje, İstanbul Ticaret Üniversitesi İstatistik Programını, yapısının, kapsamının ve öğrenciler ile paydaşlar için fırsatların kısa bir özetini sunarak öne çıkarır.",
       "codeShare": "Kodunuzu paylaşabileceğiniz ve para kazanabileceğiniz bir platform."
     },
     "detailDescriptions": {
-      "wsuppDetail": "Wsupp.co, Bun, Hono ve Svelte ile geliştirilen bir WhatsApp pazarlama otomasyon platformudur. İşletmelerin toplu mesaj kampanyalarını yönetmesini, teslimat analitiğini takip etmesini ve Tailwind CSS ile tasarlanmış hızlı, modern bir arayüz üzerinden müşteri etkileşim iş akışlarını otomatikleştirmesini sağlar.",
       "pickinDetail": "Pickin.co, backend tarafında Redis ve PostgreSQL, frontend tarafında Next.js ile desteklenen minimalist ve yüksek performanslı bir çekiliş sistemidir. Gerçek zamanlı çekiliş güncellemeleri, güvenli ve şeffaf bir katılım yapısı ile hız ve güvenilirlik için tasarlanmış şık bir modern arayüz sunar.",
       "doraaiDetail": "DORA AI (Doğumda Risk Analizi), backend tarafında Python ve FastAPI, frontend tarafında Next.js ile geliştirilen yapay zeka destekli bir doğum risk analiz sistemidir. Makine öğrenimi modellerini kullanarak doğum sırasındaki sağlık risklerini tahmin eder ve değerlendirir, tıp profesyonellerinin daha güvenli doğumlar için veriye dayalı kararlar almasına yardımcı olur.",
       "ticaretIstatistikDetail": "Ticaret İstatistik, İstanbul Ticaret Üniversitesi İstatistik Programını tanıtan bir web projesidir. Next.js ve Tailwind CSS ile oluşturulmuş olup, programın müfredatını, öğretim kadrosunu, araştırma alanlarını ve kariyer fırsatlarını potansiyel öğrenciler ve paydaşlar için temiz, erişilebilir bir formatta sunar.",
       "codeShareDetail": "Code Share, React.js ve Tailwind CSS ile oluşturulmuş, geliştiricilerin kod parçacıklarını herkese açık olarak paylaşabildiği bir web platformudur. Çeşitli programlama dillerinde kod örneklerini yayınlamak, keşfetmek ve düzenlemek için basit, sezgisel bir arayüz sunar."
     },
+    "caseStudyTitle": "Vaka İncelemesi",
+    "caseStudy": {
+      "problemTitle": "Problem",
+      "approachTitle": "Yaklaşım",
+      "outcomeTitle": "Sonuç"
+    },
+    "caseStudies": {
+      "pickinProblem": "Geleneksel çekiliş sistemleri şeffaf olmayan çekilişler, gecikmeli katılımcı güncellemeleri ve daha ilk ödül bile duyurulmadan güveni sarsan bütünlük soruları ile boğuşuyordu.",
+      "pickinApproach": "Redis saniye altı çekiliş yayını yaparken PostgreSQL katılımcıların otoriter defterini tutuyor. Next.js frontend güncellemeleri canlı olarak akıtıyor ve kazanan seçimi tek atomik işlemle kaydediliyor — böylece UI ile veritabanı asla birbirinden ayrışamıyor.",
+      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü.",
+      "doraaiProblem": "Birçok klinikte doğum riski değerlendirmesi hâlâ sezgiye ve dağınık kayıtlara dayanıyor, ölçülebilir risk sinyalleri kullanılmıyor ve uzmanlar arası devir teslimler tutarsız kalıyordu.",
+      "doraaiApproach": "Anonimleştirilmiş geçmiş doğum verileri üzerinde eğitilmiş makine öğrenmesi modelleri FastAPI çıkarım servisinden sunuluyor, Next.js klinik panosu her tahminin arkasındaki en etkili risk faktörlerini görünür kılıyor — öneri hiçbir zaman kara kutu değil.",
+      "doraaiOutcome": "Gerçek zamanlı ve açıklanabilir tahminler sunan çalışan bir prototip teslim edildi. Klinisyenlerin geri bildirimlerde ısrarla öne çıkardığı özellik, ham olasılık skoru değil, tahmin bazlı risk faktörü dökümüydü."
+    },
+    "featured": "Öne Çıkan",
+    "all": "Tümü",
+    "searchInAll": "Tüm projelerde ara",
     "searchPlaceholder": "Proje ara...",
     "noProjectsFound": "Filtrelerinize uygun proje bulunamadı.",
     "showingCount": "{total} projeden {count} tanesi gösteriliyor",
@@ -100,9 +135,6 @@
     "nextImage": "Sonraki görsel",
     "closeGallery": "Galeriyi kapat",
     "milestones": {
-      "wsuppMilestone1": "İlk geliştirme ve mimari kurulumu",
-      "wsuppMilestone2": "Mesajlaşma otomasyon motoru tamamlandı",
-      "wsuppMilestone3": "Analitik paneli ve halka açık lansman",
       "pickinMilestone1": "Backend altyapısı ve veritabanı tasarımı",
       "pickinMilestone2": "Gerçek zamanlı çekiliş sistemi uygulandı",
       "pickinMilestone3": "Halka açık beta sürümü",
@@ -115,15 +147,34 @@
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
     }
   },
-  "Repositories": {
-    "title": "Depolar",
-    "loading": "Depolar yükleniyor...",
-    "error": "Depolar yüklenemedi.",
-    "noDescription": "Açıklama belirtilmedi.",
-    "unknown": "Bilinmiyor",
-    "portfolio": "Portfolyo",
-    "oldVersion": "ESKİ SÜRÜM",
-    "archived": "ARŞİVLENDİ"
+  "Contact": {
+    "availability": "Yeni projelere açık",
+    "title": "Birlikte bir şeyler inşa edelim",
+    "subtitle": "Aklında bir proje, keşfedilecek ilginç bir fikir var mı — ya da sadece merhaba demek mi istiyorsun? Yaz gitsin. Her mesajı okuyor ve genellikle bir gün içinde cevap veriyorum.",
+    "formAriaLabel": "İletişim formu",
+    "fields": {
+      "name": "İsim",
+      "email": "E-posta",
+      "message": "Mesaj"
+    },
+    "placeholders": {
+      "name": "Adın",
+      "email": "sen@ornek.com",
+      "message": "Fikrini veya projeni anlat..."
+    },
+    "errors": {
+      "name": "Lütfen adını gir.",
+      "email": "Lütfen geçerli bir e-posta adresi gir.",
+      "message": "Mesajın en az 10 karakter olmalı."
+    },
+    "submit": "Mesajı gönder",
+    "submitted": "Mail uygulaman açılıyor",
+    "disclaimer": "Gönder'e basınca varsayılan mail uygulaman mesaj dolu olarak açılır.",
+    "mailSubject": "{name} portfolyo üzerinden yeni bir mesaj gönderdi",
+    "copyEmail": "E-postayı panoya kopyala",
+    "copied": "Panoya kopyalandı",
+    "downloadResume": "CV'yi indir",
+    "socialTitle": "Veya beni şuralarda bul"
   },
   "NotFound": {
     "title": "404",
@@ -142,6 +193,11 @@
     "select": "Seç"
   },
   "Footer": {
+    "tagline": "Full-stack mühendislik ve veri alanında ihtiyaca özel ürünler geliştiriyorum.",
+    "availability": "Yeni projelere açık",
+    "location": "İstanbul, Türkiye",
+    "quickLinks": "Gezinti",
+    "socialLinks": "Diğer kanallar",
     "cmdkHint": "Komut paletini aç",
     "rights": "Tüm hakları saklıdır."
   },
@@ -155,19 +211,24 @@
     "tailwindcss": "Hızlı UI geliştirme için utility-first CSS framework.",
     "typescript": "JavaScript'in tipli üst kümesi.",
     "golang": "Backend ve sistemler için derlenen dil.",
+    "rust": "Bellek güvenliği ve sıfır-maliyetli soyutlamalarla sistem dili.",
+    "bun": "Hızlı, hepsi bir arada JavaScript runtime ve toolkit.",
+    "tauri": "Web frontend'leriyle küçük ve hızlı masaüstü uygulamaları oluşturmak için framework.",
     "flutter": "Dart ile uygulama oluşturmak için cross-platform UI toolkit.",
+    "reactNative": "React ile native mobil uygulamalar geliştir.",
     "supabase": "Postgres ile açık kaynaklı Firebase alternatifi.",
     "docker": "Uygulama oluşturma ve dağıtım için konteyner platformu.",
     "drizzle": "TypeScript için hafif ve tip güvenli ORM.",
     "mongodb": "Yüksek hacimli JSON-benzeri belgeler için tasarlanmış NoSQL veritabanı.",
     "postgresql": "SQL destekli gelişmiş açık kaynaklı ilişkisel veritabanı.",
-    "tensorflow": "Makine öğrenimi kütüphanesi.",
-    "pytorch": "Derin öğrenme framework'ü.",
     "python": "Genel amaçlı programlama dili.",
     "pandas": "Python için veri işleme kütüphanesi.",
+    "polars": "Rust ile güçlendirilmiş hızlı DataFrame kütüphanesi.",
+    "matplotlib": "Python için temel grafik kütüphanesi.",
+    "seaborn": "Matplotlib üzerine kurulu istatistiksel veri görselleştirme.",
+    "tensorflow": "Makine öğrenimi kütüphanesi.",
+    "pytorch": "Derin öğrenme framework'ü.",
     "scikitlearn": "Python'da makine öğrenimi.",
-    "jupyter": "Python ve veri bilimi için interaktif notebooklar.",
-    "opencv": "Bilgisayar görüşü kütüphanesi.",
     "r": "İstatistiksel hesaplama ve grafik dili."
   }
 }

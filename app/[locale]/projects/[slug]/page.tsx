@@ -20,18 +20,36 @@ export async function generateMetadata({ params }: Props) {
 
   if (!project) return {};
 
-  const t = await getTranslations({ locale, namespace: "Metadata" });
+  const tMeta = await getTranslations({ locale, namespace: "Metadata" });
+  const tProjects = await getTranslations({ locale, namespace: "Projects" });
+
+  const title = `${project.title} – ${tMeta("projects.suffix")}`;
+  const description = tProjects(`descriptions.${project.descriptionKey}`);
+  const url = `https://yigit433.vercel.app/${locale}/projects/${slug}`;
+  const image = `https://yigit433.vercel.app${project.image}`;
 
   return {
-    title: `${project.title} – ${t("projects.suffix")}`,
+    title,
+    description,
     openGraph: {
-      title: `${project.title} – ${t("projects.suffix")}`,
-      url: `https://yigit433.vercel.app/${locale}/projects/${slug}`,
-      siteName: "Yiğit Efe Avcı",
+      title,
+      description,
+      url,
+      siteName: tMeta("siteName"),
+      locale,
+      type: "article" as const,
+      images: [
+        {
+          url: image,
+          alt: project.title,
+        },
+      ],
     },
     twitter: {
-      title: `${project.title} – ${t("projects.suffix")}`,
-      card: "summary" as const,
+      title,
+      description,
+      card: "summary_large_image" as const,
+      images: [image],
     },
   };
 }

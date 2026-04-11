@@ -23,37 +23,45 @@ function isRemoteUrl(url: string): boolean {
   return /^https?:\/\//i.test(url);
 }
 
+interface RemoteData {
+  [key: string]: unknown;
+}
+
 export default function HeroImage() {
   const [finalImageUrl, setFinalImageUrl] = useState<string | null>(null);
 
   const profileSrc = Config.profilePicture.src;
   const fieldPath = Config.profilePicture.field;
-  const isRemote = profileSrc && isRemoteUrl(profileSrc);
+  const isRemote = Boolean(profileSrc && isRemoteUrl(profileSrc));
 
-  interface RemoteData {
-    [key: string]: unknown;
-  }
-
-  const { data, error } = useSWR<RemoteData>(isRemote ? profileSrc : null, fetcher);
+  const { data } = useSWR<RemoteData>(
+    isRemote ? profileSrc : null,
+    fetcher
+  );
 
   useEffect(() => {
-    if (isRemote && data && fieldPath) {
-      const extracted = getNestedValue<string>(data, fieldPath);
-      if (extracted) {
-        setFinalImageUrl(extracted);
+    // Remote: wait for SWR to return data, then pluck the field
+    if (isRemote) {
+      if (data && fieldPath) {
+        const extracted = getNestedValue<string>(data, fieldPath);
+        if (extracted) setFinalImageUrl(extracted);
       }
-    } else {
+      return;
+    }
+
+    // Local: use the path as-is, ensuring a leading slash
+    if (profileSrc) {
       setFinalImageUrl(
-        profileSrc?.startsWith("/") ? profileSrc : `/${profileSrc}`
+        profileSrc.startsWith("/") ? profileSrc : `/${profileSrc}`
       );
     }
-  }, [data, error, profileSrc, isRemote, fieldPath]);
+  }, [data, profileSrc, isRemote, fieldPath]);
 
   return (
     <div
       id="hero-avatar"
-      className={`relative h-52 w-52 rounded-lg bg-gray-600 ${
-        finalImageUrl ? "" : "animate-pulse"
+      className={`relative h-56 w-56 md:h-64 md:w-64 rounded-2xl overflow-hidden ring-1 ring-[color:var(--card-border)] shadow-[var(--shadow-lg)] ${
+        finalImageUrl ? "" : "animate-pulse bg-[color:var(--card-bg)]"
       }`}
     >
       {finalImageUrl && (
@@ -61,7 +69,9 @@ export default function HeroImage() {
           src={finalImageUrl}
           alt="Profile Picture"
           fill
-          className="rounded-lg object-cover"
+          className="object-cover"
+          sizes="(min-width: 768px) 256px, 224px"
+          priority
         />
       )}
     </div>

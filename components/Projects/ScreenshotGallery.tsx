@@ -23,25 +23,25 @@ export default function ScreenshotGallery({
 
   return (
     <div>
-      <h2 className="text-xl font-semibold mb-4">{t("screenshotGallery")}</h2>
+      <h2 className="sr-only">{t("screenshotGallery")}</h2>
 
       <div
-        className="overflow-hidden rounded-xl shadow-lg mb-4 cursor-pointer"
+        className="overflow-hidden rounded-2xl border border-[color:var(--card-border)] shadow-[var(--shadow-lg)] mb-3 cursor-pointer cursor-zoom-in"
         onClick={() => onOpenLightbox(activeIndex)}
       >
         <AnimatePresence mode="wait">
           <motion.div
             key={activeIndex}
-            initial={{ opacity: 0, scale: 0.98 }}
+            initial={{ opacity: 0, scale: 0.99 }}
             animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.98 }}
-            transition={{ type: "spring", stiffness: 200, damping: 20 }}
+            exit={{ opacity: 0, scale: 0.99 }}
+            transition={{ type: "spring", stiffness: 220, damping: 22 }}
           >
             <Image
               src={screenshots[activeIndex]}
               alt={`${title} - ${activeIndex + 1}`}
-              width={1200}
-              height={675}
+              width={1400}
+              height={787}
               className="w-full h-auto object-cover"
             />
           </motion.div>
@@ -54,11 +54,12 @@ export default function ScreenshotGallery({
             <button
               key={i}
               onClick={() => setActiveIndex(i)}
-              className={`flex-shrink-0 rounded-lg overflow-hidden transition-all ${
+              className={`flex-shrink-0 rounded-lg overflow-hidden border transition-colors ${
                 i === activeIndex
-                  ? "ring-2 ring-green-500 opacity-100"
-                  : "opacity-60 hover:opacity-80"
+                  ? "border-[color:var(--accent-ring)]"
+                  : "border-[color:var(--card-border)] opacity-55 hover:opacity-100"
               }`}
+              aria-label={`${title} ${i + 1}`}
             >
               <Image
                 src={src}

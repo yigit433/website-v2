@@ -52,7 +52,7 @@ export default function GalleryLightbox({
 
   return (
     <motion.div
-      className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center"
+      className="fixed inset-0 z-50 bg-[rgba(14,20,32,0.88)] backdrop-blur-md flex items-center justify-center"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
@@ -63,10 +63,10 @@ export default function GalleryLightbox({
           e.stopPropagation();
           onClose();
         }}
-        className="absolute top-4 right-4 text-white/80 hover:text-white z-10"
+        className="absolute top-5 right-5 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 bg-white/5 text-white/80 hover:text-white hover:bg-white/10 transition-colors z-10"
         aria-label={t("closeGallery")}
       >
-        <X className="w-8 h-8" />
+        <X className="w-5 h-5" strokeWidth={1.75} />
       </button>
 
       <button
@@ -74,10 +74,10 @@ export default function GalleryLightbox({
           e.stopPropagation();
           goToPrev();
         }}
-        className="absolute left-4 text-white/80 hover:text-white z-10"
+        className="absolute left-5 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 bg-white/5 text-white/80 hover:text-white hover:bg-white/10 transition-colors z-10"
         aria-label={t("previousImage")}
       >
-        <ChevronLeft className="w-10 h-10" />
+        <ChevronLeft className="w-5 h-5" strokeWidth={1.75} />
       </button>
 
       <div
@@ -110,13 +110,13 @@ export default function GalleryLightbox({
           e.stopPropagation();
           goToNext();
         }}
-        className="absolute right-4 text-white/80 hover:text-white z-10"
+        className="absolute right-5 w-10 h-10 flex items-center justify-center rounded-full border border-white/15 bg-white/5 text-white/80 hover:text-white hover:bg-white/10 transition-colors z-10"
         aria-label={t("nextImage")}
       >
-        <ChevronRight className="w-10 h-10" />
+        <ChevronRight className="w-5 h-5" strokeWidth={1.75} />
       </button>
 
-      <div className="absolute bottom-6 text-white/80 text-sm">
+      <div className="absolute bottom-6 px-3 py-1.5 rounded-full border border-white/15 bg-white/5 text-white/80 text-xs font-medium tabular">
         {t("imageCounter", {
           current: currentIndex + 1,
           total: screenshots.length,

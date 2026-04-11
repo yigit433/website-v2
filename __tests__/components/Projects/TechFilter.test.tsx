@@ -43,8 +43,8 @@ describe("TechFilter", () => {
     const user = userEvent.setup();
     render(<TechFilter {...defaultProps} onToggleTech={onToggleTech} />);
 
-    await user.click(screen.getByText("Bun"));
-    expect(onToggleTech).toHaveBeenCalledWith("Bun");
+    await user.click(screen.getByText("Redis"));
+    expect(onToggleTech).toHaveBeenCalledWith("Redis");
   });
 
   it("shows clear button when search query is active", () => {
@@ -53,7 +53,7 @@ describe("TechFilter", () => {
   });
 
   it("shows clear button when techs are selected", () => {
-    render(<TechFilter {...defaultProps} selectedTechs={["Bun"]} />);
+    render(<TechFilter {...defaultProps} selectedTechs={["Redis"]} />);
     expect(screen.getByText("clearFilters")).toBeInTheDocument();
   });
 

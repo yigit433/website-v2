@@ -22,43 +22,52 @@ export default function EducationTimeline() {
   ];
 
   return (
-    <section className="py-12 px-4 max-w-4xl mx-auto">
+    <section className="py-24 px-6 max-w-3xl mx-auto w-full">
       <motion.h2
-        initial={{ opacity: 0, x: -30 }}
-        whileInView={{ opacity: 1, x: 0 }}
+        initial={{ opacity: 0, y: -10 }}
+        whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
         viewport={{ once: true }}
-        className="text-3xl font-bold mb-8 text-center">
+        className="display text-3xl md:text-4xl mb-10 text-balance"
+      >
         {t("title")}
       </motion.h2>
-      <div className="relative border-l-4 border-[color:var(--color-grey)] pl-6 space-y-12">
+      <div className="relative border-l border-[color:var(--card-border)] pl-8 space-y-10">
         {education.map((item, index) => {
           const isCurrent = item.date.includes(t("current"));
           return (
             <motion.div
               key={index}
-              initial={{ opacity: 0, x: -30 }}
+              initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.4, delay: index * 0.2 }}
+              transition={{ duration: 0.45, delay: index * 0.15, ease: [0.22, 1, 0.36, 1] }}
               viewport={{ once: true }}
               className="relative"
             >
               {isCurrent && (
-                <span className="absolute w-4 h-4 bg-green-400 opacity-75 rounded-full animate-ping left-[-10px] top-2" />
+                <span className="absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-3" />
               )}
-              <div className="absolute w-4 h-4 bg-green-500 border-2 border-[color:var(--card-bg)] rounded-full left-[-10px] top-2 shadow" />
-
               <div
-                className="relative p-6 rounded-xl shadow-md hover:shadow-lg transition-all duration-300"
-                style={{ backgroundColor: "var(--card-bg)", color: "var(--foreground)" }}
-              >
-                <span className="absolute right-4 top-4 text-xs font-medium text-gradient-animated">
-                  {item.date}
-                </span>
+                className={`absolute w-3 h-3 rounded-full left-[-34px] top-3 ring-4 ring-[color:var(--background)] ${
+                  isCurrent
+                    ? "bg-[color:var(--accent)]"
+                    : "bg-[color:var(--color-grey)]"
+                }`}
+              />
 
-                <h3 className="text-xl font-semibold">{item.school}</h3>
-                <p className="text-sm opacity-80">{item.degree}</p>
-                <p className="mt-2 opacity-90">{item.description}</p>
+              <div className="card card-hover p-6 md:p-7">
+                <div className="flex flex-wrap items-start justify-between gap-3 mb-2">
+                  <h3 className="display text-xl md:text-[1.35rem]">{item.school}</h3>
+                  <span className="text-xs font-medium tabular text-[color:var(--muted-foreground)] tracking-wide">
+                    {item.date}
+                  </span>
+                </div>
+                <p className="text-sm font-medium text-[color:var(--accent)]">
+                  {item.degree}
+                </p>
+                <p className="mt-3 text-[color:var(--muted-foreground)] leading-relaxed text-pretty">
+                  {item.description}
+                </p>
               </div>
             </motion.div>
           );

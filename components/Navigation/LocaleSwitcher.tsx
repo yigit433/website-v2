@@ -1,16 +1,33 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, type ComponentType } from "react";
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
+import TR from "country-flag-icons/react/3x2/TR";
+import GB from "country-flag-icons/react/3x2/GB";
+import DE from "country-flag-icons/react/3x2/DE";
+import AL from "country-flag-icons/react/3x2/AL";
 
-const localeData: Record<string, { label: string; flag: string }> = {
-  tr: { label: "TR", flag: "\u{1F1F9}\u{1F1F7}" },
-  en: { label: "EN", flag: "\u{1F1EC}\u{1F1E7}" },
-  de: { label: "DE", flag: "\u{1F1E9}\u{1F1EA}" },
-  sq: { label: "SQ", flag: "\u{1F1E6}\u{1F1F1}" },
+type FlagComponent = ComponentType<{ className?: string; title?: string }>;
+
+const localeData: Record<string, { label: string; Flag: FlagComponent }> = {
+  tr: { label: "TR", Flag: TR as FlagComponent },
+  en: { label: "EN", Flag: GB as FlagComponent },
+  de: { label: "DE", Flag: DE as FlagComponent },
+  sq: { label: "SQ", Flag: AL as FlagComponent },
 };
+
+function FlagBadge({ Flag, title }: { Flag: FlagComponent; title: string }) {
+  return (
+    <span className="inline-block w-5 h-[14px] overflow-hidden rounded-[2px] ring-1 ring-[color:var(--card-border)]">
+      <Flag
+        title={title}
+        className="block w-full h-full object-cover"
+      />
+    </span>
+  );
+}
 
 export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean }) {
   const locale = useLocale();
@@ -36,41 +53,44 @@ export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean })
 
   if (mobile) {
     return (
-      <div className="flex items-center gap-1">
-        {routing.locales.map((loc) => (
-          <button
-            key={loc}
-            onClick={() => handleChange(loc)}
-            className={`px-2 py-1 text-xs font-bold rounded transition-opacity ${
-              locale === loc ? "opacity-100" : "opacity-50 hover:opacity-75"
-            }`}
-            style={{
-              backgroundColor: locale === loc ? "var(--btn-hover-bg)" : "var(--btn-bg)",
-              color: locale === loc ? "var(--btn-hover-text)" : "var(--btn-text)",
-            }}
-          >
-            <span className="mr-1">{localeData[loc].flag}</span>
-            {localeData[loc].label}
-          </button>
-        ))}
+      <div className="flex items-center gap-1.5">
+        {routing.locales.map((loc) => {
+          const { label, Flag } = localeData[loc];
+          const isActive = locale === loc;
+          return (
+            <button
+              key={loc}
+              onClick={() => handleChange(loc)}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium rounded-md border transition-colors ${
+                isActive
+                  ? "border-[color:var(--accent-ring)] bg-[color:var(--accent-soft)] text-[color:var(--foreground)]"
+                  : "border-[color:var(--card-border)] text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)]"
+              }`}
+              aria-pressed={isActive}
+            >
+              <FlagBadge Flag={Flag} title={label} />
+              <span>{label}</span>
+            </button>
+          );
+        })}
       </div>
     );
   }
+
+  const current = localeData[locale];
 
   return (
     <div ref={ref} className="relative">
       <button
         onClick={() => setOpen((prev) => !prev)}
-        className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-sm font-medium transition-all duration-200 hover:opacity-80"
-        style={{
-          backgroundColor: "var(--btn-bg)",
-          color: "var(--btn-text)",
-        }}
+        className="inline-flex items-center gap-2 h-9 px-2.5 rounded-lg text-xs font-medium border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)] hover:bg-[color:var(--accent-soft)] transition-colors"
+        aria-haspopup="listbox"
+        aria-expanded={open}
       >
-        <span className="text-base leading-none">{localeData[locale].flag}</span>
-        <span>{localeData[locale].label}</span>
+        <FlagBadge Flag={current.Flag} title={current.label} />
+        <span>{current.label}</span>
         <svg
-          className={`w-3 h-3 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`w-3 h-3 opacity-60 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
           fill="none"
           stroke="currentColor"
           strokeWidth="2.5"
@@ -82,27 +102,29 @@ export default function LocaleSwitcher({ mobile = false }: { mobile?: boolean })
 
       {open && (
         <div
-          className="absolute right-0 mt-2 w-36 rounded-xl shadow-lg border border-white/10 backdrop-blur-xl overflow-hidden z-50"
-          style={{ backgroundColor: "var(--card-bg)" }}
+          role="listbox"
+          className="absolute right-0 mt-2 w-40 rounded-xl overflow-hidden z-50 border border-[color:var(--card-border)] bg-[color:var(--card-bg)] backdrop-blur-xl shadow-[var(--shadow-lg)]"
         >
-          {routing.locales.map((loc) => (
-            <button
-              key={loc}
-              onClick={() => handleChange(loc)}
-              className={`w-full flex items-center gap-2.5 px-3 py-2.5 text-sm transition-colors duration-150 ${
-                locale === loc
-                  ? "font-semibold opacity-100"
-                  : "opacity-70 hover:opacity-100"
-              }`}
-              style={{
-                backgroundColor: locale === loc ? "var(--btn-hover-bg)" : "transparent",
-                color: locale === loc ? "var(--btn-hover-text)" : "var(--foreground)",
-              }}
-            >
-              <span className="text-lg leading-none">{localeData[loc].flag}</span>
-              <span>{localeData[loc].label}</span>
-            </button>
-          ))}
+          {routing.locales.map((loc) => {
+            const { label, Flag } = localeData[loc];
+            const isActive = locale === loc;
+            return (
+              <button
+                key={loc}
+                role="option"
+                aria-selected={isActive}
+                onClick={() => handleChange(loc)}
+                className={`w-full flex items-center gap-2.5 px-3 py-2.5 text-sm transition-colors ${
+                  isActive
+                    ? "font-medium text-[color:var(--foreground)] bg-[color:var(--accent-soft)]"
+                    : "text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] hover:bg-[color:var(--accent-soft)]"
+                }`}
+              >
+                <FlagBadge Flag={Flag} title={label} />
+                <span>{label}</span>
+              </button>
+            );
+          })}
         </div>
       )}
     </div>

@@ -2,11 +2,24 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale, getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { ThemeProvider } from "next-themes";
+import { Geist, Geist_Mono } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import Navbar from "@/components/Navigation/Navbar";
 import PageTransition from "@/components/PageTransition";
 import CommandPaletteProvider from "@/components/CommandPalette/CommandPaletteProvider";
 import Footer from "@/components/Footer";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+  display: "swap",
+});
 
 type Props = {
   children: React.ReactNode;
@@ -28,13 +41,18 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning>
-      <body>
+    <html
+      lang={locale}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
+      <body className="antialiased">
+        <div className="noise-overlay" aria-hidden="true" />
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
             <Navbar />
             <CommandPaletteProvider />
-            <main className="pt-20">
+            <main className="pt-24 pb-8 min-h-dvh">
               <PageTransition>{children}</PageTransition>
             </main>
             <Footer />

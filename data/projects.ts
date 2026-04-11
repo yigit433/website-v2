@@ -1,5 +1,11 @@
 export type Milestone = { date: string; labelKey: string };
 
+export type CaseStudy = {
+  problemKey: string;
+  approachKey: string;
+  outcomeKey: string;
+};
+
 export type Project = {
   title: string;
   slug: string;
@@ -11,28 +17,11 @@ export type Project = {
   screenshots: string[];
   startDate: string;
   milestones: Milestone[];
+  featured?: boolean;
+  caseStudy?: CaseStudy;
 };
 
 export const projects: Project[] = [
-  {
-    title: "Wsupp.co",
-    slug: "wsupp",
-    descriptionKey: "wsupp",
-    detailDescriptionKey: "wsuppDetail",
-    technologies: ["Bun", "Hono", "Typescript", "Tailwind CSS", "Svelte"],
-    image: "/WsuppBanner.webp",
-    buttons: [
-      { nameKey: "github", to: "https://github.com/Wsupp" },
-      { nameKey: "visitSite", to: "https://wsupp.co" },
-    ],
-    screenshots: ["/WsuppBanner.webp", "/WsuppBanner.webp", "/WsuppBanner.webp"],
-    startDate: "2024-06",
-    milestones: [
-      { date: "2024-06", labelKey: "wsuppMilestone1" },
-      { date: "2024-08", labelKey: "wsuppMilestone2" },
-      { date: "2024-11", labelKey: "wsuppMilestone3" },
-    ],
-  },
   {
     title: "Pickin.co",
     slug: "pickin",
@@ -48,6 +37,12 @@ export const projects: Project[] = [
       { date: "2024-05", labelKey: "pickinMilestone2" },
       { date: "2024-07", labelKey: "pickinMilestone3" },
     ],
+    featured: true,
+    caseStudy: {
+      problemKey: "pickinProblem",
+      approachKey: "pickinApproach",
+      outcomeKey: "pickinOutcome",
+    },
   },
   {
     title: "DORA AI",
@@ -67,6 +62,12 @@ export const projects: Project[] = [
       { date: "2024-04", labelKey: "doraaiMilestone2" },
       { date: "2024-09", labelKey: "doraaiMilestone3" },
     ],
+    featured: true,
+    caseStudy: {
+      problemKey: "doraaiProblem",
+      approachKey: "doraaiApproach",
+      outcomeKey: "doraaiOutcome",
+    },
   },
   {
     title: "Ticaret İstatistik",
@@ -108,6 +109,16 @@ export const projects: Project[] = [
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
+}
+
+export function getFeaturedProjects(maxCount = 3): Project[] {
+  const flagged = projects.filter((p) => p.featured);
+  if (flagged.length >= maxCount) return flagged.slice(0, maxCount);
+  // Fallback: top up with the most recent projects so the section always fills
+  const rest = projects
+    .filter((p) => !p.featured)
+    .sort((a, b) => b.startDate.localeCompare(a.startDate));
+  return [...flagged, ...rest].slice(0, maxCount);
 }
 
 export function getAllProjectSlugs(): string[] {

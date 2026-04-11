@@ -3,6 +3,14 @@
 import { useCallback, useEffect, useState } from "react";
 import CommandPalette from "./CommandPalette";
 
+export const COMMAND_PALETTE_EVENT = "yigit433:open-command-palette";
+
+/** Programmatically open the command palette from anywhere on the client. */
+export function openCommandPalette() {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new CustomEvent(COMMAND_PALETTE_EVENT));
+}
+
 export default function CommandPaletteProvider() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -15,7 +23,12 @@ export default function CommandPaletteProvider() {
 
   useEffect(() => {
     document.addEventListener("keydown", handleKeyDown);
-    return () => document.removeEventListener("keydown", handleKeyDown);
+    const onOpen = () => setIsOpen(true);
+    window.addEventListener(COMMAND_PALETTE_EVENT, onOpen);
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      window.removeEventListener(COMMAND_PALETTE_EVENT, onOpen);
+    };
   }, [handleKeyDown]);
 
   return (

@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portofoli",
-      "description": "Një portofol që tregon ëndrrat e mia përmes kodit"
+      "title": "Yiğit Efe Avcı — Zhvillues Full-stack",
+      "description": "Portofoli i Yiğit Efe Avcı — një zhvillues full-stack dhe student i statistikës që ndërton produkte ueb me Next.js, Go dhe Python."
     },
     "aboutMe": {
       "title": "Rreth Meje – Yiğit Efe Avcı",
@@ -11,17 +12,29 @@
       "twitterDescription": "Informacion i detajuar rreth një zhvilluesi të fokusuar në projekte full-stack dhe IA."
     },
     "projects": {
+      "title": "Projektet – Yiğit Efe Avcı",
+      "description": "Një përzgjedhje e kujdesshme e projekteve që kam ndërtuar — aplikacione ueb të publikuara, mjete të dhënash dhe eksperimente në full-stack dhe mësim të makinës.",
       "suffix": "Projekt – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Kontakt – Yiğit Efe Avcı",
+      "description": "Le të ndërtojmë diçka së bashku. Dërgo një mesazh, kopjo emailin tim ose më gjej në rrjetet sociale."
     }
   },
   "Navigation": {
     "home": "Ballina",
-    "aboutMe": "Rreth Meje",
     "projects": "Projektet",
-    "repositories": "Depot"
+    "aboutMe": "Rreth Meje",
+    "contact": "Kontakti"
   },
   "Home": {
     "selfTaught": "Vetëmësuar",
+    "availability": "I disponueshëm për projekte të reja",
+    "viewProjects": "Shiko projektet",
+    "getInTouch": "Më kontaktoni",
+    "featuredProjectsTitle": "Projekte të Zgjedhura",
+    "featuredProjectsDescription": "Një përzgjedhje projektesh të publikuara — aktivisht të mirëmbajtura dhe në funksion prodhues.",
+    "seeAllProjects": "Shiko të gjitha projektet",
     "techStackTitle": "Teknologjitë",
     "techStackDescription": "Teknologjitë kryesore që përdor gjatë gjithë ciklit të dizajnit, zhvillimit dhe shpërndarjes."
   },
@@ -50,6 +63,13 @@
   "AboutMe": {
     "title": "Rreth Meje",
     "techStackTitle": "Teknologjitë",
+    "techStackDescription": "Një pamje e kategorizuar e mjeteve që përdor — nga publikimi i ndërfaqeve ueb deri te përpunimi i të dhënave.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Infrastrukturë",
+      "dataScience": "Të dhëna & Mësim i Makinës",
+      "apps": "Aplikacione & Ndër-platformë"
+    },
     "bio": "Jam student i statistikës me interes të fortë në shkencën e të dhënave, zhvillimin e softuerit dhe modelimin statistikor. Jam i specializuar në transformimin e të dhënave në njohuri të zbatueshme duke përdorur mjete si Python, R dhe SPSS.",
     "bio2": "Fokusi im teknik shtrihet në zhvillimin full-stack, ku përdor teknologji si React, Next.js, Go dhe PostgreSQL për të ndërtuar aplikacione ueb të shkallëzueshme, efikase dhe të orientuara nga përdoruesi.",
     "details": {
@@ -73,19 +93,34 @@
     "backToProjects": "Kthehu te Projektet",
     "aboutProject": "Rreth Këtij Projekti",
     "descriptions": {
-      "wsupp": "Automatizimi i marketingut në WhatsApp.",
       "pickin": "Një sistem shortesh minimalist dhe i shpejtë. Ofron përditësime në kohë reale, një strukturë pjesëmarrjeje të sigurt dhe një ndërfaqe moderne.",
       "doraai": "Për jetë që fillojnë të nesërmen në shëndet.",
       "ticaretIstatistik": "Ky projekt thekson Programin e Statistikës të Universitetit të Tregtisë të Stambollit, duke ofruar një përmbledhje të shkurtër të strukturës, fushëveprimit dhe mundësive për studentët dhe palët e interesuara.",
       "codeShare": "Një platformë ku mund të ndani kodin tuaj dhe të fitoni para."
     },
     "detailDescriptions": {
-      "wsuppDetail": "Wsupp.co është një platformë automatizimi i marketingut në WhatsApp e ndërtuar me Bun, Hono dhe Svelte. Mundëson bizneset të menaxhojnë fushata mesazhesh masive, të ndjekin analitikën e dorëzimit dhe të automatizojnë rrjedhat e punës së angazhimit të klientëve përmes një ndërfaqeje moderne dhe të shpejtë të stilizuar me Tailwind CSS.",
       "pickinDetail": "Pickin.co është një sistem shortesh minimalist dhe me performancë të lartë i mundësuar nga Redis dhe PostgreSQL në backend me një frontend Next.js. Ofron përditësime të shorteshit në kohë reale, një strukturë pjesëmarrjeje të sigurt dhe transparente, si dhe një ndërfaqe moderne elegante të projektuar për shpejtësi dhe besueshmëri.",
       "doraaiDetail": "DORA AI (Doğumda Risk Analizi) është një sistem analize të rrezikut të lindjes i mundësuar nga inteligjenca artificiale, i ndërtuar me Python dhe FastAPI në backend dhe Next.js në frontend. Përdor modele të mësimit të makinerisë për të parashikuar dhe vlerësuar rreziqet shëndetësore gjatë lindjes, duke ndihmuar profesionistët mjekësorë të marrin vendime të bazuara në të dhëna për lindje më të sigurta.",
       "ticaretIstatistikDetail": "Ticaret İstatistik është një projekt ueb që prezanton Programin e Statistikës të Universitetit të Tregtisë të Stambollit. I ndërtuar me Next.js dhe Tailwind CSS, paraqet kurrikulën e programit, stafin akademik, fushat e kërkimit dhe mundësitë e karrierës në një format të pastër dhe të aksesueshëm për studentët e ardhshëm dhe palët e interesuara.",
       "codeShareDetail": "Code Share është një platformë ueb e ndërtuar me React.js dhe Tailwind CSS ku zhvilluesit mund të ndajnë fragmentet e tyre të kodit publikisht. Ofron një ndërfaqe të thjeshtë dhe intuitive për publikimin, zbulimin dhe organizimin e shembujve të kodit në gjuhë të ndryshme programimi."
     },
+    "caseStudyTitle": "Studim Rasti",
+    "caseStudy": {
+      "problemTitle": "Problemi",
+      "approachTitle": "Qasja",
+      "outcomeTitle": "Rezultati"
+    },
+    "caseStudies": {
+      "pickinProblem": "Sistemet tradicionale të shorteve vuanin nga shorte të paqarta, përditësime të vonuara të pjesëmarrësve dhe pyetje integriteti që gërryenin besimin para se të shpallej edhe një çmim i vetëm.",
+      "pickinApproach": "Redis kryen transmetimin e shortit në mënyrë nën-sekonde ndërsa PostgreSQL është regjistri autoritativ i pjesëmarrësve. Një frontend Next.js transmeton përditësimet në kohë reale dhe zgjedhja e fituesit kryhet në një transaksion të vetëm atomik — kështu UI dhe baza e të dhënave nuk mund të ndryshojnë kurrë.",
+      "pickinOutcome": "Publikon një rrjedhë pjesëmarrjeje të verifikueshme ku çdo shorte mund të riluhet nga regjistri. Mekanika transparente u bë argumenti kryesor i shitjes në bisedat e para me partnerët.",
+      "doraaiProblem": "Vlerësimi i rrezikut të lindjes në shumë klinika ende mbështetet në intuitë dhe në të dhëna të shpërndara, duke lënë të papërdorura sinjalet e matshme të rrezikut dhe duke bërë transferimet ndër-specialiste të paqëndrueshme.",
+      "doraaiApproach": "Modele të mësimit të makinerisë të stërvitura mbi të dhëna historike të anonimizuara të lindjes, të shërbyera përmes një endpoint inferimi FastAPI, me një panel klinik Next.js që nxjerr në pah faktorët kryesorë të rrezikut që qëndrojnë prapa çdo parashikimi — kështu rekomandimi nuk është kurrë një kuti e zezë.",
+      "doraaiOutcome": "Dorëzoi një prototip funksional që shërben parashikime të shpjegueshme në kohë reale. Zbërthimi i faktorëve të rrezikut për çdo parashikim — jo rezultati i papërpunuar i probabilitetit — ishte veçoria që klinicistët e theksonin vazhdimisht në reagime."
+    },
+    "featured": "Të zgjedhura",
+    "all": "Të gjitha",
+    "searchInAll": "Kërko në të gjitha projektet",
     "searchPlaceholder": "Kërko projekte...",
     "noProjectsFound": "Asnjë projekt nuk përputhet me filtrat tuaja.",
     "showingCount": "Duke shfaqur {count} nga {total} projekte",
@@ -100,9 +135,6 @@
     "nextImage": "Imazhi tjetër",
     "closeGallery": "Mbyll galerinë",
     "milestones": {
-      "wsuppMilestone1": "Zhvillimi fillestar dhe konfigurimi i arkitekturës",
-      "wsuppMilestone2": "Motori i automatizimit të mesazheve u përfundua",
-      "wsuppMilestone3": "Paneli analitik dhe lançimi publik",
       "pickinMilestone1": "Infrastruktura backend dhe dizajni i bazës së të dhënave",
       "pickinMilestone2": "Sistemi i shorteshit në kohë reale u implementua",
       "pickinMilestone3": "Versioni beta publik",
@@ -115,15 +147,34 @@
       "codeshareMilestone2": "Publikimi publik me veçoritë e ndarjes së kodit"
     }
   },
-  "Repositories": {
-    "title": "Depot",
-    "loading": "Po ngarkohen depot...",
-    "error": "Depot nuk u ngarkuan.",
-    "noDescription": "Nuk ka përshkrim.",
-    "unknown": "E panjohur",
-    "portfolio": "Portofoli",
-    "oldVersion": "VERSION I VJETËR",
-    "archived": "ARKIVUAR"
+  "Contact": {
+    "availability": "I disponueshëm për projekte të reja",
+    "title": "Le të ndërtojmë diçka së bashku",
+    "subtitle": "Ke një projekt në mendje, një ide interesante për të eksploruar, apo thjesht dëshiron të thuash përshëndetje? Shkruaj një rresht — i lexoj të gjitha mesazhet dhe zakonisht përgjigjem brenda një dite.",
+    "formAriaLabel": "Formulari i kontaktit",
+    "fields": {
+      "name": "Emri",
+      "email": "Email",
+      "message": "Mesazhi"
+    },
+    "placeholders": {
+      "name": "Emri yt",
+      "email": "ti@shembull.com",
+      "message": "Më trego për idenë ose projektin tënd..."
+    },
+    "errors": {
+      "name": "Ju lutem shkruaj emrin tënd.",
+      "email": "Ju lutem shkruaj një adresë emaili të vlefshme.",
+      "message": "Mesazhi duhet të ketë të paktën 10 karaktere."
+    },
+    "submit": "Dërgo mesazhin",
+    "submitted": "Po hapet klienti yt i postës",
+    "disclaimer": "Kur shtyp Dërgo, klienti yt i parazgjedhur i postës hapet me mesazhin tashmë të plotësuar.",
+    "mailSubject": "Mesazh i ri nga {name} përmes portfolit",
+    "copyEmail": "Kopjo emailin në clipboard",
+    "copied": "U kopjua në clipboard",
+    "downloadResume": "Shkarko CV-në",
+    "socialTitle": "Ose më gjej në"
   },
   "NotFound": {
     "title": "404",
@@ -142,6 +193,11 @@
     "select": "Zgjidh"
   },
   "Footer": {
+    "tagline": "Ndërtoj produkte të personalizuara në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
+    "availability": "I disponueshëm për projekte të reja",
+    "location": "Stamboll, Turqi",
+    "quickLinks": "Navigimi",
+    "socialLinks": "Diku tjetër",
     "cmdkHint": "Hap paletën e komandave",
     "rights": "Të gjitha të drejtat e rezervuara."
   },
@@ -155,19 +211,24 @@
     "tailwindcss": "Framework CSS utility-first për zhvillim të shpejtë UI.",
     "typescript": "Superset i tipizuar i JavaScript.",
     "golang": "Gjuhë e kompiluar për backend dhe sisteme.",
+    "rust": "Gjuhë sistemesh me siguri të kujtesës dhe abstraksione pa kosto.",
+    "bun": "Runtime dhe toolkit i shpejtë gjithçka-në-një për JavaScript.",
+    "tauri": "Framework për ndërtimin e aplikacioneve desktop të vogla dhe të shpejta me frontend-e ueb.",
     "flutter": "Toolkit UI cross-platform për ndërtimin e aplikacioneve me Dart.",
+    "reactNative": "Ndërto aplikacione mobile native me React.",
     "supabase": "Alternativë Firebase me burim të hapur me Postgres.",
     "docker": "Platformë kontejnerësh për ndërtimin dhe shpërndarjen e aplikacioneve.",
     "drizzle": "ORM e lehtë dhe e sigurt në tipe për TypeScript.",
     "mongodb": "Bazë të dhënash NoSQL për dokumente JSON me volum të lartë.",
     "postgresql": "Bazë të dhënash relacionale e avancuar me burim të hapur me mbështetje SQL.",
-    "tensorflow": "Bibliotekë për mësimin e makinerisë.",
-    "pytorch": "Framework për mësimin e thellë.",
     "python": "Gjuhë programimi me përdorim të përgjithshëm.",
     "pandas": "Bibliotekë manipulimi të dhënash për Python.",
+    "polars": "Bibliotekë e shpejtë DataFrame e mundësuar nga Rust.",
+    "matplotlib": "Bibliotekë themelore grafikimi për Python.",
+    "seaborn": "Vizualizim statistikor i të dhënave i ndërtuar mbi matplotlib.",
+    "tensorflow": "Bibliotekë për mësimin e makinerisë.",
+    "pytorch": "Framework për mësimin e thellë.",
     "scikitlearn": "Mësimi i makinerisë në Python.",
-    "jupyter": "Fletore interaktive për Python dhe shkencën e të dhënave.",
-    "opencv": "Bibliotekë për vizionin kompjuterik.",
     "r": "Gjuhë për llogaritje statistikore dhe grafikë."
   }
 }

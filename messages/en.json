@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portfolio",
-      "description": "A portfolio that tells my dreams through code"
+      "title": "Yiğit Efe Avcı — Full-stack Developer",
+      "description": "Portfolio of Yiğit Efe Avcı — a full-stack developer and statistics student building web products with Next.js, Go, and Python."
     },
     "aboutMe": {
       "title": "About Me – Yiğit Efe Avcı",
@@ -11,17 +12,29 @@
       "twitterDescription": "Detailed information about a developer focused on full-stack and AI projects."
     },
     "projects": {
+      "title": "Projects – Yiğit Efe Avcı",
+      "description": "A curated selection of projects I've built — shipped web apps, data tools, and experiments across full-stack and machine learning.",
       "suffix": "Project – Yiğit Efe Avcı"
+    },
+    "contact": {
+      "title": "Contact – Yiğit Efe Avcı",
+      "description": "Let's build something together. Send a message, copy my email, or find me on social."
     }
   },
   "Navigation": {
     "home": "Home",
-    "aboutMe": "About me",
     "projects": "Projects",
-    "repositories": "Repositories"
+    "aboutMe": "About me",
+    "contact": "Contact"
   },
   "Home": {
     "selfTaught": "Self-taught",
+    "availability": "Available for new projects",
+    "viewProjects": "View Projects",
+    "getInTouch": "Get in touch",
+    "featuredProjectsTitle": "Featured Work",
+    "featuredProjectsDescription": "A selection of shipped projects — actively maintained and running in production.",
+    "seeAllProjects": "See all projects",
     "techStackTitle": "Tech Stack",
     "techStackDescription": "Core technologies I rely on throughout the design, development, and delivery lifecycle."
   },
@@ -50,6 +63,13 @@
   "AboutMe": {
     "title": "About Me",
     "techStackTitle": "Technology Stack",
+    "techStackDescription": "A categorized view of the tools I reach for — from shipping web interfaces to crunching data.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Infrastructure",
+      "dataScience": "Data & Machine Learning",
+      "apps": "Apps & Cross-platform"
+    },
     "bio": "I am a statistics undergraduate with a strong interest in data science, software development, and statistical modeling. I specialize in transforming data into actionable insights using tools like Python, R, and SPSS.",
     "bio2": "My technical focus extends to full-stack development, where I utilize technologies such as React, Next.js, Go, and PostgreSQL to build scalable, efficient, and user-centric web applications.",
     "details": {
@@ -73,19 +93,34 @@
     "backToProjects": "Back to Projects",
     "aboutProject": "About This Project",
     "descriptions": {
-      "wsupp": "WhatsApp marketing automation.",
       "pickin": "A minimalist and fast lottery system. It offers real-time updates, a secure participation structure, and a modern interface.",
       "doraai": "For lives that start tomorrows in health.",
       "ticaretIstatistik": "This project highlights the Istanbul Commerce University Statistics Program, offering a concise overview of its structure, scope, and opportunities for students and stakeholders.",
       "codeShare": "A platform where you can share your code and earn money."
     },
     "detailDescriptions": {
-      "wsuppDetail": "Wsupp.co is a WhatsApp marketing automation platform built with Bun, Hono, and Svelte. It enables businesses to manage bulk messaging campaigns, track delivery analytics, and automate customer engagement workflows through a fast, modern interface styled with Tailwind CSS.",
       "pickinDetail": "Pickin.co is a minimalist and high-performance lottery system powered by Redis and PostgreSQL on the backend with a Next.js frontend. It provides real-time draw updates, a secure and transparent participation structure, and a sleek modern interface designed for speed and reliability.",
       "doraaiDetail": "DORA AI (Doğumda Risk Analizi) is an AI-powered birth risk analysis system built with Python and FastAPI on the backend and Next.js on the frontend. It uses machine learning models to predict and assess health risks during childbirth, helping medical professionals make data-driven decisions for safer deliveries.",
       "ticaretIstatistikDetail": "Ticaret İstatistik is a web project showcasing the Istanbul Commerce University Statistics Program. Built with Next.js and Tailwind CSS, it presents the program's curriculum, faculty, research areas, and career opportunities in a clean, accessible format for prospective students and stakeholders.",
       "codeShareDetail": "Code Share is a web platform built with React.js and Tailwind CSS where developers can share their code snippets publicly. It provides a simple, intuitive interface for publishing, discovering, and organizing code examples across various programming languages."
     },
+    "caseStudyTitle": "Case Study",
+    "caseStudy": {
+      "problemTitle": "Problem",
+      "approachTitle": "Approach",
+      "outcomeTitle": "Outcome"
+    },
+    "caseStudies": {
+      "pickinProblem": "Traditional lottery systems suffered from opaque draws, laggy participant updates, and integrity questions that eroded trust before a single prize was even announced.",
+      "pickinApproach": "Redis handles sub-second draw broadcasting while PostgreSQL is the authoritative participant ledger. A Next.js frontend streams updates live, and winner selection commits in a single atomic transaction so the UI and the database can never disagree.",
+      "pickinOutcome": "Ships a verifiable participation flow where every draw can be replayed from the ledger. The transparent mechanics became the main selling point in early partner conversations.",
+      "doraaiProblem": "Birth risk assessment in many clinics still leans on intuition and scattered records, leaving measurable risk signals unused and making cross-specialist handoffs inconsistent.",
+      "doraaiApproach": "Machine learning models trained on anonymized historical birth data, served through a FastAPI inference endpoint, with a Next.js clinical dashboard that surfaces the top contributing risk factors behind every prediction — so the recommendation is never a black box.",
+      "doraaiOutcome": "Delivered a working prototype serving explainable predictions in real time. The per-prediction risk-factor breakdown — not the raw probability score — was the feature clinicians consistently highlighted in feedback."
+    },
+    "featured": "Featured",
+    "all": "All",
+    "searchInAll": "Search in all projects",
     "searchPlaceholder": "Search projects...",
     "noProjectsFound": "No projects match your filters.",
     "showingCount": "Showing {count} of {total} projects",
@@ -100,9 +135,6 @@
     "nextImage": "Next image",
     "closeGallery": "Close gallery",
     "milestones": {
-      "wsuppMilestone1": "Initial development and architecture setup",
-      "wsuppMilestone2": "Messaging automation engine completed",
-      "wsuppMilestone3": "Analytics dashboard and public launch",
       "pickinMilestone1": "Backend infrastructure and database design",
       "pickinMilestone2": "Real-time draw system implemented",
       "pickinMilestone3": "Public beta release",
@@ -115,15 +147,34 @@
       "codeshareMilestone2": "Public release with code sharing features"
     }
   },
-  "Repositories": {
-    "title": "Repositories",
-    "loading": "Loading repositories...",
-    "error": "Failed to load repositories.",
-    "noDescription": "No description provided.",
-    "unknown": "Unknown",
-    "portfolio": "Portfolio",
-    "oldVersion": "OLD VERSION",
-    "archived": "ARCHIVED"
+  "Contact": {
+    "availability": "Available for new projects",
+    "title": "Let's build something together",
+    "subtitle": "Have a project in mind, an interesting idea to explore, or just want to say hi? Drop a line — I read every message and usually reply within a day.",
+    "formAriaLabel": "Contact form",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "you@example.com",
+      "message": "Tell me about your idea or project..."
+    },
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "message": "Your message should be at least 10 characters."
+    },
+    "submit": "Send message",
+    "submitted": "Opening your mail client",
+    "disclaimer": "Submitting opens your default mail client with the message pre-filled.",
+    "mailSubject": "New message from {name} via portfolio",
+    "copyEmail": "Copy email to clipboard",
+    "copied": "Copied to clipboard",
+    "downloadResume": "Download resume",
+    "socialTitle": "Or find me on"
   },
   "NotFound": {
     "title": "404",
@@ -142,6 +193,11 @@
     "select": "Select"
   },
   "Footer": {
+    "tagline": "Building tailor-made products at the intersection of full-stack engineering and data.",
+    "availability": "Available for new projects",
+    "location": "Istanbul, Türkiye",
+    "quickLinks": "Navigation",
+    "socialLinks": "Elsewhere",
     "cmdkHint": "Open command palette",
     "rights": "All rights reserved."
   },
@@ -155,19 +211,24 @@
     "tailwindcss": "Utility-first CSS framework for rapid UI dev.",
     "typescript": "Typed superset of JavaScript.",
     "golang": "Compiled language for backend and systems.",
+    "rust": "Systems language with memory safety and zero-cost abstractions.",
+    "bun": "Fast all-in-one JavaScript runtime and toolkit.",
+    "tauri": "Framework for building tiny, fast desktop apps with web frontends.",
     "flutter": "Cross-platform UI toolkit for building apps with Dart.",
+    "reactNative": "Build native mobile apps with React.",
     "supabase": "Open source Firebase alternative with Postgres.",
     "docker": "Container platform for building and deploying applications.",
     "drizzle": "Lightweight and type-safe ORM for TypeScript.",
     "mongodb": "NoSQL database designed for high-volume JSON-like documents.",
     "postgresql": "Advanced open-source relational database with SQL support.",
-    "tensorflow": "Machine learning library.",
-    "pytorch": "Deep learning framework.",
     "python": "General-purpose programming language.",
     "pandas": "Data manipulation library for Python.",
+    "polars": "Fast DataFrame library powered by Rust.",
+    "matplotlib": "Foundational plotting library for Python.",
+    "seaborn": "Statistical data visualization built on top of matplotlib.",
+    "tensorflow": "Machine learning library.",
+    "pytorch": "Deep learning framework.",
     "scikitlearn": "Machine learning in Python.",
-    "jupyter": "Interactive notebooks for Python and data science.",
-    "opencv": "Computer vision library.",
     "r": "Statistical computing and graphics language."
   }
 }
