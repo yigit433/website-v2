@@ -56,6 +56,13 @@
   "AboutMe": {
     "title": "Hakkımda",
     "techStackTitle": "Teknoloji Yığını",
+    "techStackDescription": "Web arayüzü yayınlamaktan veri işlemeye kadar başvurduğum araçların kategorize görünümü.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Altyapı",
+      "dataScience": "Veri & Makine Öğrenmesi",
+      "mobile": "Mobil"
+    },
     "bio": "Veri bilimi, yazılım geliştirme ve istatistiksel modelleme alanlarında güçlü bir ilgiye sahip istatistik lisans öğrencisiyim. Python, R ve SPSS gibi araçları kullanarak verileri eyleme dönüştürülebilir içgörülere dönüştürme konusunda uzmanlaşıyorum.",
     "bio2": "Teknik odağım, React, Next.js, Go ve PostgreSQL gibi teknolojileri kullanarak ölçeklenebilir, verimli ve kullanıcı odaklı web uygulamaları oluşturduğum full-stack geliştirmeye uzanıyor.",
     "details": {

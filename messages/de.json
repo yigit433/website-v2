@@ -56,6 +56,13 @@
   "AboutMe": {
     "title": "Über mich",
     "techStackTitle": "Technologie-Stack",
+    "techStackDescription": "Eine kategorisierte Übersicht der Tools, zu denen ich greife — vom Ausliefern von Weboberflächen bis zur Datenverarbeitung.",
+    "techStackCategories": {
+      "frontend": "Frontend",
+      "backend": "Backend & Infrastruktur",
+      "dataScience": "Daten & Maschinelles Lernen",
+      "mobile": "Mobile"
+    },
     "bio": "Ich bin ein Statistik-Student mit starkem Interesse an Data Science, Softwareentwicklung und statistischer Modellierung. Ich bin darauf spezialisiert, Daten mit Tools wie Python, R und SPSS in umsetzbare Erkenntnisse umzuwandeln.",
     "bio2": "Mein technischer Fokus erstreckt sich auf Full-Stack-Entwicklung, wo ich Technologien wie React, Next.js, Go und PostgreSQL nutze, um skalierbare, effiziente und benutzerorientierte Webanwendungen zu erstellen.",
     "details": {
