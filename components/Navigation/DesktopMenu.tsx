@@ -1,6 +1,7 @@
 import NavItem from "./NavItem";
 import ThemeButton from "./ThemeToggle";
 import LocaleSwitcher from "./LocaleSwitcher";
+import CommandPaletteTrigger from "@/components/CommandPalette/CommandPaletteTrigger";
 
 type Props = {
   routes: { name: string; to: string }[];
@@ -14,6 +15,7 @@ const DesktopMenu = ({ routes, currentPath, router }: Props) => (
       <NavItem key={i} route={route} isActive={currentPath === route.to} router={router} />
     ))}
     <li className="mx-2 h-5 w-px bg-[color:var(--card-border)]" aria-hidden="true" />
+    <CommandPaletteTrigger />
     <LocaleSwitcher />
     <ThemeButton />
   </ul>
