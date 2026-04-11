@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portfolio",
-      "description": "Ein Portfolio, das meine Träume durch Code erzählt"
+      "title": "Yiğit Efe Avcı — Full-Stack-Entwickler",
+      "description": "Portfolio von Yiğit Efe Avcı — ein Full-Stack-Entwickler und Statistikstudent, der Webprodukte mit Next.js, Go und Python erstellt."
     },
     "aboutMe": {
       "title": "Über mich – Yiğit Efe Avcı",
@@ -11,6 +12,8 @@
       "twitterDescription": "Detaillierte Informationen über einen Entwickler mit Fokus auf Full-Stack und KI-Projekte."
     },
     "projects": {
+      "title": "Projekte – Yiğit Efe Avcı",
+      "description": "Eine kuratierte Auswahl von Projekten, die ich erstellt habe — veröffentlichte Webanwendungen, Datenwerkzeuge und Experimente aus Full-Stack und maschinellem Lernen.",
       "suffix": "Projekt – Yiğit Efe Avcı"
     },
     "contact": {

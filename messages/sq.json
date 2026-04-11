@@ -1,8 +1,9 @@
 {
   "Metadata": {
+    "siteName": "Yiğit Efe Avcı",
     "home": {
-      "title": "Yigit433 Portofoli",
-      "description": "Një portofol që tregon ëndrrat e mia përmes kodit"
+      "title": "Yiğit Efe Avcı — Zhvillues Full-stack",
+      "description": "Portofoli i Yiğit Efe Avcı — një zhvillues full-stack dhe student i statistikës që ndërton produkte ueb me Next.js, Go dhe Python."
     },
     "aboutMe": {
       "title": "Rreth Meje – Yiğit Efe Avcı",
@@ -11,6 +12,8 @@
       "twitterDescription": "Informacion i detajuar rreth një zhvilluesi të fokusuar në projekte full-stack dhe IA."
     },
     "projects": {
+      "title": "Projektet – Yiğit Efe Avcı",
+      "description": "Një përzgjedhje e kujdesshme e projekteve që kam ndërtuar — aplikacione ueb të publikuara, mjete të dhënash dhe eksperimente në full-stack dhe mësim të makinës.",
       "suffix": "Projekt – Yiğit Efe Avcı"
     },
     "contact": {

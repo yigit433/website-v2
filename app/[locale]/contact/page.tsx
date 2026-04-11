@@ -20,12 +20,14 @@ export async function generateMetadata({ params }: Props) {
       title: t("contact.title"),
       description: t("contact.description"),
       url: `https://yigit433.vercel.app/${locale}/contact`,
-      siteName: "Yiğit Efe Avcı",
+      siteName: t("siteName"),
+      locale,
+      type: "website" as const,
     },
     twitter: {
       title: t("contact.title"),
       description: t("contact.description"),
-      card: "summary" as const,
+      card: "summary_large_image" as const,
     },
   };
 }
