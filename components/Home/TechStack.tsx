@@ -59,13 +59,29 @@ export const TechStackHorizontal = () => {
               whileHover={{ y: -3 }}
               className="card card-hover relative group flex flex-col items-center justify-center text-center w-[130px] h-[130px] p-4"
             >
-              <Image
-                src={tech.icon}
-                alt={tech.name}
-                width={40}
-                height={40}
-                className="mb-2 w-10 h-10"
-              />
+              {tech.name === "Framer Motion" ? (
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 256 256"
+                  className="mb-2 w-10 h-10"
+                  style={{ color: "var(--foreground)" }}
+                  aria-label={tech.name}
+                  role="img"
+                >
+                  <path
+                    d="M 81.646 62.156 L 174.354 62.156 L 174.354 108.51 L 128 108.51 Z M 81.646 108.51 L 128 108.51 L 174.354 154.864 L 81.646 154.864 Z M 81.646 154.864 L 128 154.864 L 128 201.218 Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              ) : (
+                <Image
+                  src={tech.icon}
+                  alt={tech.name}
+                  width={40}
+                  height={40}
+                  className="mb-2 w-10 h-10"
+                />
+              )}
               <p className="text-xs font-medium text-[color:var(--foreground)]">
                 {tech.name}
               </p>

@@ -54,13 +54,28 @@ export default function TechStack() {
             whileHover={{ y: -2 }}
             className="card card-hover flex flex-col items-center p-5 text-center"
           >
-            <Image
-              src={tech.icon}
-              alt=""
-              width={36}
-              height={36}
-              className="mb-2.5 w-9 h-9"
-            />
+            {tech.name === "Framer Motion" ? (
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 256 256"
+                className="mb-2.5 w-9 h-9"
+                style={{ color: "var(--foreground)" }}
+                aria-hidden="true"
+              >
+                <path
+                  d="M 81.646 62.156 L 174.354 62.156 L 174.354 108.51 L 128 108.51 Z M 81.646 108.51 L 128 108.51 L 174.354 154.864 L 81.646 154.864 Z M 81.646 154.864 L 128 154.864 L 128 201.218 Z"
+                  fill="currentColor"
+                />
+              </svg>
+            ) : (
+              <Image
+                src={tech.icon}
+                alt=""
+                width={36}
+                height={36}
+                className="mb-2.5 w-9 h-9"
+              />
+            )}
             <h4 className="text-sm font-medium text-[color:var(--foreground)]">
               {tech.name}
             </h4>
