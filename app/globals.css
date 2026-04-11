@@ -51,7 +51,9 @@
   --foreground: #edf1f7;
   --muted-foreground: #8b93a8;
 
-  --color-icewhite: #121a27;
+  /* icewhite stays light in both modes — used as readable text on the
+     always-dark primary button background. */
+  --color-icewhite: #f1f6f9;
   --color-babyblue: #7ec2e6;
   --color-nightblue-light: #2f3b57;
   --color-nightblue-dark: #0e1725;
