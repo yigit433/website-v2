@@ -1,5 +1,11 @@
 export type Milestone = { date: string; labelKey: string };
 
+export type CaseStudy = {
+  problemKey: string;
+  approachKey: string;
+  outcomeKey: string;
+};
+
 export type Project = {
   title: string;
   slug: string;
@@ -12,6 +18,7 @@ export type Project = {
   startDate: string;
   milestones: Milestone[];
   featured?: boolean;
+  caseStudy?: CaseStudy;
 };
 
 export const projects: Project[] = [
@@ -31,6 +38,11 @@ export const projects: Project[] = [
       { date: "2024-07", labelKey: "pickinMilestone3" },
     ],
     featured: true,
+    caseStudy: {
+      problemKey: "pickinProblem",
+      approachKey: "pickinApproach",
+      outcomeKey: "pickinOutcome",
+    },
   },
   {
     title: "DORA AI",
@@ -51,6 +63,11 @@ export const projects: Project[] = [
       { date: "2024-09", labelKey: "doraaiMilestone3" },
     ],
     featured: true,
+    caseStudy: {
+      problemKey: "doraaiProblem",
+      approachKey: "doraaiApproach",
+      outcomeKey: "doraaiOutcome",
+    },
   },
   {
     title: "Ticaret İstatistik",

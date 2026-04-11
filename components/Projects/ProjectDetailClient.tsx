@@ -10,6 +10,7 @@ import ScreenshotGallery from "./ScreenshotGallery";
 import GalleryLightbox from "./GalleryLightbox";
 import ProjectTimeline from "./ProjectTimeline";
 import RelatedProjects from "./RelatedProjects";
+import CaseStudy from "./CaseStudy";
 
 export default function ProjectDetailClient({ project }: { project: Project }) {
   const t = useTranslations("Projects");
@@ -92,6 +93,8 @@ export default function ProjectDetailClient({ project }: { project: Project }) {
           {t(`detailDescriptions.${project.detailDescriptionKey}`)}
         </p>
       </motion.div>
+
+      {project.caseStudy && <CaseStudy caseStudy={project.caseStudy} />}
 
       <motion.div
         initial={{ opacity: 0, y: 16 }}

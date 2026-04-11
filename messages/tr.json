@@ -104,6 +104,20 @@
       "ticaretIstatistikDetail": "Ticaret İstatistik, İstanbul Ticaret Üniversitesi İstatistik Programını tanıtan bir web projesidir. Next.js ve Tailwind CSS ile oluşturulmuş olup, programın müfredatını, öğretim kadrosunu, araştırma alanlarını ve kariyer fırsatlarını potansiyel öğrenciler ve paydaşlar için temiz, erişilebilir bir formatta sunar.",
       "codeShareDetail": "Code Share, React.js ve Tailwind CSS ile oluşturulmuş, geliştiricilerin kod parçacıklarını herkese açık olarak paylaşabildiği bir web platformudur. Çeşitli programlama dillerinde kod örneklerini yayınlamak, keşfetmek ve düzenlemek için basit, sezgisel bir arayüz sunar."
     },
+    "caseStudyTitle": "Vaka İncelemesi",
+    "caseStudy": {
+      "problemTitle": "Problem",
+      "approachTitle": "Yaklaşım",
+      "outcomeTitle": "Sonuç"
+    },
+    "caseStudies": {
+      "pickinProblem": "Geleneksel çekiliş sistemleri şeffaf olmayan çekilişler, gecikmeli katılımcı güncellemeleri ve daha ilk ödül bile duyurulmadan güveni sarsan bütünlük soruları ile boğuşuyordu.",
+      "pickinApproach": "Redis saniye altı çekiliş yayını yaparken PostgreSQL katılımcıların otoriter defterini tutuyor. Next.js frontend güncellemeleri canlı olarak akıtıyor ve kazanan seçimi tek atomik işlemle kaydediliyor — böylece UI ile veritabanı asla birbirinden ayrışamıyor.",
+      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü.",
+      "doraaiProblem": "Birçok klinikte doğum riski değerlendirmesi hâlâ sezgiye ve dağınık kayıtlara dayanıyor, ölçülebilir risk sinyalleri kullanılmıyor ve uzmanlar arası devir teslimler tutarsız kalıyordu.",
+      "doraaiApproach": "Anonimleştirilmiş geçmiş doğum verileri üzerinde eğitilmiş makine öğrenmesi modelleri FastAPI çıkarım servisinden sunuluyor, Next.js klinik panosu her tahminin arkasındaki en etkili risk faktörlerini görünür kılıyor — öneri hiçbir zaman kara kutu değil.",
+      "doraaiOutcome": "Gerçek zamanlı ve açıklanabilir tahminler sunan çalışan bir prototip teslim edildi. Klinisyenlerin geri bildirimlerde ısrarla öne çıkardığı özellik, ham olasılık skoru değil, tahmin bazlı risk faktörü dökümüydü."
+    },
     "searchPlaceholder": "Proje ara...",
     "noProjectsFound": "Filtrelerinize uygun proje bulunamadı.",
     "showingCount": "{total} projeden {count} tanesi gösteriliyor",

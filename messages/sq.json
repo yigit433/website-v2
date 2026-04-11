@@ -104,6 +104,20 @@
       "ticaretIstatistikDetail": "Ticaret İstatistik është një projekt ueb që prezanton Programin e Statistikës të Universitetit të Tregtisë të Stambollit. I ndërtuar me Next.js dhe Tailwind CSS, paraqet kurrikulën e programit, stafin akademik, fushat e kërkimit dhe mundësitë e karrierës në një format të pastër dhe të aksesueshëm për studentët e ardhshëm dhe palët e interesuara.",
       "codeShareDetail": "Code Share është një platformë ueb e ndërtuar me React.js dhe Tailwind CSS ku zhvilluesit mund të ndajnë fragmentet e tyre të kodit publikisht. Ofron një ndërfaqe të thjeshtë dhe intuitive për publikimin, zbulimin dhe organizimin e shembujve të kodit në gjuhë të ndryshme programimi."
     },
+    "caseStudyTitle": "Studim Rasti",
+    "caseStudy": {
+      "problemTitle": "Problemi",
+      "approachTitle": "Qasja",
+      "outcomeTitle": "Rezultati"
+    },
+    "caseStudies": {
+      "pickinProblem": "Sistemet tradicionale të shorteve vuanin nga shorte të paqarta, përditësime të vonuara të pjesëmarrësve dhe pyetje integriteti që gërryenin besimin para se të shpallej edhe një çmim i vetëm.",
+      "pickinApproach": "Redis kryen transmetimin e shortit në mënyrë nën-sekonde ndërsa PostgreSQL është regjistri autoritativ i pjesëmarrësve. Një frontend Next.js transmeton përditësimet në kohë reale dhe zgjedhja e fituesit kryhet në një transaksion të vetëm atomik — kështu UI dhe baza e të dhënave nuk mund të ndryshojnë kurrë.",
+      "pickinOutcome": "Publikon një rrjedhë pjesëmarrjeje të verifikueshme ku çdo shorte mund të riluhet nga regjistri. Mekanika transparente u bë argumenti kryesor i shitjes në bisedat e para me partnerët.",
+      "doraaiProblem": "Vlerësimi i rrezikut të lindjes në shumë klinika ende mbështetet në intuitë dhe në të dhëna të shpërndara, duke lënë të papërdorura sinjalet e matshme të rrezikut dhe duke bërë transferimet ndër-specialiste të paqëndrueshme.",
+      "doraaiApproach": "Modele të mësimit të makinerisë të stërvitura mbi të dhëna historike të anonimizuara të lindjes, të shërbyera përmes një endpoint inferimi FastAPI, me një panel klinik Next.js që nxjerr në pah faktorët kryesorë të rrezikut që qëndrojnë prapa çdo parashikimi — kështu rekomandimi nuk është kurrë një kuti e zezë.",
+      "doraaiOutcome": "Dorëzoi një prototip funksional që shërben parashikime të shpjegueshme në kohë reale. Zbërthimi i faktorëve të rrezikut për çdo parashikim — jo rezultati i papërpunuar i probabilitetit — ishte veçoria që klinicistët e theksonin vazhdimisht në reagime."
+    },
     "searchPlaceholder": "Kërko projekte...",
     "noProjectsFound": "Asnjë projekt nuk përputhet me filtrat tuaja.",
     "showingCount": "Duke shfaqur {count} nga {total} projekte",

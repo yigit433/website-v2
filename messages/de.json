@@ -104,6 +104,20 @@
       "ticaretIstatistikDetail": "Ticaret İstatistik ist ein Webprojekt, das das Statistik-Programm der Istanbul Commerce University präsentiert. Es wurde mit Next.js und Tailwind CSS erstellt und stellt den Lehrplan, das Lehrpersonal, die Forschungsbereiche und Karrieremöglichkeiten in einem übersichtlichen, zugänglichen Format für Studieninteressierte und Stakeholder dar.",
       "codeShareDetail": "Code Share ist eine mit React.js und Tailwind CSS entwickelte Webplattform, auf der Entwickler ihre Code-Snippets öffentlich teilen können. Sie bietet eine einfache, intuitive Oberfläche zum Veröffentlichen, Entdecken und Organisieren von Codebeispielen in verschiedenen Programmiersprachen."
     },
+    "caseStudyTitle": "Fallstudie",
+    "caseStudy": {
+      "problemTitle": "Problem",
+      "approachTitle": "Ansatz",
+      "outcomeTitle": "Ergebnis"
+    },
+    "caseStudies": {
+      "pickinProblem": "Traditionelle Lotteriesysteme kämpften mit intransparenten Ziehungen, verzögerten Teilnehmer-Updates und Integritätsfragen, die das Vertrauen bereits vor der ersten Preisverleihung untergruben.",
+      "pickinApproach": "Redis übernimmt die Echtzeit-Ziehungsübertragung im Sekundenbruchteil, während PostgreSQL das maßgebliche Teilnehmerverzeichnis führt. Ein Next.js-Frontend streamt Live-Updates, und die Gewinnerauswahl erfolgt in einer einzigen atomaren Transaktion — so können UI und Datenbank niemals auseinanderlaufen.",
+      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen.",
+      "doraaiProblem": "Die Geburtsrisikobewertung stützt sich in vielen Kliniken noch immer auf Intuition und verstreute Aufzeichnungen, sodass messbare Risikosignale ungenutzt bleiben und Übergaben zwischen Fachleuten inkonsistent verlaufen.",
+      "doraaiApproach": "Auf anonymisierten historischen Geburtsdaten trainierte Machine-Learning-Modelle werden über einen FastAPI-Inferenzendpunkt bereitgestellt, mit einem Next.js-Klinik-Dashboard, das die wichtigsten beitragenden Risikofaktoren hinter jeder Vorhersage sichtbar macht — die Empfehlung ist nie eine Black Box.",
+      "doraaiOutcome": "Lieferte einen funktionierenden Prototyp, der erklärbare Vorhersagen in Echtzeit ausgibt. Die Aufschlüsselung der Risikofaktoren pro Vorhersage — nicht der reine Wahrscheinlichkeitswert — war die Funktion, die Kliniker in Feedback-Runden konsequent hervorhoben."
+    },
     "searchPlaceholder": "Projekte suchen...",
     "noProjectsFound": "Keine Projekte entsprechen Ihren Filtern.",
     "showingCount": "{count} von {total} Projekten werden angezeigt",
