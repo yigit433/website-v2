@@ -40,6 +40,9 @@
   --btn-hover-bg: #394867;
   --btn-hover-text: #f6f8fb;
 
+  /* Primary button hover — goes darker on light backgrounds for emphasis. */
+  --btn-primary-hover-bg: #212a3e;
+
   /* Fonts */
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
@@ -77,6 +80,10 @@
   --btn-text: #edf1f7;
   --btn-hover-bg: #2f3b57;
   --btn-hover-text: #ffffff;
+
+  /* Primary button hover — clearly lighter on dark backgrounds so the
+     button is unmistakably highlighted on hover. */
+  --btn-primary-hover-bg: #6b7ca1;
 }
 
 /* ───────────────────────────────────────────────
@@ -285,8 +292,8 @@ body::before {
 }
 
 .btn-primary:hover {
-  background-color: var(--color-nightblue-dark);
-  border-color: var(--color-nightblue-dark);
+  background-color: var(--btn-primary-hover-bg);
+  border-color: var(--btn-primary-hover-bg);
 }
 
 .btn-ghost {
