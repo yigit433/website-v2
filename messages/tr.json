@@ -33,7 +33,7 @@
     "viewProjects": "Projeleri Gör",
     "getInTouch": "İletişime Geç",
     "featuredProjectsTitle": "Öne Çıkan Projeler",
-    "featuredProjectsDescription": "Yayına aldığım, bakımını sürdürdüğüm ve hâlâ çalışan en gurur duyduğum projelerden bir seçki.",
+    "featuredProjectsDescription": "Üretim ortamında çalışan, aktif bakımı sürdürülen projelerden bir seçki.",
     "seeAllProjects": "Tüm projeleri gör",
     "techStackTitle": "Teknoloji Yığını",
     "techStackDescription": "Tasarım, geliştirme ve dağıtım yaşam döngüsü boyunca güvendiğim temel teknolojiler."
@@ -193,7 +193,7 @@
     "select": "Seç"
   },
   "Footer": {
-    "tagline": "Full-stack mühendislik ve veriyi birleştiren web ürünleri geliştiriyorum.",
+    "tagline": "Full-stack mühendislik ve veri alanında ihtiyaca özel ürünler geliştiriyorum.",
     "availability": "Yeni projelere açık",
     "location": "İstanbul, Türkiye",
     "quickLinks": "Gezinti",

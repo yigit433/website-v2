@@ -33,7 +33,7 @@
     "viewProjects": "Shiko projektet",
     "getInTouch": "Më kontaktoni",
     "featuredProjectsTitle": "Projekte të Zgjedhura",
-    "featuredProjectsDescription": "Një përzgjedhje projektesh për të cilat jam më krenar — të publikuara, të mirëmbajtura dhe ende në funksion.",
+    "featuredProjectsDescription": "Një përzgjedhje projektesh të publikuara — aktivisht të mirëmbajtura dhe në funksion prodhues.",
     "seeAllProjects": "Shiko të gjitha projektet",
     "techStackTitle": "Teknologjitë",
     "techStackDescription": "Teknologjitë kryesore që përdor gjatë gjithë ciklit të dizajnit, zhvillimit dhe shpërndarjes."
@@ -193,7 +193,7 @@
     "select": "Zgjidh"
   },
   "Footer": {
-    "tagline": "Ndërtoj produkte ueb në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
+    "tagline": "Ndërtoj produkte të personalizuara në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
     "availability": "I disponueshëm për projekte të reja",
     "location": "Stamboll, Turqi",
     "quickLinks": "Navigimi",

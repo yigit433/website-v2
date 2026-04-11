@@ -33,7 +33,7 @@
     "viewProjects": "View Projects",
     "getInTouch": "Get in touch",
     "featuredProjectsTitle": "Featured Work",
-    "featuredProjectsDescription": "A selection of projects I'm most proud of — shipped, maintained, and still running.",
+    "featuredProjectsDescription": "A selection of shipped projects — actively maintained and running in production.",
     "seeAllProjects": "See all projects",
     "techStackTitle": "Tech Stack",
     "techStackDescription": "Core technologies I rely on throughout the design, development, and delivery lifecycle."
@@ -193,7 +193,7 @@
     "select": "Select"
   },
   "Footer": {
-    "tagline": "Building web products at the intersection of full-stack engineering and data.",
+    "tagline": "Building tailor-made products at the intersection of full-stack engineering and data.",
     "availability": "Available for new projects",
     "location": "Istanbul, Türkiye",
     "quickLinks": "Navigation",

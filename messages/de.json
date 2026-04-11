@@ -33,7 +33,7 @@
     "viewProjects": "Projekte ansehen",
     "getInTouch": "Kontakt aufnehmen",
     "featuredProjectsTitle": "Ausgewählte Arbeiten",
-    "featuredProjectsDescription": "Eine Auswahl der Projekte, auf die ich am stolzesten bin — veröffentlicht, gepflegt und weiterhin im Einsatz.",
+    "featuredProjectsDescription": "Eine Auswahl veröffentlichter Projekte — aktiv gepflegt und im Produktivbetrieb.",
     "seeAllProjects": "Alle Projekte ansehen",
     "techStackTitle": "Technologie-Stack",
     "techStackDescription": "Kerntechnologien, auf die ich während des gesamten Design-, Entwicklungs- und Bereitstellungszyklus setze."
@@ -193,7 +193,7 @@
     "select": "Auswählen"
   },
   "Footer": {
-    "tagline": "Webprodukte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
+    "tagline": "Maßgeschneiderte Produkte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
     "availability": "Verfügbar für neue Projekte",
     "location": "Istanbul, Türkei",
     "quickLinks": "Navigation",
