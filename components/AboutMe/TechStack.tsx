@@ -8,10 +8,16 @@ type Tech = {
   name: string;
   icon: string;
   descriptionKey: string;
+  /**
+   * Monochrome logos (Framer Motion, Rust, Tauri, ...) are rendered via
+   * CSS mask-image tinted with --foreground so they stay readable in
+   * both light and dark modes. Colored brand logos render as <Image>.
+   */
+  monochrome?: boolean;
 };
 
 type Category = {
-  key: "frontend" | "backend" | "dataScience" | "mobile";
+  key: "frontend" | "backend" | "dataScience" | "apps";
   items: Tech[];
 };
 
@@ -23,13 +29,15 @@ const categories: Category[] = [
       { name: "Next.js", icon: "/icons/nextjs.svg", descriptionKey: "nextjs" },
       { name: "TypeScript", icon: "/icons/typescript.svg", descriptionKey: "typescript" },
       { name: "Tailwind CSS", icon: "/icons/tailwindcss.svg", descriptionKey: "tailwindcss" },
-      { name: "Framer Motion", icon: "/icons/framer-motion.svg", descriptionKey: "framerMotion" },
+      { name: "Framer Motion", icon: "/icons/framer-motion.svg", descriptionKey: "framerMotion", monochrome: true },
     ],
   },
   {
     key: "backend",
     items: [
       { name: "GoLang", icon: "/icons/golang.svg", descriptionKey: "golang" },
+      { name: "Rust", icon: "/icons/rust.svg", descriptionKey: "rust", monochrome: true },
+      { name: "Bun", icon: "/icons/bun.svg", descriptionKey: "bun", monochrome: true },
       { name: "PostgreSQL", icon: "/icons/postgresql.svg", descriptionKey: "postgresql" },
       { name: "MongoDB", icon: "/icons/mongodb.svg", descriptionKey: "mongodb" },
       { name: "Supabase", icon: "/icons/supabase.svg", descriptionKey: "supabase" },
@@ -41,38 +49,43 @@ const categories: Category[] = [
     key: "dataScience",
     items: [
       { name: "Python", icon: "/icons/python.svg", descriptionKey: "python" },
-      { name: "TensorFlow", icon: "/icons/tensorflow.svg", descriptionKey: "tensorflow" },
-      { name: "PyTorch", icon: "/icons/pytorch.svg", descriptionKey: "pytorch" },
       { name: "Pandas", icon: "/icons/pandas.svg", descriptionKey: "pandas" },
-      { name: "Scikit-learn", icon: "/icons/scikit-learn.svg", descriptionKey: "scikitlearn" },
-      { name: "Jupyter", icon: "/icons/jupyter.svg", descriptionKey: "jupyter" },
+      { name: "Polars", icon: "/icons/polars.svg", descriptionKey: "polars", monochrome: true },
+      { name: "Matplotlib", icon: "/icons/matplotlib.svg", descriptionKey: "matplotlib" },
+      { name: "Seaborn", icon: "/icons/seaborn.svg", descriptionKey: "seaborn", monochrome: true },
       { name: "OpenCV", icon: "/icons/opencv.svg", descriptionKey: "opencv" },
       { name: "R", icon: "/icons/rlang.svg", descriptionKey: "r" },
     ],
   },
   {
-    key: "mobile",
+    key: "apps",
     items: [
       { name: "Flutter", icon: "/icons/flutter.svg", descriptionKey: "flutter" },
+      { name: "React Native", icon: "/icons/react-native.svg", descriptionKey: "reactNative" },
+      { name: "Tauri", icon: "/icons/tauri.svg", descriptionKey: "tauri", monochrome: true },
     ],
   },
 ];
 
 function TechIcon({ tech }: { tech: Tech }) {
-  if (tech.name === "Framer Motion") {
+  if (tech.monochrome) {
     return (
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 256 256"
-        className="w-[18px] h-[18px] flex-shrink-0"
-        style={{ color: "var(--foreground)" }}
-        aria-hidden="true"
-      >
-        <path
-          d="M 81.646 62.156 L 174.354 62.156 L 174.354 108.51 L 128 108.51 Z M 81.646 108.51 L 128 108.51 L 174.354 154.864 L 81.646 154.864 Z M 81.646 154.864 L 128 154.864 L 128 201.218 Z"
-          fill="currentColor"
-        />
-      </svg>
+      <span
+        role="img"
+        aria-label={tech.name}
+        className="inline-block w-[18px] h-[18px] flex-shrink-0"
+        style={{
+          backgroundColor: "var(--foreground)",
+          WebkitMaskImage: `url(${tech.icon})`,
+          maskImage: `url(${tech.icon})`,
+          WebkitMaskSize: "contain",
+          maskSize: "contain",
+          WebkitMaskRepeat: "no-repeat",
+          maskRepeat: "no-repeat",
+          WebkitMaskPosition: "center",
+          maskPosition: "center",
+        }}
+      />
     );
   }
   return (
