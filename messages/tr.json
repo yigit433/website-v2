@@ -16,9 +16,8 @@
   },
   "Navigation": {
     "home": "Ana Sayfa",
-    "aboutMe": "Hakkımda",
     "projects": "Projeler",
-    "repositories": "Depolar"
+    "aboutMe": "Hakkımda"
   },
   "Home": {
     "selfTaught": "Otodidakt",
@@ -122,16 +121,6 @@
       "codeshareMilestone1": "Platform geliştirme başladı",
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
     }
-  },
-  "Repositories": {
-    "title": "Depolar",
-    "loading": "Depolar yükleniyor...",
-    "error": "Depolar yüklenemedi.",
-    "noDescription": "Açıklama belirtilmedi.",
-    "unknown": "Bilinmiyor",
-    "portfolio": "Portfolyo",
-    "oldVersion": "ESKİ SÜRÜM",
-    "archived": "ARŞİVLENDİ"
   },
   "NotFound": {
     "title": "404",

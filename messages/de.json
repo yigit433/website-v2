@@ -16,9 +16,8 @@
   },
   "Navigation": {
     "home": "Startseite",
-    "aboutMe": "Über mich",
     "projects": "Projekte",
-    "repositories": "Repositories"
+    "aboutMe": "Über mich"
   },
   "Home": {
     "selfTaught": "Autodidakt",
@@ -122,16 +121,6 @@
       "codeshareMilestone1": "Plattformentwicklung gestartet",
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
     }
-  },
-  "Repositories": {
-    "title": "Repositories",
-    "loading": "Repositories werden geladen...",
-    "error": "Repositories konnten nicht geladen werden.",
-    "noDescription": "Keine Beschreibung angegeben.",
-    "unknown": "Unbekannt",
-    "portfolio": "Portfolio",
-    "oldVersion": "ALTE VERSION",
-    "archived": "ARCHIVIERT"
   },
   "NotFound": {
     "title": "404",

@@ -16,9 +16,8 @@
   },
   "Navigation": {
     "home": "Home",
-    "aboutMe": "About me",
     "projects": "Projects",
-    "repositories": "Repositories"
+    "aboutMe": "About me"
   },
   "Home": {
     "selfTaught": "Self-taught",
@@ -122,16 +121,6 @@
       "codeshareMilestone1": "Platform development started",
       "codeshareMilestone2": "Public release with code sharing features"
     }
-  },
-  "Repositories": {
-    "title": "Repositories",
-    "loading": "Loading repositories...",
-    "error": "Failed to load repositories.",
-    "noDescription": "No description provided.",
-    "unknown": "Unknown",
-    "portfolio": "Portfolio",
-    "oldVersion": "OLD VERSION",
-    "archived": "ARCHIVED"
   },
   "NotFound": {
     "title": "404",

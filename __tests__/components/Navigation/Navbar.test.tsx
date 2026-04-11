@@ -29,9 +29,8 @@ describe("Navbar", () => {
     render(<Navbar />);
     // useTranslations mock returns the key as text
     expect(screen.getAllByText("home").length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText("aboutMe").length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText("projects").length).toBeGreaterThanOrEqual(1);
-    expect(screen.getAllByText("repositories").length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByText("aboutMe").length).toBeGreaterThanOrEqual(1);
   });
 
   it("renders toggle button for mobile", () => {

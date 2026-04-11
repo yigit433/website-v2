@@ -16,9 +16,8 @@
   },
   "Navigation": {
     "home": "Ballina",
-    "aboutMe": "Rreth Meje",
     "projects": "Projektet",
-    "repositories": "Depot"
+    "aboutMe": "Rreth Meje"
   },
   "Home": {
     "selfTaught": "Vetëmësuar",
@@ -122,16 +121,6 @@
       "codeshareMilestone1": "Zhvillimi i platformës filloi",
       "codeshareMilestone2": "Publikimi publik me veçoritë e ndarjes së kodit"
     }
-  },
-  "Repositories": {
-    "title": "Depot",
-    "loading": "Po ngarkohen depot...",
-    "error": "Depot nuk u ngarkuan.",
-    "noDescription": "Nuk ka përshkrim.",
-    "unknown": "E panjohur",
-    "portfolio": "Portofoli",
-    "oldVersion": "VERSION I VJETËR",
-    "archived": "ARKIVUAR"
   },
   "NotFound": {
     "title": "404",

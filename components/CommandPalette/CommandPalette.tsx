@@ -11,7 +11,6 @@ import {
   Home,
   User,
   FolderOpen,
-  Code,
   Sun,
   Moon,
   Languages,
@@ -96,14 +95,6 @@ export default function CommandPalette({
         action: () => router.push("/"),
       },
       {
-        id: "nav-about",
-        icon: <User className="w-[18px] h-[18px]" />,
-        label: navT("aboutMe"),
-        keywords: "about hakkımda über mich rreth meje",
-        section: "navigation",
-        action: () => router.push("/about-me"),
-      },
-      {
         id: "nav-projects",
         icon: <FolderOpen className="w-[18px] h-[18px]" />,
         label: navT("projects"),
@@ -112,12 +103,12 @@ export default function CommandPalette({
         action: () => router.push("/projects"),
       },
       {
-        id: "nav-repos",
-        icon: <Code className="w-[18px] h-[18px]" />,
-        label: navT("repositories"),
-        keywords: "repositories depolar repos depot",
+        id: "nav-about",
+        icon: <User className="w-[18px] h-[18px]" />,
+        label: navT("aboutMe"),
+        keywords: "about hakkımda über mich rreth meje",
         section: "navigation",
-        action: () => router.push("/repositories"),
+        action: () => router.push("/about-me"),
       },
     ];
 

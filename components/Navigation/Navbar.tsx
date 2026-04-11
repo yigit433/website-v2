@@ -19,9 +19,8 @@ const Navbar = () => {
 
   const routes = [
     { name: t("home"), to: "/" },
-    { name: t("aboutMe"), to: "/about-me" },
     { name: t("projects"), to: "/projects" },
-    { name: t("repositories"), to: "/repositories" },
+    { name: t("aboutMe"), to: "/about-me" },
   ];
 
   useEffect(() => {
