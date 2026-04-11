@@ -226,7 +226,9 @@
     "polars": "Bibliotekë e shpejtë DataFrame e mundësuar nga Rust.",
     "matplotlib": "Bibliotekë themelore grafikimi për Python.",
     "seaborn": "Vizualizim statistikor i të dhënave i ndërtuar mbi matplotlib.",
-    "opencv": "Bibliotekë për vizionin kompjuterik.",
+    "tensorflow": "Bibliotekë për mësimin e makinerisë.",
+    "pytorch": "Framework për mësimin e thellë.",
+    "scikitlearn": "Mësimi i makinerisë në Python.",
     "r": "Gjuhë për llogaritje statistikore dhe grafikë."
   }
 }

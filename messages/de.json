@@ -226,7 +226,9 @@
     "polars": "Schnelle DataFrame-Bibliothek auf Rust-Basis.",
     "matplotlib": "Grundlegende Plotting-Bibliothek für Python.",
     "seaborn": "Statistische Datenvisualisierung auf Basis von matplotlib.",
-    "opencv": "Computer-Vision-Bibliothek.",
+    "tensorflow": "Bibliothek für maschinelles Lernen.",
+    "pytorch": "Deep-Learning-Framework.",
+    "scikitlearn": "Maschinelles Lernen in Python.",
     "r": "Sprache für statistische Berechnung und Grafiken."
   }
 }

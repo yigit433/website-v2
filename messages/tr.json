@@ -226,7 +226,9 @@
     "polars": "Rust ile güçlendirilmiş hızlı DataFrame kütüphanesi.",
     "matplotlib": "Python için temel grafik kütüphanesi.",
     "seaborn": "Matplotlib üzerine kurulu istatistiksel veri görselleştirme.",
-    "opencv": "Bilgisayar görüşü kütüphanesi.",
+    "tensorflow": "Makine öğrenimi kütüphanesi.",
+    "pytorch": "Derin öğrenme framework'ü.",
+    "scikitlearn": "Python'da makine öğrenimi.",
     "r": "İstatistiksel hesaplama ve grafik dili."
   }
 }

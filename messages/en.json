@@ -226,7 +226,9 @@
     "polars": "Fast DataFrame library powered by Rust.",
     "matplotlib": "Foundational plotting library for Python.",
     "seaborn": "Statistical data visualization built on top of matplotlib.",
-    "opencv": "Computer vision library.",
+    "tensorflow": "Machine learning library.",
+    "pytorch": "Deep learning framework.",
+    "scikitlearn": "Machine learning in Python.",
     "r": "Statistical computing and graphics language."
   }
 }
