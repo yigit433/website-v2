@@ -118,6 +118,9 @@
       "doraaiApproach": "Auf anonymisierten historischen Geburtsdaten trainierte Machine-Learning-Modelle werden über einen FastAPI-Inferenzendpunkt bereitgestellt, mit einem Next.js-Klinik-Dashboard, das die wichtigsten beitragenden Risikofaktoren hinter jeder Vorhersage sichtbar macht — die Empfehlung ist nie eine Black Box.",
       "doraaiOutcome": "Lieferte einen funktionierenden Prototyp, der erklärbare Vorhersagen in Echtzeit ausgibt. Die Aufschlüsselung der Risikofaktoren pro Vorhersage — nicht der reine Wahrscheinlichkeitswert — war die Funktion, die Kliniker in Feedback-Runden konsequent hervorhoben."
     },
+    "featured": "Ausgewählt",
+    "all": "Alle",
+    "searchInAll": "In allen Projekten suchen",
     "searchPlaceholder": "Projekte suchen...",
     "noProjectsFound": "Keine Projekte entsprechen Ihren Filtern.",
     "showingCount": "{count} von {total} Projekten werden angezeigt",

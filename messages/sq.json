@@ -118,6 +118,9 @@
       "doraaiApproach": "Modele të mësimit të makinerisë të stërvitura mbi të dhëna historike të anonimizuara të lindjes, të shërbyera përmes një endpoint inferimi FastAPI, me një panel klinik Next.js që nxjerr në pah faktorët kryesorë të rrezikut që qëndrojnë prapa çdo parashikimi — kështu rekomandimi nuk është kurrë një kuti e zezë.",
       "doraaiOutcome": "Dorëzoi një prototip funksional që shërben parashikime të shpjegueshme në kohë reale. Zbërthimi i faktorëve të rrezikut për çdo parashikim — jo rezultati i papërpunuar i probabilitetit — ishte veçoria që klinicistët e theksonin vazhdimisht në reagime."
     },
+    "featured": "Të zgjedhura",
+    "all": "Të gjitha",
+    "searchInAll": "Kërko në të gjitha projektet",
     "searchPlaceholder": "Kërko projekte...",
     "noProjectsFound": "Asnjë projekt nuk përputhet me filtrat tuaja.",
     "showingCount": "Duke shfaqur {count} nga {total} projekte",

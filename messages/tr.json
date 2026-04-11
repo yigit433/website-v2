@@ -118,6 +118,9 @@
       "doraaiApproach": "Anonimleştirilmiş geçmiş doğum verileri üzerinde eğitilmiş makine öğrenmesi modelleri FastAPI çıkarım servisinden sunuluyor, Next.js klinik panosu her tahminin arkasındaki en etkili risk faktörlerini görünür kılıyor — öneri hiçbir zaman kara kutu değil.",
       "doraaiOutcome": "Gerçek zamanlı ve açıklanabilir tahminler sunan çalışan bir prototip teslim edildi. Klinisyenlerin geri bildirimlerde ısrarla öne çıkardığı özellik, ham olasılık skoru değil, tahmin bazlı risk faktörü dökümüydü."
     },
+    "featured": "Öne Çıkan",
+    "all": "Tümü",
+    "searchInAll": "Tüm projelerde ara",
     "searchPlaceholder": "Proje ara...",
     "noProjectsFound": "Filtrelerinize uygun proje bulunamadı.",
     "showingCount": "{total} projeden {count} tanesi gösteriliyor",

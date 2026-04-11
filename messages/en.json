@@ -118,6 +118,9 @@
       "doraaiApproach": "Machine learning models trained on anonymized historical birth data, served through a FastAPI inference endpoint, with a Next.js clinical dashboard that surfaces the top contributing risk factors behind every prediction — so the recommendation is never a black box.",
       "doraaiOutcome": "Delivered a working prototype serving explainable predictions in real time. The per-prediction risk-factor breakdown — not the raw probability score — was the feature clinicians consistently highlighted in feedback."
     },
+    "featured": "Featured",
+    "all": "All",
+    "searchInAll": "Search in all projects",
     "searchPlaceholder": "Search projects...",
     "noProjectsFound": "No projects match your filters.",
     "showingCount": "Showing {count} of {total} projects",

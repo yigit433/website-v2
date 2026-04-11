@@ -10,8 +10,20 @@ describe("ProjectsPage", () => {
     expect(screen.getByText("title")).toBeInTheDocument();
   });
 
-  it("renders all project titles as links", () => {
+  it("renders only featured project titles by default", () => {
     render(<ProjectsPage />);
+    const featured = projects.filter((p) => p.featured);
+    for (const project of featured) {
+      const link = screen.getByRole("link", { name: project.title });
+      expect(link).toBeInTheDocument();
+      expect(link).toHaveAttribute("href", `/projects/${project.slug}`);
+    }
+  });
+
+  it("renders all project titles after switching to the All tab", async () => {
+    const user = userEvent.setup();
+    render(<ProjectsPage />);
+    await user.click(screen.getByRole("tab", { name: /all/i }));
     for (const project of projects) {
       const link = screen.getByRole("link", { name: project.title });
       expect(link).toBeInTheDocument();
@@ -92,13 +104,16 @@ describe("ProjectsPage", () => {
     const user = userEvent.setup();
     render(<ProjectsPage />);
 
+    // Switch to All first so the post-clear assertion can cover every project.
+    await user.click(screen.getByRole("tab", { name: /all/i }));
+
     const searchInput = screen.getByPlaceholderText("searchPlaceholder");
     await user.type(searchInput, "Pickin");
 
     // Clear filters
     await user.click(screen.getByText("clearFilters"));
 
-    // All projects should be visible again
+    // All projects should be visible again (still in All mode)
     for (const project of projects) {
       expect(screen.getByRole("link", { name: project.title })).toBeInTheDocument();
     }

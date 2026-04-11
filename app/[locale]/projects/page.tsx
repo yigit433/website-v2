@@ -8,25 +8,36 @@ import { Link } from "@/i18n/navigation";
 import { projects } from "@/data/projects";
 import TechFilter from "@/components/Projects/TechFilter";
 
+const featuredCount = projects.filter((p) => p.featured).length;
+
+// Stable sort: featured come first in All mode, preserving original order otherwise
+const sortedProjects = [...projects].sort((a, b) => {
+  if (a.featured === b.featured) return 0;
+  return a.featured ? -1 : 1;
+});
+
 export default function ProjectsPage() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedTechs, setSelectedTechs] = useState<string[]>([]);
+  const [showAll, setShowAll] = useState(false);
   const t = useTranslations("Projects");
 
-  const filteredProjects = useMemo(
-    () =>
-      projects.filter((p) => {
-        const matchesSearch =
-          !searchQuery ||
-          p.title.toLowerCase().includes(searchQuery.toLowerCase());
-        const matchesTech =
-          selectedTechs.length === 0 ||
-          selectedTechs.every((tech) => p.technologies.includes(tech));
-        return matchesSearch && matchesTech;
-      }),
-    [searchQuery, selectedTechs]
-  );
+  const filteredProjects = useMemo(() => {
+    const base = showAll
+      ? sortedProjects
+      : sortedProjects.filter((p) => p.featured);
+
+    return base.filter((p) => {
+      const matchesSearch =
+        !searchQuery ||
+        p.title.toLowerCase().includes(searchQuery.toLowerCase());
+      const matchesTech =
+        selectedTechs.length === 0 ||
+        selectedTechs.every((tech) => p.technologies.includes(tech));
+      return matchesSearch && matchesTech;
+    });
+  }, [searchQuery, selectedTechs, showAll]);
 
   const handleToggleTech = (tech: string) => {
     setSelectedTechs((prev) =>
@@ -39,6 +50,8 @@ export default function ProjectsPage() {
     setSelectedTechs([]);
   };
 
+  const hasActiveFilters = searchQuery.length > 0 || selectedTechs.length > 0;
+
   return (
     <section className="py-16 px-6 max-w-6xl mx-auto">
       <motion.h2
@@ -46,10 +59,67 @@ export default function ProjectsPage() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         viewport={{ once: true }}
-        className="display text-4xl md:text-5xl mb-10 text-balance"
+        className="display text-4xl md:text-5xl mb-8 text-balance"
       >
         {t("title")}
       </motion.h2>
+
+      <div
+        role="tablist"
+        aria-label={t("title")}
+        className="inline-flex items-center gap-1 p-1 rounded-xl border border-[color:var(--card-border)] bg-[color:var(--card-bg)] mb-8"
+      >
+        <button
+          role="tab"
+          type="button"
+          aria-selected={!showAll}
+          onClick={() => setShowAll(false)}
+          className={`relative px-4 py-1.5 rounded-lg text-sm font-medium transition-colors ${
+            !showAll
+              ? "text-[color:var(--foreground)]"
+              : "text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)]"
+          }`}
+        >
+          {!showAll && (
+            <motion.span
+              layoutId="projects-tab-active"
+              className="absolute inset-0 rounded-lg bg-[color:var(--accent-soft)] border border-[color:var(--accent-ring)]"
+              transition={{ type: "spring", stiffness: 380, damping: 30 }}
+            />
+          )}
+          <span className="relative z-10 inline-flex items-center gap-2">
+            {t("featured")}
+            <span className="text-[11px] tabular text-[color:var(--muted-foreground)]">
+              {featuredCount}
+            </span>
+          </span>
+        </button>
+        <button
+          role="tab"
+          type="button"
+          aria-selected={showAll}
+          onClick={() => setShowAll(true)}
+          className={`relative px-4 py-1.5 rounded-lg text-sm font-medium transition-colors ${
+            showAll
+              ? "text-[color:var(--foreground)]"
+              : "text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)]"
+          }`}
+        >
+          {showAll && (
+            <motion.span
+              layoutId="projects-tab-active"
+              className="absolute inset-0 rounded-lg bg-[color:var(--accent-soft)] border border-[color:var(--accent-ring)]"
+              transition={{ type: "spring", stiffness: 380, damping: 30 }}
+            />
+          )}
+          <span className="relative z-10 inline-flex items-center gap-2">
+            {t("all")}
+            <span className="text-[11px] tabular text-[color:var(--muted-foreground)]">
+              {projects.length}
+            </span>
+          </span>
+        </button>
+      </div>
 
       <TechFilter
         searchQuery={searchQuery}
@@ -59,25 +129,36 @@ export default function ProjectsPage() {
         onClearFilters={handleClearFilters}
       />
 
-      {filteredProjects.length > 0 && (searchQuery || selectedTechs.length > 0) && (
+      {filteredProjects.length > 0 && hasActiveFilters && (
         <p className="text-sm text-[color:var(--muted-foreground)] mb-6 tabular">
           {t("showingCount", {
             count: filteredProjects.length,
-            total: projects.length,
+            total: showAll ? projects.length : featuredCount,
           })}
         </p>
       )}
 
       {filteredProjects.length === 0 ? (
-        <motion.p
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="text-center py-16 text-[color:var(--muted-foreground)]"
+          className="flex flex-col items-center gap-4 py-20 text-center"
         >
-          {t("noProjectsFound")}
-        </motion.p>
+          <p className="text-[color:var(--muted-foreground)]">
+            {t("noProjectsFound")}
+          </p>
+          {!showAll && (
+            <button
+              type="button"
+              onClick={() => setShowAll(true)}
+              className="btn"
+            >
+              {t("searchInAll")}
+            </button>
+          )}
+        </motion.div>
       ) : (
-        <div className="space-y-20">
+        <div key={showAll ? "all" : "featured"} className="space-y-20">
           {filteredProjects.map((project, i) => (
             <motion.div
               key={project.slug}
