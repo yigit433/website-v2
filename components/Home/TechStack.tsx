@@ -71,7 +71,7 @@ export const TechStackHorizontal = () => {
               </p>
 
               {/* Tooltip */}
-              <div className="absolute bottom-full mb-2 w-40 px-2.5 py-1.5 text-[11px] text-center rounded-md bg-[color:var(--color-nightblue-dark)] text-[color:var(--color-icewhite)] shadow-[var(--shadow-md)] opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-50">
+              <div className="absolute bottom-full mb-2 w-44 px-3 py-2 text-[11px] leading-snug text-center rounded-lg bg-[color:var(--foreground)] text-[color:var(--background)] border border-[color:var(--card-border)] shadow-[var(--shadow-md)] opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-50">
                 {tTech(tech.key)}
               </div>
             </motion.div>
