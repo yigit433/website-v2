@@ -193,6 +193,11 @@
     "select": "Auswählen"
   },
   "Footer": {
+    "tagline": "Webprodukte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
+    "availability": "Verfügbar für neue Projekte",
+    "location": "Istanbul, Türkei",
+    "quickLinks": "Navigation",
+    "socialLinks": "Anderswo",
     "cmdkHint": "Befehlspalette öffnen",
     "rights": "Alle Rechte vorbehalten."
   },

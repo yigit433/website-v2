@@ -193,6 +193,11 @@
     "select": "Seç"
   },
   "Footer": {
+    "tagline": "Full-stack mühendislik ve veriyi birleştiren web ürünleri geliştiriyorum.",
+    "availability": "Yeni projelere açık",
+    "location": "İstanbul, Türkiye",
+    "quickLinks": "Gezinti",
+    "socialLinks": "Diğer kanallar",
     "cmdkHint": "Komut paletini aç",
     "rights": "Tüm hakları saklıdır."
   },

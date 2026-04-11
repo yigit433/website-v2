@@ -193,6 +193,11 @@
     "select": "Zgjidh"
   },
   "Footer": {
+    "tagline": "Ndërtoj produkte ueb në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
+    "availability": "I disponueshëm për projekte të reja",
+    "location": "Stamboll, Turqi",
+    "quickLinks": "Navigimi",
+    "socialLinks": "Diku tjetër",
     "cmdkHint": "Hap paletën e komandave",
     "rights": "Të gjitha të drejtat e rezervuara."
   },

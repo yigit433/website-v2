@@ -193,6 +193,11 @@
     "select": "Select"
   },
   "Footer": {
+    "tagline": "Building web products at the intersection of full-stack engineering and data.",
+    "availability": "Available for new projects",
+    "location": "Istanbul, Türkiye",
+    "quickLinks": "Navigation",
+    "socialLinks": "Elsewhere",
     "cmdkHint": "Open command palette",
     "rights": "All rights reserved."
   },
