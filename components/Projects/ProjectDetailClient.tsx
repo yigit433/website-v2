@@ -16,8 +16,10 @@ export default function ProjectDetailClient({ project }: { project: Project }) {
   const t = useTranslations("Projects");
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
+  // Duplicate entries would show identical thumbnails, so keep each image once.
+  const uniqueScreenshots = Array.from(new Set(project.screenshots));
   const screenshotsToShow =
-    project.screenshots.length > 0 ? project.screenshots : [project.image];
+    uniqueScreenshots.length > 0 ? uniqueScreenshots : [project.image];
 
   return (
     <section className="py-16 px-6 max-w-4xl mx-auto">

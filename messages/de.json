@@ -158,6 +158,7 @@
   },
   "Projects": {
     "title": "Projekte",
+    "subtitle": "Eine Auswahl von Web-Apps und Tools, die ich von der Idee bis zum Launch entwickelt habe.",
     "visitSite": "Website besuchen",
     "liveDemo": "Live-Demo",
     "github": "Github",
@@ -165,13 +166,11 @@
     "aboutProject": "Über dieses Projekt",
     "descriptions": {
       "pickin": "Ein minimalistisches und schnelles Lotteriesystem. Es bietet Echtzeit-Updates, eine sichere Teilnahmestruktur und eine moderne Benutzeroberfläche.",
-      "doraai": "Für ein Leben, das morgen gesund beginnt.",
       "ticaretIstatistik": "Dieses Projekt hebt das Statistik-Programm der Istanbul Commerce University hervor und bietet einen prägnanten Überblick über Struktur, Umfang und Möglichkeiten für Studierende und Interessengruppen.",
       "codeShare": "Eine Plattform, auf der Sie Ihren Code teilen und Geld verdienen können."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co ist ein minimalistisches und leistungsstarkes Lotteriesystem, das im Backend auf Redis und PostgreSQL und im Frontend auf Next.js setzt. Es bietet Echtzeit-Ziehungsupdates, eine sichere und transparente Teilnahmestruktur sowie eine elegante moderne Oberfläche, die auf Geschwindigkeit und Zuverlässigkeit ausgelegt ist.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi) ist ein KI-gestütztes Geburtsrisikoanalysesystem, das im Backend mit Python und FastAPI und im Frontend mit Next.js entwickelt wurde. Es nutzt maschinelle Lernmodelle, um Gesundheitsrisiken während der Geburt vorherzusagen und zu bewerten, und hilft medizinischen Fachkräften, datengestützte Entscheidungen für sicherere Entbindungen zu treffen.",
       "ticaretIstatistikDetail": "Ticaret İstatistik ist ein Webprojekt, das das Statistik-Programm der Istanbul Commerce University präsentiert. Es wurde mit Next.js und Tailwind CSS erstellt und stellt den Lehrplan, das Lehrpersonal, die Forschungsbereiche und Karrieremöglichkeiten in einem übersichtlichen, zugänglichen Format für Studieninteressierte und Stakeholder dar.",
       "codeShareDetail": "Code Share ist eine mit React.js und Tailwind CSS entwickelte Webplattform, auf der Entwickler ihre Code-Snippets öffentlich teilen können. Sie bietet eine einfache, intuitive Oberfläche zum Veröffentlichen, Entdecken und Organisieren von Codebeispielen in verschiedenen Programmiersprachen."
     },
@@ -184,14 +183,9 @@
     "caseStudies": {
       "pickinProblem": "Traditionelle Lotteriesysteme kämpften mit intransparenten Ziehungen, verzögerten Teilnehmer-Updates und Integritätsfragen, die das Vertrauen bereits vor der ersten Preisverleihung untergruben.",
       "pickinApproach": "Redis übernimmt die Echtzeit-Ziehungsübertragung im Sekundenbruchteil, während PostgreSQL das maßgebliche Teilnehmerverzeichnis führt. Ein Next.js-Frontend streamt Live-Updates, und die Gewinnerauswahl erfolgt in einer einzigen atomaren Transaktion — so können UI und Datenbank niemals auseinanderlaufen.",
-      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen.",
-      "doraaiProblem": "Die Geburtsrisikobewertung stützt sich in vielen Kliniken noch immer auf Intuition und verstreute Aufzeichnungen, sodass messbare Risikosignale ungenutzt bleiben und Übergaben zwischen Fachleuten inkonsistent verlaufen.",
-      "doraaiApproach": "Auf anonymisierten historischen Geburtsdaten trainierte Machine-Learning-Modelle werden über einen FastAPI-Inferenzendpunkt bereitgestellt, mit einem Next.js-Klinik-Dashboard, das die wichtigsten beitragenden Risikofaktoren hinter jeder Vorhersage sichtbar macht — die Empfehlung ist nie eine Black Box.",
-      "doraaiOutcome": "Lieferte einen funktionierenden Prototyp, der erklärbare Vorhersagen in Echtzeit ausgibt. Die Aufschlüsselung der Risikofaktoren pro Vorhersage — nicht der reine Wahrscheinlichkeitswert — war die Funktion, die Kliniker in Feedback-Runden konsequent hervorhoben."
+      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen."
     },
     "featured": "Ausgewählt",
-    "all": "Alle",
-    "searchInAll": "In allen Projekten suchen",
     "searchPlaceholder": "Projekte suchen...",
     "noProjectsFound": "Keine Projekte entsprechen Ihren Filtern.",
     "showingCount": "{count} von {total} Projekten werden angezeigt",
@@ -209,14 +203,12 @@
       "pickinMilestone1": "Backend-Infrastruktur und Datenbankdesign",
       "pickinMilestone2": "Echtzeit-Ziehungssystem implementiert",
       "pickinMilestone3": "Öffentliche Beta-Version",
-      "doraaiMilestone1": "Forschungsphase und Datenerhebung",
-      "doraaiMilestone2": "ML-Modelltraining und Validierung",
-      "doraaiMilestone3": "Frontend-Integration und klinische Tests",
       "ticaretMilestone1": "Projektstart und Inhaltsplanung",
       "ticaretMilestone2": "Website-Start",
       "codeshareMilestone1": "Plattformentwicklung gestartet",
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
-    }
+    },
+    "viewDetails": "Details ansehen"
   },
   "Contact": {
     "availability": "Verfügbar für neue Projekte",

@@ -158,6 +158,7 @@
   },
   "Projects": {
     "title": "Projeler",
+    "subtitle": "Fikirden yayına kadar geliştirdiğim web uygulamaları ve araçlardan bir seçki.",
     "visitSite": "Siteyi Ziyaret Et",
     "liveDemo": "Canlı Demo",
     "github": "Github",
@@ -165,13 +166,11 @@
     "aboutProject": "Bu Proje Hakkında",
     "descriptions": {
       "pickin": "Minimalist ve hızlı bir çekiliş sistemi. Gerçek zamanlı güncellemeler, güvenli bir katılım yapısı ve modern bir arayüz sunar.",
-      "doraai": "Sağlıkta yarınlara başlayan hayatlar için.",
       "ticaretIstatistik": "Bu proje, İstanbul Ticaret Üniversitesi İstatistik Programını, yapısının, kapsamının ve öğrenciler ile paydaşlar için fırsatların kısa bir özetini sunarak öne çıkarır.",
       "codeShare": "Kodunuzu paylaşabileceğiniz ve para kazanabileceğiniz bir platform."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co, backend tarafında Redis ve PostgreSQL, frontend tarafında Next.js ile desteklenen minimalist ve yüksek performanslı bir çekiliş sistemidir. Gerçek zamanlı çekiliş güncellemeleri, güvenli ve şeffaf bir katılım yapısı ile hız ve güvenilirlik için tasarlanmış şık bir modern arayüz sunar.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi), backend tarafında Python ve FastAPI, frontend tarafında Next.js ile geliştirilen yapay zeka destekli bir doğum risk analiz sistemidir. Makine öğrenimi modellerini kullanarak doğum sırasındaki sağlık risklerini tahmin eder ve değerlendirir, tıp profesyonellerinin daha güvenli doğumlar için veriye dayalı kararlar almasına yardımcı olur.",
       "ticaretIstatistikDetail": "Ticaret İstatistik, İstanbul Ticaret Üniversitesi İstatistik Programını tanıtan bir web projesidir. Next.js ve Tailwind CSS ile oluşturulmuş olup, programın müfredatını, öğretim kadrosunu, araştırma alanlarını ve kariyer fırsatlarını potansiyel öğrenciler ve paydaşlar için temiz, erişilebilir bir formatta sunar.",
       "codeShareDetail": "Code Share, React.js ve Tailwind CSS ile oluşturulmuş, geliştiricilerin kod parçacıklarını herkese açık olarak paylaşabildiği bir web platformudur. Çeşitli programlama dillerinde kod örneklerini yayınlamak, keşfetmek ve düzenlemek için basit, sezgisel bir arayüz sunar."
     },
@@ -184,14 +183,9 @@
     "caseStudies": {
       "pickinProblem": "Geleneksel çekiliş sistemleri şeffaf olmayan çekilişler, gecikmeli katılımcı güncellemeleri ve daha ilk ödül bile duyurulmadan güveni sarsan bütünlük soruları ile boğuşuyordu.",
       "pickinApproach": "Redis saniye altı çekiliş yayını yaparken PostgreSQL katılımcıların otoriter defterini tutuyor. Next.js frontend güncellemeleri canlı olarak akıtıyor ve kazanan seçimi tek atomik işlemle kaydediliyor — böylece UI ile veritabanı asla birbirinden ayrışamıyor.",
-      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü.",
-      "doraaiProblem": "Birçok klinikte doğum riski değerlendirmesi hâlâ sezgiye ve dağınık kayıtlara dayanıyor, ölçülebilir risk sinyalleri kullanılmıyor ve uzmanlar arası devir teslimler tutarsız kalıyordu.",
-      "doraaiApproach": "Anonimleştirilmiş geçmiş doğum verileri üzerinde eğitilmiş makine öğrenmesi modelleri FastAPI çıkarım servisinden sunuluyor, Next.js klinik panosu her tahminin arkasındaki en etkili risk faktörlerini görünür kılıyor — öneri hiçbir zaman kara kutu değil.",
-      "doraaiOutcome": "Gerçek zamanlı ve açıklanabilir tahminler sunan çalışan bir prototip teslim edildi. Klinisyenlerin geri bildirimlerde ısrarla öne çıkardığı özellik, ham olasılık skoru değil, tahmin bazlı risk faktörü dökümüydü."
+      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü."
     },
     "featured": "Öne Çıkan",
-    "all": "Tümü",
-    "searchInAll": "Tüm projelerde ara",
     "searchPlaceholder": "Proje ara...",
     "noProjectsFound": "Filtrelerinize uygun proje bulunamadı.",
     "showingCount": "{total} projeden {count} tanesi gösteriliyor",
@@ -209,14 +203,12 @@
       "pickinMilestone1": "Backend altyapısı ve veritabanı tasarımı",
       "pickinMilestone2": "Gerçek zamanlı çekiliş sistemi uygulandı",
       "pickinMilestone3": "Halka açık beta sürümü",
-      "doraaiMilestone1": "Araştırma aşaması ve veri toplama",
-      "doraaiMilestone2": "ML model eğitimi ve doğrulama",
-      "doraaiMilestone3": "Frontend entegrasyonu ve klinik testler",
       "ticaretMilestone1": "Proje başlangıcı ve içerik planlaması",
       "ticaretMilestone2": "Web sitesi lansmanı",
       "codeshareMilestone1": "Platform geliştirme başladı",
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
-    }
+    },
+    "viewDetails": "Detayları gör"
   },
   "Contact": {
     "availability": "Yeni projelere açık",

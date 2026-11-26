@@ -27,12 +27,11 @@ describe("getRelatedProjects", () => {
   });
 
   it("sorts by number of common technologies (descending)", () => {
-    const related = getRelatedProjects("dora-ai");
-    // DORA AI has: Python, FastAPI, PostgreSQL, Next.js, Tailwind CSS
-    // Pickin has: Redis, PostgreSQL, Next.js, Tailwind CSS → 3 common
-    // Ticaret has: Next.js, Tailwind CSS → 2 common
-    // Code Share has: react.js, Tailwind CSS → 1 common
-    expect(related[0].slug).toBe("pickin");
+    const related = getRelatedProjects("ticaret-istatistik");
+    // Ticaret has: Next.js, Tailwind CSS
+    // Pickin has: Redis, PostgreSQL, Next.js, Tailwind CSS → 2 common
+    // Code Share has: React, Tailwind CSS → 1 common
+    expect(related.map((p) => p.slug)).toEqual(["pickin", "code-share"]);
   });
 
   it("excludes projects with zero common technologies", () => {
@@ -66,7 +65,7 @@ describe("getAllTechnologies", () => {
     expect(techs).toContain("Tailwind CSS");
     expect(techs).toContain("Next.js");
     expect(techs).toContain("Redis");
-    expect(techs).toContain("Python");
+    expect(techs).toContain("React");
   });
 });
 
@@ -87,6 +86,7 @@ describe("getAllProjectSlugs", () => {
     const slugs = getAllProjectSlugs();
     expect(slugs).toHaveLength(projects.length);
     expect(slugs).toContain("pickin");
-    expect(slugs).toContain("dora-ai");
+    expect(slugs).toContain("ticaret-istatistik");
+    expect(slugs).not.toContain("dora-ai");
   });
 });
