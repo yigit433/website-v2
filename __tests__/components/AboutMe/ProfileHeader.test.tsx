@@ -8,7 +8,10 @@ vi.mock("@/components/Home/HeroImage", () => ({
 
 vi.mock("@/yigit433.config", () => ({
   default: {
-    resumePath: null,
+    resume: {
+      tr: "https://example.com/cv_tr.pdf",
+      en: "https://example.com/cv_en.pdf",
+    },
     personal: {
       fullName: "Test Person",
       socialAccounts: [
@@ -36,5 +39,14 @@ describe("ProfileHeader", () => {
     const linkedin = screen.getByText("LinkedIn").closest("a");
     expect(linkedin).toHaveAttribute("href", "https://www.linkedin.com/in/test/");
     expect(linkedin).toHaveAttribute("target", "_blank");
+  });
+
+  it("links the resume for the current locale in a new tab", () => {
+    render(<ProfileHeader />);
+    // next-intl is mocked with locale "tr"
+    const resume = screen.getByText("downloadResume").closest("a");
+    expect(resume).toHaveAttribute("href", "https://example.com/cv_tr.pdf");
+    expect(resume).toHaveAttribute("target", "_blank");
+    expect(resume).not.toHaveAttribute("download");
   });
 });

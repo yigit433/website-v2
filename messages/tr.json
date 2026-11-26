@@ -154,7 +154,8 @@
     "headline": "Full-stack Geliştirici · İstatistik Öğrencisi",
     "currentRolesTitle": "Şu Anki Rollerim",
     "atAGlance": "Kısaca",
-    "connect": "Bağlantılar"
+    "connect": "Bağlantılar",
+    "resumeTitle": "Özgeçmiş"
   },
   "Projects": {
     "title": "Projeler",
@@ -236,7 +237,7 @@
     "mailSubject": "{name} portfolyo üzerinden yeni bir mesaj gönderdi",
     "copyEmail": "E-postayı panoya kopyala",
     "copied": "Panoya kopyalandı",
-    "downloadResume": "CV'yi indir",
+    "downloadResume": "CV'yi görüntüle",
     "socialTitle": "Veya beni şuralarda bul"
   },
   "NotFound": {

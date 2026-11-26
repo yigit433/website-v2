@@ -4,10 +4,13 @@ export default {
         src: "https://api.github.com/users/yigit433",
         field: "avatar_url"
     },
-    // Set to a path under /public (e.g. "/yigit-efe-avci-cv.pdf") to expose a
-    // resume download button on the contact and about-me pages. Leave as null
-    // to hide the CTA entirely.
-    resumePath: null as string | null,
+    // Resume links per language (a /public path or an external URL). The
+    // contact and about-me pages show the one matching the site language,
+    // falling back to English. Remove an entry (or the whole object) to hide it.
+    resume: {
+        tr: "https://github.com/yigit433/yigit433/blob/master/cv/resume_stats_tr.pdf",
+        en: "https://github.com/yigit433/yigit433/blob/master/cv/resume_stats_en.pdf",
+    } as Partial<Record<string, string>>,
     personal: {
         name: "Yiğit",
         fullName: "Yiğit Efe Avcı",

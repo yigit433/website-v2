@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import AboutHeader from "@/components/AboutMe/AboutHeader";
 import ProfileHeader from "@/components/AboutMe/ProfileHeader";
 import CurrentRoles from "@/components/AboutMe/CurrentRoles";
+import ResumeCard from "@/components/AboutMe/ResumeCard";
 import BioAndSocial from "@/components/AboutMe/BioAndSocial";
 import DetailList from "@/components/AboutMe/DetailList";
 import TechStack from "@/components/AboutMe/TechStack";
@@ -50,8 +51,9 @@ export default async function AboutMe({ params }: Props) {
           </div>
           <CurrentRoles />
         </div>
-        <div className="lg:sticky lg:top-28">
+        <div className="lg:sticky lg:top-28 flex flex-col gap-6">
           <DetailList />
+          <ResumeCard />
         </div>
       </div>
 

@@ -154,7 +154,8 @@
     "headline": "Full-stack Developer · Statistics Student",
     "currentRolesTitle": "Current Roles",
     "atAGlance": "At a Glance",
-    "connect": "Connect"
+    "connect": "Connect",
+    "resumeTitle": "Resume"
   },
   "Projects": {
     "title": "Projects",
@@ -236,7 +237,7 @@
     "mailSubject": "New message from {name} via portfolio",
     "copyEmail": "Copy email to clipboard",
     "copied": "Copied to clipboard",
-    "downloadResume": "Download resume",
+    "downloadResume": "View resume",
     "socialTitle": "Or find me on"
   },
   "NotFound": {

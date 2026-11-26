@@ -154,7 +154,8 @@
     "headline": "Full-Stack-Entwickler · Statistikstudent",
     "currentRolesTitle": "Aktuelle Rollen",
     "atAGlance": "Auf einen Blick",
-    "connect": "Vernetzen"
+    "connect": "Vernetzen",
+    "resumeTitle": "Lebenslauf"
   },
   "Projects": {
     "title": "Projekte",
@@ -236,7 +237,7 @@
     "mailSubject": "Neue Nachricht von {name} über das Portfolio",
     "copyEmail": "E-Mail in die Zwischenablage kopieren",
     "copied": "In die Zwischenablage kopiert",
-    "downloadResume": "Lebenslauf herunterladen",
+    "downloadResume": "Lebenslauf ansehen",
     "socialTitle": "Oder finde mich auf"
   },
   "NotFound": {

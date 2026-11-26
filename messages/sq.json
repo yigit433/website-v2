@@ -154,7 +154,8 @@
     "headline": "Zhvillues Full-stack · Student i Statistikës",
     "currentRolesTitle": "Rolet aktuale",
     "atAGlance": "Shkurtimisht",
-    "connect": "Lidhu me mua"
+    "connect": "Lidhu me mua",
+    "resumeTitle": "CV"
   },
   "Projects": {
     "title": "Projektet",
@@ -236,7 +237,7 @@
     "mailSubject": "Mesazh i ri nga {name} përmes portfolit",
     "copyEmail": "Kopjo emailin në clipboard",
     "copied": "U kopjua në clipboard",
-    "downloadResume": "Shkarko CV-në",
+    "downloadResume": "Shiko CV-në",
     "socialTitle": "Ose më gjej në"
   },
   "NotFound": {
