@@ -50,7 +50,7 @@ export const projects: Project[] = [
     descriptionKey: "ticaretIstatistik",
     detailDescriptionKey: "ticaretIstatistikDetail",
     technologies: ["Next.js", "Tailwind CSS"],
-    image: "/Ticaret-Istatistik.jpg",
+    image: "/projects/ticaret-istatistik/home.jpg",
     buttons: [
       {
         nameKey: "github",
@@ -58,7 +58,13 @@ export const projects: Project[] = [
       },
       { nameKey: "visitSite", to: "https://ticaretistatistik.github.io/" },
     ],
-    screenshots: ["/Ticaret-Istatistik.jpg", "/Ticaret-Istatistik.jpg", "/Ticaret-Istatistik.jpg"],
+    screenshots: [
+      "/projects/ticaret-istatistik/home.jpg",
+      "/projects/ticaret-istatistik/sozluk.jpg",
+      "/projects/ticaret-istatistik/araclar.jpg",
+      "/projects/ticaret-istatistik/blog.jpg",
+      "/projects/ticaret-istatistik/docs.jpg",
+    ],
     startDate: "2023-10",
     milestones: [
       { date: "2023-10", labelKey: "ticaretMilestone1" },
