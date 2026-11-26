@@ -60,6 +60,73 @@
     },
     "current": "Nowadays"
   },
+  "Experience": {
+    "title": "Work Experience",
+    "present": "Present",
+    "showAll": "Show all ({count} more)",
+    "showLess": "Show less",
+    "types": {
+      "internship": "Internship",
+      "selfEmployed": "Self-employed",
+      "partTime": "Part-time",
+      "fullTime": "Full-time",
+      "contract": "Contract",
+      "freelance": "Freelance"
+    },
+    "modes": {
+      "onSite": "On-site",
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    },
+    "locations": {
+      "istanbul": "Istanbul, Türkiye",
+      "london": "London Area, United Kingdom"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Long-Term Statistics Intern",
+        "description": "Statistics Long-Term Intern at the Statistics Unit of ITOSAM (Istanbul Chamber of Commerce Strategic Research Center)."
+      },
+      "itoSummer": {
+        "title": "Statistics Summer Intern",
+        "description": "Statistics Summer Intern at the Statistics Unit of ITOSAM (Istanbul Chamber of Commerce Strategic Research Center)."
+      },
+      "meyaArchitect": {
+        "title": "System Architect",
+        "description": "As Systems Architect at Meya Teknoloji, I design and oversee the core infrastructure, server environments, and backend architecture powering our products."
+      },
+      "meyaCofounder": {
+        "title": "Co-Founder",
+        "description": "As Co-Founder at Meya Teknoloji, I drive the overall technology strategy, product vision, and operational execution."
+      },
+      "statsPresident": {
+        "title": "President",
+        "description": "Leading the executive board and operational teams to steer community strategy, institutional relations, and member-focused technical events."
+      },
+      "statsDataHead": {
+        "title": "Head of Data and Development Unit",
+        "description": "Led the society's data strategy, digital infrastructure, and academic integrity. Developed internal systems, conducted data analysis, and supported cross-unit coordination."
+      },
+      "statsItHead": {
+        "title": "Head of IT Committee",
+        "description": "Directed the IT committee to manage the society's digital tools, support event tech, and streamline team workflows."
+      },
+      "archiveOfficer": {
+        "title": "Archive Officer",
+        "description": "Istanbul Beyoğlu Law Unit"
+      },
+      "codeSharePartner": {
+        "title": "Managing Partner"
+      },
+      "codeShareDev": {
+        "title": "Software Developer"
+      },
+      "kondaInterviewer": {
+        "title": "Field Interviewer",
+        "description": "Conducted fieldwork for nationwide surveys, including face-to-face interviews and data collection. Ensured accurate and reliable input for research projects by following methodological standards and engaging directly with participants."
+      }
+    }
+  },
   "AboutMe": {
     "title": "About Me",
     "techStackTitle": "Technology Stack",

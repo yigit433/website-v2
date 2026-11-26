@@ -60,6 +60,73 @@
     },
     "current": "Heute"
   },
+  "Experience": {
+    "title": "Berufserfahrung",
+    "present": "Heute",
+    "showAll": "Alle anzeigen ({count} weitere)",
+    "showLess": "Weniger anzeigen",
+    "types": {
+      "internship": "Praktikum",
+      "selfEmployed": "Selbstständig",
+      "partTime": "Teilzeit",
+      "fullTime": "Vollzeit",
+      "contract": "Auftragsbasis",
+      "freelance": "Freiberuflich"
+    },
+    "modes": {
+      "onSite": "Vor Ort",
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    },
+    "locations": {
+      "istanbul": "Istanbul, Türkei",
+      "london": "Großraum London, Vereinigtes Königreich"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Langzeitpraktikant Statistik",
+        "description": "Langzeitpraktikum in der Statistikabteilung des ITOSAM (Strategisches Forschungszentrum der Istanbuler Handelskammer)."
+      },
+      "itoSummer": {
+        "title": "Sommerpraktikant Statistik",
+        "description": "Sommerpraktikum in der Statistikabteilung des ITOSAM (Strategisches Forschungszentrum der Istanbuler Handelskammer)."
+      },
+      "meyaArchitect": {
+        "title": "Systemarchitekt",
+        "description": "Als Systemarchitekt bei Meya Teknoloji entwerfe und betreue ich die Kerninfrastruktur, Serverumgebungen und Backend-Architektur, auf denen unsere Produkte laufen."
+      },
+      "meyaCofounder": {
+        "title": "Mitgründer",
+        "description": "Als Mitgründer von Meya Teknoloji verantworte ich die gesamte Technologiestrategie, die Produktvision und die operative Umsetzung."
+      },
+      "statsPresident": {
+        "title": "Präsident",
+        "description": "Leitung des Vorstands und der operativen Teams, um Community-Strategie, institutionelle Beziehungen und technische Events für Mitglieder zu steuern."
+      },
+      "statsDataHead": {
+        "title": "Leiter der Abteilung Daten & Entwicklung",
+        "description": "Verantwortlich für Datenstrategie, digitale Infrastruktur und akademische Integrität der Gemeinschaft. Interne Systeme entwickelt, Datenanalysen durchgeführt und die abteilungsübergreifende Koordination unterstützt."
+      },
+      "statsItHead": {
+        "title": "Leiter des IT-Komitees",
+        "description": "Leitung des IT-Komitees: Verwaltung der digitalen Tools der Gemeinschaft, technische Unterstützung bei Events und Optimierung der Team-Workflows."
+      },
+      "archiveOfficer": {
+        "title": "Archivmitarbeiter",
+        "description": "Rechtsabteilung Istanbul-Beyoğlu"
+      },
+      "codeSharePartner": {
+        "title": "Geschäftsführender Partner"
+      },
+      "codeShareDev": {
+        "title": "Softwareentwickler"
+      },
+      "kondaInterviewer": {
+        "title": "Feldinterviewer",
+        "description": "Feldarbeit für landesweite Umfragen, einschließlich persönlicher Interviews und Datenerhebung. Durch Einhaltung methodischer Standards und direkten Kontakt mit den Teilnehmenden für genaue und verlässliche Daten gesorgt."
+      }
+    }
+  },
   "AboutMe": {
     "title": "Über mich",
     "techStackTitle": "Technologie-Stack",

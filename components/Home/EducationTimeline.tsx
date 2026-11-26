@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 
-export default function EducationTimeline() {
+export default function EducationTimeline({ className = "" }: { className?: string }) {
   const t = useTranslations("Education");
 
   const education = [
@@ -22,7 +22,7 @@ export default function EducationTimeline() {
   ];
 
   return (
-    <section className="py-24 px-6 max-w-3xl mx-auto w-full">
+    <section className={`w-full ${className}`}>
       <motion.h2
         initial={{ opacity: 0, y: -10 }}
         whileInView={{ opacity: 1, y: 0 }}

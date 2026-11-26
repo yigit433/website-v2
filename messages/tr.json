@@ -60,6 +60,73 @@
     },
     "current": "Devam Ediyor"
   },
+  "Experience": {
+    "title": "Çalışma Hayatı",
+    "present": "Devam Ediyor",
+    "showAll": "Tümünü göster ({count} daha)",
+    "showLess": "Daha az göster",
+    "types": {
+      "internship": "Staj",
+      "selfEmployed": "Serbest meslek",
+      "partTime": "Yarı zamanlı",
+      "fullTime": "Tam zamanlı",
+      "contract": "Sözleşmeli",
+      "freelance": "Serbest çalışan"
+    },
+    "modes": {
+      "onSite": "İş yerinde",
+      "hybrid": "Hibrit",
+      "remote": "Uzaktan"
+    },
+    "locations": {
+      "istanbul": "İstanbul, Türkiye",
+      "london": "Londra, Birleşik Krallık"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Uzun Dönem İstatistik Stajyeri",
+        "description": "İTOSAM (İstanbul Ticaret Odası Stratejik Araştırma Merkezi) İstatistik Birimi'nde uzun dönem istatistik stajyeri."
+      },
+      "itoSummer": {
+        "title": "İstatistik Yaz Stajyeri",
+        "description": "İTOSAM (İstanbul Ticaret Odası Stratejik Araştırma Merkezi) İstatistik Birimi'nde istatistik yaz stajyeri."
+      },
+      "meyaArchitect": {
+        "title": "Sistem Mimarı",
+        "description": "Meya Teknoloji'de ürünlerimizi çalıştıran temel altyapıyı, sunucu ortamlarını ve backend mimarisini tasarlıyor ve yönetiyorum."
+      },
+      "meyaCofounder": {
+        "title": "Kurucu Ortak",
+        "description": "Meya Teknoloji'nin genel teknoloji stratejisini, ürün vizyonunu ve operasyonel yürütmesini yönetiyorum."
+      },
+      "statsPresident": {
+        "title": "Başkan",
+        "description": "Topluluk stratejisini, kurumsal ilişkileri ve üyelere yönelik teknik etkinlikleri yönlendirmek için yönetim kurulunu ve operasyon ekiplerini yönetiyorum."
+      },
+      "statsDataHead": {
+        "title": "Veri ve Geliştirme Birimi Başkanı",
+        "description": "Topluluğun veri stratejisini, dijital altyapısını ve akademik dürüstlüğünü yönettim. İç sistemler geliştirdim, veri analizleri yaptım ve birimler arası koordinasyonu destekledim."
+      },
+      "statsItHead": {
+        "title": "Bilişim Komitesi Başkanı",
+        "description": "Topluluğun dijital araçlarını yönetmek, etkinliklerin teknik altyapısını desteklemek ve ekip iş akışlarını kolaylaştırmak için bilişim komitesini yönettim."
+      },
+      "archiveOfficer": {
+        "title": "Arşiv Görevlisi",
+        "description": "İstanbul Beyoğlu Hukuk Birimi"
+      },
+      "codeSharePartner": {
+        "title": "Yönetici Ortak"
+      },
+      "codeShareDev": {
+        "title": "Yazılım Geliştirici"
+      },
+      "kondaInterviewer": {
+        "title": "Saha Anketörü",
+        "description": "Ülke çapındaki anketler için yüz yüze görüşmeler ve veri toplama dahil saha çalışması yürüttüm. Metodolojik standartlara uyarak ve katılımcılarla doğrudan iletişim kurarak araştırma projelerine doğru ve güvenilir veri sağladım."
+      }
+    }
+  },
   "AboutMe": {
     "title": "Hakkımda",
     "techStackTitle": "Teknoloji Yığını",

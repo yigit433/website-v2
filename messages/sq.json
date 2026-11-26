@@ -60,6 +60,73 @@
     },
     "current": "Aktualisht"
   },
+  "Experience": {
+    "title": "Përvoja e Punës",
+    "present": "Aktualisht",
+    "showAll": "Shfaq të gjitha ({count} më shumë)",
+    "showLess": "Shfaq më pak",
+    "types": {
+      "internship": "Praktikë",
+      "selfEmployed": "I vetëpunësuar",
+      "partTime": "Me kohë të pjesshme",
+      "fullTime": "Me kohë të plotë",
+      "contract": "Me kontratë",
+      "freelance": "Freelance"
+    },
+    "modes": {
+      "onSite": "Në vend",
+      "hybrid": "Hibrid",
+      "remote": "Në distancë"
+    },
+    "locations": {
+      "istanbul": "Stamboll, Turqi",
+      "london": "Zona e Londrës, Mbretëria e Bashkuar"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Praktikant afatgjatë në statistikë",
+        "description": "Praktikant afatgjatë në Njësinë e Statistikës së ITOSAM (Qendra e Kërkimeve Strategjike e Dhomës së Tregtisë së Stambollit)."
+      },
+      "itoSummer": {
+        "title": "Praktikant veror në statistikë",
+        "description": "Praktikant veror në Njësinë e Statistikës së ITOSAM (Qendra e Kërkimeve Strategjike e Dhomës së Tregtisë së Stambollit)."
+      },
+      "meyaArchitect": {
+        "title": "Arkitekt sistemesh",
+        "description": "Si Arkitekt Sistemesh në Meya Teknoloji, projektoj dhe mbikëqyr infrastrukturën bazë, mjediset e serverëve dhe arkitekturën backend që fuqizojnë produktet tona."
+      },
+      "meyaCofounder": {
+        "title": "Bashkëthemelues",
+        "description": "Si Bashkëthemelues i Meya Teknoloji, drejtoj strategjinë e përgjithshme teknologjike, vizionin e produktit dhe zbatimin operacional."
+      },
+      "statsPresident": {
+        "title": "President",
+        "description": "Drejtoj bordin ekzekutiv dhe ekipet operative për të udhëhequr strategjinë e komunitetit, marrëdhëniet institucionale dhe eventet teknike për anëtarët."
+      },
+      "statsDataHead": {
+        "title": "Drejtues i Njësisë së të Dhënave dhe Zhvillimit",
+        "description": "Drejtova strategjinë e të dhënave, infrastrukturën dixhitale dhe integritetin akademik të komunitetit. Zhvillova sisteme të brendshme, kreva analiza të dhënash dhe mbështeta koordinimin ndërmjet njësive."
+      },
+      "statsItHead": {
+        "title": "Drejtues i Komitetit të IT-së",
+        "description": "Drejtova komitetin e IT-së për të menaxhuar mjetet dixhitale të komunitetit, për të mbështetur teknologjinë e eventeve dhe për të thjeshtuar proceset e ekipit."
+      },
+      "archiveOfficer": {
+        "title": "Zyrtar arkivi",
+        "description": "Njësia Ligjore e Beyoğlu-t, Stamboll"
+      },
+      "codeSharePartner": {
+        "title": "Partner menaxhues"
+      },
+      "codeShareDev": {
+        "title": "Zhvillues softuerësh"
+      },
+      "kondaInterviewer": {
+        "title": "Intervistues në terren",
+        "description": "Kreva punë në terren për anketa kombëtare, përfshirë intervista ballë për ballë dhe mbledhje të dhënash. Sigurova të dhëna të sakta dhe të besueshme duke ndjekur standardet metodologjike dhe duke komunikuar drejtpërdrejt me pjesëmarrësit."
+      }
+    }
+  },
   "AboutMe": {
     "title": "Rreth Meje",
     "techStackTitle": "Teknologjitë",
