@@ -49,6 +49,8 @@ export const experience: ExperienceGroup[] = [
   },
   {
     company: "Meya Teknoloji",
+    logo: "/logos/meya-teknoloji.png",
+    logoFullBleed: true,
     employmentType: "selfEmployed",
     location: "istanbul",
     workMode: "hybrid",

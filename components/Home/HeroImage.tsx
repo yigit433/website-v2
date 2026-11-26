@@ -27,7 +27,17 @@ interface RemoteData {
   [key: string]: unknown;
 }
 
-export default function HeroImage() {
+type HeroImageProps = {
+  /** Size (and optionally radius) classes for the avatar frame. */
+  className?: string;
+  /** `sizes` hint for next/image; keep in sync with `className`. */
+  sizes?: string;
+};
+
+export default function HeroImage({
+  className = "h-56 w-56 md:h-64 md:w-64",
+  sizes = "(min-width: 768px) 256px, 224px",
+}: HeroImageProps = {}) {
   const [finalImageUrl, setFinalImageUrl] = useState<string | null>(null);
 
   const profileSrc = Config.profilePicture.src;
@@ -60,7 +70,7 @@ export default function HeroImage() {
   return (
     <div
       id="hero-avatar"
-      className={`relative h-56 w-56 md:h-64 md:w-64 rounded-2xl overflow-hidden ring-1 ring-[color:var(--card-border)] shadow-[var(--shadow-lg)] ${
+      className={`relative shrink-0 ${className} rounded-2xl overflow-hidden ring-1 ring-[color:var(--card-border)] shadow-[var(--shadow-lg)] ${
         finalImageUrl ? "" : "animate-pulse bg-[color:var(--card-bg)]"
       }`}
     >
@@ -70,7 +80,7 @@ export default function HeroImage() {
           alt="Profile Picture"
           fill
           className="object-cover"
-          sizes="(min-width: 768px) 256px, 224px"
+          sizes={sizes}
           priority
         />
       )}

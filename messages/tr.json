@@ -150,7 +150,11 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Odak Alanları",
       "focusAreasValue": "CI/CD, Veri Modelleme, İstatistiksel Hesaplama"
-    }
+    },
+    "headline": "Full-stack Geliştirici · İstatistik Öğrencisi",
+    "currentRolesTitle": "Şu Anki Rollerim",
+    "atAGlance": "Kısaca",
+    "connect": "Bağlantılar"
   },
   "Projects": {
     "title": "Projeler",

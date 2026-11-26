@@ -150,7 +150,11 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Schwerpunkte",
       "focusAreasValue": "CI/CD, Datenmodellierung, Statistische Berechnung"
-    }
+    },
+    "headline": "Full-Stack-Entwickler · Statistikstudent",
+    "currentRolesTitle": "Aktuelle Rollen",
+    "atAGlance": "Auf einen Blick",
+    "connect": "Vernetzen"
   },
   "Projects": {
     "title": "Projekte",

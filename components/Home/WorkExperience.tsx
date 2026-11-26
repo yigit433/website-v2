@@ -2,9 +2,8 @@
 
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { Briefcase, ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 
 import {
   experience,
@@ -13,17 +12,10 @@ import {
   type ExperienceGroup,
   type ExperienceRole,
 } from "@/data/experience";
+import { formatMonth } from "@/lib/format_month";
+import CompanyLogo from "@/components/Home/CompanyLogo";
 
 const INITIAL_VISIBLE = 4;
-
-function formatMonth(value: string, locale: string) {
-  const [year, month] = value.split("-").map(Number);
-  return new Intl.DateTimeFormat(locale, {
-    month: "short",
-    year: "numeric",
-    timeZone: "UTC",
-  }).format(new Date(Date.UTC(year, month - 1, 1)));
-}
 
 function RoleItem({ role, locale }: { role: ExperienceRole; locale: string }) {
   const t = useTranslations("Experience");
@@ -101,25 +93,7 @@ function CompanyCard({ group, index }: { group: ExperienceGroup; index: number }
 
       <div className="card card-hover p-5 sm:p-6 md:p-7">
         <div className="flex items-start gap-4">
-          {group.logo ? (
-            <span
-              className={`relative h-10 w-10 shrink-0 overflow-hidden rounded-xl ring-1 ring-[color:var(--card-border)] ${
-                group.logoFullBleed ? "" : "bg-white"
-              }`}
-            >
-              <Image
-                src={group.logo}
-                alt=""
-                fill
-                sizes="40px"
-                className={group.logoFullBleed ? "object-cover" : "object-contain p-1"}
-              />
-            </span>
-          ) : (
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[color:var(--accent-soft)] text-[color:var(--accent)]">
-              <Briefcase className="w-[18px] h-[18px]" strokeWidth={1.75} />
-            </span>
-          )}
+          <CompanyLogo group={group} />
           <div className="min-w-0">
             <h3 className="display text-xl md:text-[1.35rem] text-balance">{group.company}</h3>
             {meta.length > 0 && (

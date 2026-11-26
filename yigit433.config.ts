@@ -10,6 +10,7 @@ export default {
     resumePath: null as string | null,
     personal: {
         name: "Yiğit",
+        fullName: "Yiğit Efe Avcı",
         position: "Full-stack Developer",
         email: "yigitefeavc@gmail.com",
         description: "Hello 👋, I'm a student. I'm {age} years old now and I have some small projects. I spend more time from classes on my projects and cycling.",

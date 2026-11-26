@@ -150,7 +150,11 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Fushat e Fokusit",
       "focusAreasValue": "CI/CD, Modelimi i të Dhënave, Llogaritja Statistikore"
-    }
+    },
+    "headline": "Zhvillues Full-stack · Student i Statistikës",
+    "currentRolesTitle": "Rolet aktuale",
+    "atAGlance": "Shkurtimisht",
+    "connect": "Lidhu me mua"
   },
   "Projects": {
     "title": "Projektet",
