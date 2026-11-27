@@ -755,7 +755,8 @@ body::before {
    ─────────────────────────────────────────────── */
 /* Show-only decorations: each element carries the skin(s) it belongs to.
    Hidden with display:none so the element's own display (flex, block…)
-   applies untouched when its skin is active. */
+   applies untouched when its skin is active. `skin-not-<name>` does the
+   reverse: shown everywhere except under that one skin. */
 :root:not([data-skin="blood"]) .skin-blood,
 :root:not([data-skin="mentalist"]) .skin-mentalist,
 :root:not([data-skin="chem"]) .skin-chem,
@@ -764,7 +765,8 @@ body::before {
 :root[data-skin="mentalist"] .skin-default,
 :root[data-skin="chem"] .skin-default,
 :root[data-skin="portal"] .skin-default,
-:root[data-skin="blood"] .skin-not-blood {
+:root[data-skin="blood"] .skin-not-blood,
+:root[data-skin="chem"] .skin-not-chem {
   display: none !important;
 }
 

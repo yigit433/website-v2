@@ -16,6 +16,10 @@
       "description": "A curated selection of projects I've built — shipped web apps, data tools, and experiments across full-stack and machine learning.",
       "suffix": "Project – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Open Source – Yiğit Efe Avcı",
+      "description": "Open-source libraries, tools and apps by Yiğit Efe Avcı on GitHub — Go, Rust, TypeScript and more."
+    },
     "contact": {
       "title": "Contact – Yiğit Efe Avcı",
       "description": "Let's build something together. Send a message, copy my email, or find me on social."
@@ -24,6 +28,7 @@
   "Navigation": {
     "home": "Home",
     "projects": "Projects",
+    "openSource": "Open Source",
     "aboutMe": "About me",
     "contact": "Contact"
   },
@@ -210,6 +215,44 @@
       "codeshareMilestone2": "Public release with code sharing features"
     },
     "viewDetails": "View details"
+  },
+  "OpenSource": {
+    "title": "Open Source",
+    "subtitle": "Libraries, tools and apps I build in the open on GitHub. Stars and updates come straight from GitHub.",
+    "githubProfile": "My GitHub",
+    "stats": {
+      "repos": "Public repos",
+      "stars": "Total stars",
+      "languages": "Languages",
+      "since": "First repo"
+    },
+    "featuredTitle": "Featured",
+    "featuredDescription": "The projects I've put the most into and keep working on.",
+    "languagesTitle": "Languages",
+    "languagesDescription": "Repositories by primary language. Click one to filter.",
+    "languageShare": "{count, plural, one {# repo} other {# repos}} · {share}%",
+    "allLanguages": "All",
+    "allTitle": "All repositories",
+    "count": "{count, plural, one {# repository} other {# repositories}}",
+    "countWithLanguage": "{count, plural, one {# {language} repository} other {# {language} repositories}}",
+    "sort": {
+      "label": "Sort",
+      "recent": "Recent",
+      "stars": "Stars",
+      "name": "Name"
+    },
+    "archived": "Archived",
+    "updated": "Updated {date}",
+    "starsLabel": "{count, plural, one {# star} other {# stars}}",
+    "forksLabel": "{count, plural, one {# fork} other {# forks}}",
+    "topics": "Topics",
+    "noDescription": "No description yet.",
+    "viewOnGithub": "GitHub",
+    "docs": "Docs",
+    "visitSite": "Visit site",
+    "loading": "Loading repositories…",
+    "error": "GitHub can't be reached right now.",
+    "errorAction": "See the repositories on GitHub"
   },
   "Contact": {
     "availability": "Available for new projects",

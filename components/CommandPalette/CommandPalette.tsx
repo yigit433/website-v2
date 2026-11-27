@@ -11,6 +11,7 @@ import {
   Home,
   User,
   FolderOpen,
+  FolderGit2,
   Mail,
   Sun,
   Moon,
@@ -106,6 +107,14 @@ export default function CommandPalette({
         keywords: "projects projeler projekte projektet",
         section: "navigation",
         action: () => router.push("/projects"),
+      },
+      {
+        id: "nav-open-source",
+        icon: <FolderGit2 className="w-[18px] h-[18px]" />,
+        label: navT("openSource"),
+        keywords: "open source açık kaynak github repo repository burim i hapur",
+        section: "navigation",
+        action: () => router.push("/open-source"),
       },
       {
         id: "nav-about",

@@ -59,6 +59,7 @@ export default {
     routes: [
         { name: "Home", to: "/" },
         { name: "Projects", to: "/projects" },
+        { name: "Open Source", to: "/open-source" },
         { name: "About me", to: "/about-me" },
         { name: "Contact", to: "/contact" }
     ]

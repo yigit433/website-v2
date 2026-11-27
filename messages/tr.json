@@ -16,6 +16,10 @@
       "description": "Geliştirdiğim projelerden özenle seçilmiş bir koleksiyon — yayınlanan web uygulamaları, veri araçları ve full-stack ile makine öğrenmesi alanında deneyler.",
       "suffix": "Proje – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Açık Kaynak – Yiğit Efe Avcı",
+      "description": "Yiğit Efe Avcı'nın GitHub'daki açık kaynak kütüphaneleri, araçları ve uygulamaları — Go, Rust, TypeScript ve daha fazlası."
+    },
     "contact": {
       "title": "İletişim – Yiğit Efe Avcı",
       "description": "Birlikte bir şeyler inşa edelim. Mesaj gönder, e-posta adresimi kopyala veya sosyal medyada beni bul."
@@ -24,6 +28,7 @@
   "Navigation": {
     "home": "Ana Sayfa",
     "projects": "Projeler",
+    "openSource": "Açık Kaynak",
     "aboutMe": "Hakkımda",
     "contact": "İletişim"
   },
@@ -210,6 +215,44 @@
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
     },
     "viewDetails": "Detayları gör"
+  },
+  "OpenSource": {
+    "title": "Açık Kaynak",
+    "subtitle": "GitHub'da herkese açık geliştirdiğim kütüphaneler, araçlar ve uygulamalar. Yıldızlar ve güncellemeler doğrudan GitHub'dan geliyor.",
+    "githubProfile": "GitHub profilim",
+    "stats": {
+      "repos": "Açık repo",
+      "stars": "Toplam yıldız",
+      "languages": "Kullanılan dil",
+      "since": "İlk repo"
+    },
+    "featuredTitle": "Öne çıkanlar",
+    "featuredDescription": "En çok emek verdiğim ve geliştirmeye devam ettiğim projeler.",
+    "languagesTitle": "Diller",
+    "languagesDescription": "Birincil dile göre repo sayısı. Filtrelemek için bir dile tıkla.",
+    "languageShare": "{count} repo · %{share}",
+    "allLanguages": "Tümü",
+    "allTitle": "Tüm repolar",
+    "count": "{count} repo",
+    "countWithLanguage": "{count} {language} reposu",
+    "sort": {
+      "label": "Sırala",
+      "recent": "Güncel",
+      "stars": "Yıldız",
+      "name": "İsim"
+    },
+    "archived": "Arşiv",
+    "updated": "Güncelleme: {date}",
+    "starsLabel": "{count} yıldız",
+    "forksLabel": "{count} fork",
+    "topics": "Konular",
+    "noDescription": "Açıklama eklenmemiş.",
+    "viewOnGithub": "GitHub",
+    "docs": "Dokümantasyon",
+    "visitSite": "Siteyi ziyaret et",
+    "loading": "Repolar yükleniyor…",
+    "error": "GitHub verilerine şu an ulaşılamıyor.",
+    "errorAction": "Repoları GitHub'da gör"
   },
   "Contact": {
     "availability": "Yeni projelere açık",

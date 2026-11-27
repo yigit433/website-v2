@@ -16,6 +16,10 @@
       "description": "Eine kuratierte Auswahl von Projekten, die ich erstellt habe — veröffentlichte Webanwendungen, Datenwerkzeuge und Experimente aus Full-Stack und maschinellem Lernen.",
       "suffix": "Projekt – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Open Source – Yiğit Efe Avcı",
+      "description": "Open-Source-Bibliotheken, Tools und Apps von Yiğit Efe Avcı auf GitHub — Go, Rust, TypeScript und mehr."
+    },
     "contact": {
       "title": "Kontakt – Yiğit Efe Avcı",
       "description": "Lass uns gemeinsam etwas bauen. Schreib mir eine Nachricht, kopiere meine E-Mail oder finde mich in den sozialen Netzwerken."
@@ -24,6 +28,7 @@
   "Navigation": {
     "home": "Startseite",
     "projects": "Projekte",
+    "openSource": "Open Source",
     "aboutMe": "Über mich",
     "contact": "Kontakt"
   },
@@ -210,6 +215,44 @@
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
     },
     "viewDetails": "Details ansehen"
+  },
+  "OpenSource": {
+    "title": "Open Source",
+    "subtitle": "Bibliotheken, Tools und Apps, die ich offen auf GitHub entwickle. Sterne und Updates kommen direkt von GitHub.",
+    "githubProfile": "Mein GitHub",
+    "stats": {
+      "repos": "Öffentliche Repos",
+      "stars": "Sterne gesamt",
+      "languages": "Sprachen",
+      "since": "Erstes Repo"
+    },
+    "featuredTitle": "Highlights",
+    "featuredDescription": "Die Projekte, in die ich am meisten investiert habe und an denen ich weiterarbeite.",
+    "languagesTitle": "Sprachen",
+    "languagesDescription": "Repositories nach Hauptsprache. Zum Filtern auf eine Sprache klicken.",
+    "languageShare": "{count, plural, one {# Repo} other {# Repos}} · {share} %",
+    "allLanguages": "Alle",
+    "allTitle": "Alle Repositories",
+    "count": "{count, plural, one {# Repository} other {# Repositories}}",
+    "countWithLanguage": "{count, plural, one {# {language}-Repository} other {# {language}-Repositories}}",
+    "sort": {
+      "label": "Sortieren",
+      "recent": "Neueste",
+      "stars": "Sterne",
+      "name": "Name"
+    },
+    "archived": "Archiviert",
+    "updated": "Aktualisiert {date}",
+    "starsLabel": "{count, plural, one {# Stern} other {# Sterne}}",
+    "forksLabel": "{count, plural, one {# Fork} other {# Forks}}",
+    "topics": "Themen",
+    "noDescription": "Noch keine Beschreibung.",
+    "viewOnGithub": "GitHub",
+    "docs": "Doku",
+    "visitSite": "Website besuchen",
+    "loading": "Repositories werden geladen…",
+    "error": "GitHub ist gerade nicht erreichbar.",
+    "errorAction": "Repositories auf GitHub ansehen"
   },
   "Contact": {
     "availability": "Verfügbar für neue Projekte",
