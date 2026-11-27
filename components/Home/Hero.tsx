@@ -12,7 +12,7 @@ import BrushStroke from "@/components/Theme/BrushStroke";
 import PaintedSmiley from "@/components/Theme/PaintedSmiley";
 import TeaCup from "@/components/Theme/TeaCup";
 import ElementTile from "@/components/Theme/ElementTile";
-import Crystals from "@/components/Theme/Crystals";
+import TestTubes from "@/components/Theme/TestTubes";
 import HazardStripe from "@/components/Theme/HazardStripe";
 
 export default function Hero() {
@@ -101,8 +101,8 @@ export default function Hero() {
                 <div className="skin-chem pointer-events-none absolute -top-7 -right-8 max-[940px]:hidden">
                     <ElementTile symbol="Nx" number={3} name="Next.js" size={64} rotate={10} />
                 </div>
-                <div className="skin-chem pointer-events-none absolute -bottom-6 -right-14 w-28 md:w-32">
-                    <Crystals seed={12} className="w-full" />
+                <div className="skin-chem pointer-events-none absolute -bottom-8 -right-14 w-24 md:w-28 drop-shadow-[0_10px_14px_rgba(0,0,0,0.3)]">
+                    <TestTubes className="w-full" />
                 </div>
             </div>
         </motion.section>

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { seeded, splatterShapes } from "./random";
 import PaintedSmiley from "./PaintedSmiley";
-import Crystals from "./Crystals";
+import BubbleBurst from "./BubbleBurst";
 
 type Mark = {
   id: number;
@@ -12,13 +12,13 @@ type Mark = {
   y: number;
   seed: number;
   rot: number;
-  kind: "splatter" | "smiley" | "crystals";
+  kind: "splatter" | "smiley" | "bubbles";
 };
 
 const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
   blood: "splatter",
   mentalist: "smiley",
-  chem: "crystals",
+  chem: "bubbles",
 };
 
 const LIFETIME_MS = 1100;
@@ -27,7 +27,7 @@ const MAX_MARKS = 6;
 /**
  * Leaves a short-lived mark wherever the visitor clicks, depending on the
  * active skin: a blood splatter (Dexter), a painted smiley (The Mentalist) or
- * a burst of blue crystals (Breaking Bad).
+ * a puff of bubbles drifting upwards (Breaking Bad).
  * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
@@ -66,10 +66,10 @@ export default function ClickSplatter() {
       {marks.map((m) => {
         const style = { left: m.x, top: m.y, ["--rot" as string]: `${m.rot}deg` };
 
-        if (m.kind === "crystals") {
+        if (m.kind === "bubbles") {
           return (
-            <div key={m.id} aria-hidden="true" className="click-splatter w-14" style={style}>
-              <Crystals seed={m.seed} count={5} className="w-full" />
+            <div key={m.id} aria-hidden="true" className="click-bubbles w-16" style={style}>
+              <BubbleBurst seed={m.seed} className="w-full" />
             </div>
           );
         }
