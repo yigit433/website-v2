@@ -3,87 +3,96 @@
 /* ───────────────────────────────────────────────
    Design tokens
    ─────────────────────────────────────────────── */
+/* Blood-slide theme: forensic-lab blacks, bone whites and one blood red.
+   Legacy token names (icewhite / babyblue / nightblue) are kept so every
+   existing component picks up the new palette without changes. */
 :root {
-  /* Surface */
-  --background: #f6f8fb;
+  /* Surface — bone-white lab bench */
+  --background: #f3f0ec;
   --background-elevated: #ffffff;
-  --foreground: #212a3e;
-  --muted-foreground: #5a6478;
+  --foreground: #1c1416;
+  --muted-foreground: #6e6264;
 
-  /* Palette (warm blue, single-family grays) */
-  --color-icewhite: #f1f6f9;
-  --color-babyblue: #c3e4f8;
-  --color-nightblue-light: #394867;
-  --color-nightblue-dark: #212a3e;
-  --color-grey: #9ba4b5;
+  /* Blood */
+  --blood: #a3111f;
+  --blood-bright: #d01c2c;
+  --blood-dark: #5e0711;
+  --blood-glow: rgba(163, 17, 31, 0.35);
 
-  /* Accent — single focused accent */
-  --accent: #3d6fa1;
-  --accent-soft: rgba(61, 111, 161, 0.12);
-  --accent-ring: rgba(61, 111, 161, 0.35);
+  /* Legacy palette, remapped */
+  --color-icewhite: #fff6f6;
+  --color-babyblue: #f2b8bd;
+  --color-nightblue-light: #a3111f;
+  --color-nightblue-dark: #5e0711;
+  --color-grey: #b3a8a8;
 
-  /* Cards + borders (warm, unified) */
-  --card-bg: rgba(255, 255, 255, 0.72);
-  --card-border: rgba(33, 42, 62, 0.08);
+  /* Accent */
+  --accent: #a3111f;
+  --accent-soft: rgba(163, 17, 31, 0.08);
+  --accent-ring: rgba(163, 17, 31, 0.35);
 
-  /* Tinted shadow — nightblue base, never pure black */
-  --shadow-tint: 33 42 62;
-  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.06);
-  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.08),
-    0 1px 2px rgba(var(--shadow-tint) / 0.05);
-  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.12),
+  /* Cards + borders */
+  --card-bg: rgba(255, 255, 255, 0.78);
+  --card-border: rgba(28, 20, 22, 0.09);
+
+  /* Shadows — warm, never pure black */
+  --shadow-tint: 40 12 16;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.07);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.09),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.14),
     0 4px 12px rgba(var(--shadow-tint) / 0.08);
 
-  /* Button legacy tokens (kept for .btn utility) */
-  --btn-bg: #e9f2fa;
-  --btn-text: #212a3e;
-  --btn-hover-bg: #394867;
-  --btn-hover-text: #f6f8fb;
-
-  /* Primary button hover — goes darker on light backgrounds for emphasis. */
-  --btn-primary-hover-bg: #212a3e;
+  /* Buttons */
+  --btn-bg: #fbf7f5;
+  --btn-text: #1c1416;
+  --btn-hover-bg: #a3111f;
+  --btn-hover-text: #fff6f6;
+  --btn-primary-hover-bg: #5e0711;
 
   /* Fonts */
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-hand: var(--font-caveat), "Bradley Hand", cursive;
 }
 
 .dark {
-  --background: #0e1420;
-  --background-elevated: #131a29;
-  --foreground: #edf1f7;
-  --muted-foreground: #8b93a8;
+  /* Surface — the lab at night */
+  --background: #0c0909;
+  --background-elevated: #161011;
+  --foreground: #f1ebe8;
+  --muted-foreground: #a59a98;
 
-  /* icewhite stays light in both modes — used as readable text on the
-     always-dark primary button background. */
-  --color-icewhite: #f1f6f9;
-  --color-babyblue: #7ec2e6;
-  --color-nightblue-light: #2f3b57;
-  --color-nightblue-dark: #0e1725;
-  --color-grey: #8b93a8;
+  --blood: #b3121f;
+  --blood-bright: #ec2f40;
+  --blood-dark: #4a050c;
+  --blood-glow: rgba(236, 47, 64, 0.35);
 
-  --accent: #7ec2e6;
-  --accent-soft: rgba(126, 194, 230, 0.14);
-  --accent-ring: rgba(126, 194, 230, 0.4);
+  --color-icewhite: #fff6f6;
+  --color-babyblue: #ff8a95;
+  --color-nightblue-light: #b3121f;
+  --color-nightblue-dark: #2a0a0e;
+  --color-grey: #6f6263;
 
-  --card-bg: rgba(33, 42, 62, 0.55);
-  --card-border: rgba(237, 241, 247, 0.08);
+  --accent: #ef4a5a;
+  --accent-soft: rgba(239, 74, 90, 0.12);
+  --accent-ring: rgba(239, 74, 90, 0.42);
+
+  --card-bg: rgba(30, 20, 22, 0.62);
+  --card-border: rgba(241, 235, 232, 0.08);
 
   --shadow-tint: 0 0 0;
-  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.3);
-  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.35),
-    0 1px 2px rgba(0 0 0 / 0.25);
-  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.5),
-    0 6px 18px rgba(0 0 0 / 0.35);
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
 
-  --btn-bg: #1c2539;
-  --btn-text: #edf1f7;
-  --btn-hover-bg: #2f3b57;
+  --btn-bg: #1d1416;
+  --btn-text: #f1ebe8;
+  --btn-hover-bg: #b3121f;
   --btn-hover-text: #ffffff;
-
-  /* Primary button hover — clearly lighter on dark backgrounds so the
-     button is unmistakably highlighted on hover. */
-  --btn-primary-hover-bg: #6b7ca1;
+  --btn-primary-hover-bg: #e0283a;
 }
 
 /* ───────────────────────────────────────────────
@@ -103,22 +112,23 @@ body {
   transition: background 0.4s ease, color 0.4s ease;
 }
 
-/* Subtle atmospheric gradient, not a harsh linear fade */
+/* Blood-red vignette instead of the old blue glow */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(1200px 600px at 85% -10%, rgba(195, 228, 248, 0.35), transparent 60%),
-    radial-gradient(900px 500px at -10% 100%, rgba(57, 72, 103, 0.08), transparent 55%);
+    radial-gradient(1100px 560px at 90% -12%, rgba(163, 17, 31, 0.10), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(94, 7, 17, 0.08), transparent 58%);
   pointer-events: none;
 }
 
 .dark body::before {
   background:
-    radial-gradient(1200px 600px at 85% -10%, rgba(126, 194, 230, 0.08), transparent 60%),
-    radial-gradient(900px 500px at -10% 100%, rgba(57, 72, 103, 0.25), transparent 55%);
+    radial-gradient(1100px 560px at 90% -12%, rgba(179, 18, 31, 0.20), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(120, 8, 20, 0.18), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -174,9 +184,9 @@ body::before {
 .text-accent-gradient {
   background-image: linear-gradient(
     100deg,
-    var(--color-nightblue-light) 0%,
-    var(--accent) 50%,
-    var(--color-nightblue-light) 100%
+    var(--blood-dark) 0%,
+    var(--blood-bright) 50%,
+    var(--blood-dark) 100%
   );
   background-size: 200% 100%;
   background-clip: text;
@@ -188,9 +198,9 @@ body::before {
 .dark .text-accent-gradient {
   background-image: linear-gradient(
     100deg,
-    var(--color-babyblue) 0%,
-    #b8dfff 50%,
-    var(--color-babyblue) 100%
+    #ff6b78 0%,
+    var(--blood) 50%,
+    #ff6b78 100%
   );
   background-size: 200% 100%;
   background-clip: text;
@@ -226,9 +236,9 @@ body::before {
 .dark .text-gradient-animated {
   background-image: linear-gradient(
     100deg,
-    var(--color-babyblue) 0%,
-    #b8dfff 50%,
-    var(--color-babyblue) 100%
+    #ff6b78 0%,
+    var(--blood) 50%,
+    #ff6b78 100%
   );
 }
 
@@ -314,23 +324,153 @@ body::before {
    Command Palette — macOS Spotlight (kept, polished)
    ─────────────────────────────────────────────── */
 .command-palette {
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(40px) saturate(180%);
   -webkit-backdrop-filter: blur(40px) saturate(180%);
-  border: 1px solid rgba(33, 42, 62, 0.08);
+  border: 1px solid rgba(28, 20, 22, 0.08);
   box-shadow:
-    0 0 0 0.5px rgba(33, 42, 62, 0.06),
-    0 24px 80px rgba(33, 42, 62, 0.18),
-    0 8px 24px rgba(33, 42, 62, 0.1);
+    0 0 0 0.5px rgba(28, 20, 22, 0.06),
+    0 24px 80px rgba(40, 12, 16, 0.2),
+    0 8px 24px rgba(40, 12, 16, 0.1);
 }
 
 .dark .command-palette {
-  background: rgba(19, 26, 41, 0.88);
+  background: rgba(22, 16, 17, 0.9);
   border: 1px solid rgba(237, 241, 247, 0.08);
   box-shadow:
     0 0 0 0.5px rgba(255, 255, 255, 0.05),
     0 24px 80px rgba(0, 0, 0, 0.55),
     0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* ───────────────────────────────────────────────
+   Blood-slide theme
+   ─────────────────────────────────────────────── */
+::selection {
+  background: var(--blood);
+  color: #fff6f6;
+}
+
+html {
+  scrollbar-color: var(--blood) transparent;
+  scrollbar-width: thin;
+}
+
+/* Handwritten marker text for slide labels and evidence tags */
+.hand {
+  font-family: var(--font-hand);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+}
+
+/* Clear plastic sheeting: faint diagonal sheen over the whole page */
+.plastic-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.5;
+  background:
+    linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.05) 42%, transparent 47%),
+    linear-gradient(115deg, transparent 0 63%, rgba(255, 255, 255, 0.035) 66%, transparent 70%),
+    repeating-linear-gradient(97deg, transparent 0 180px, rgba(255, 255, 255, 0.012) 180px 182px);
+}
+
+:root:not(.dark) .plastic-overlay {
+  opacity: 0.9;
+  background:
+    linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.5) 42%, transparent 47%),
+    linear-gradient(115deg, transparent 0 63%, rgba(255, 255, 255, 0.35) 66%, transparent 70%);
+}
+
+/* Drips grow down from their anchor, then a drop occasionally falls */
+.blood-drip {
+  transform-origin: top;
+  animation: drip-grow 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes drip-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.blood-drop-fall {
+  animation: drop-fall 5.5s cubic-bezier(0.55, 0, 1, 0.45) infinite;
+}
+
+@keyframes drop-fall {
+  0%,
+  55% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  62% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(70px) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Click splatter */
+.click-splatter {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: splatter 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes splatter {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3) rotate(var(--rot, 0deg));
+    opacity: 0.95;
+  }
+  18% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot, 0deg));
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.04) rotate(var(--rot, 0deg));
+    opacity: 0;
+  }
+}
+
+/* Background spatter: present but never competing with content */
+.blood-spatter {
+  opacity: 0.07;
+}
+
+.dark .blood-spatter {
+  opacity: 0.16;
+}
+
+/* Paper evidence tag stuck on images */
+.evidence-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem 0.25rem;
+  background: #f7f3e9;
+  color: #1c1416;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  font-size: 1.05rem;
+}
+
+.evidence-tag::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--blood);
 }
 
 /* ───────────────────────────────────────────────

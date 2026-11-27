@@ -8,6 +8,8 @@ import Config from "@/yigit433.config";
 import { Link } from "@/i18n/navigation";
 import HeroImage from "@/components/Home/HeroImage";
 import AgeCalculator from "@/lib/age_calculator";
+import BloodDrip from "@/components/Theme/BloodDrip";
+import BloodSlide from "@/components/Theme/BloodSlide";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -39,12 +41,20 @@ export default function Hero() {
                     {tHome("availability")}
                 </span>
 
-                <h1 className="display text-4xl md:text-5xl lg:text-6xl text-balance">
-                    {tHome("selfTaught")}{" "}
-                    <span className="text-accent-gradient">
-                        {tConfig("position")}
-                    </span>
-                </h1>
+                <div className="relative">
+                    <h1 className="display text-4xl md:text-5xl lg:text-6xl text-balance">
+                        {tHome("selfTaught")}{" "}
+                        <span className="text-accent-gradient">
+                            {tConfig("position")}
+                        </span>
+                    </h1>
+                    <BloodDrip
+                        count={7}
+                        seed={4}
+                        maxLength={44}
+                        className="mt-3 h-12 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
+                    />
+                </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
                     {tConfig("description", { age: String(age) })}
@@ -61,7 +71,19 @@ export default function Hero() {
                     </Link>
                 </div>
             </div>
-            <HeroImage />
+            {/* Portrait with a few "evidence" slides scattered across its corner */}
+            <div className="relative max-[940px]:mb-16">
+                <HeroImage />
+                <div className="pointer-events-none absolute -bottom-10 -left-16 w-44 md:w-52">
+                    <BloodSlide label="yigit433" seed={21} rotate={-9} className="w-full" />
+                </div>
+                <div className="pointer-events-none absolute -bottom-16 left-10 w-40 md:w-48">
+                    <BloodSlide label="№ 433" seed={22} rotate={6} className="w-full" />
+                </div>
+                <div className="pointer-events-none absolute -top-6 -right-10 w-36 md:w-40 max-[940px]:hidden">
+                    <BloodSlide label="Full-stack" seed={23} rotate={14} className="w-full" />
+                </div>
+            </div>
         </motion.section>
     );
 }

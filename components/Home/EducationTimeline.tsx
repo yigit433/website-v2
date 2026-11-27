@@ -3,6 +3,9 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 
+import BloodDrip from "@/components/Theme/BloodDrip";
+import BloodDrop from "@/components/Theme/BloodDrop";
+
 export default function EducationTimeline({ className = "" }: { className?: string }) {
   const t = useTranslations("Education");
 
@@ -28,10 +31,11 @@ export default function EducationTimeline({ className = "" }: { className?: stri
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
         viewport={{ once: true }}
-        className="display text-3xl md:text-4xl mb-10 text-balance"
+        className="display text-3xl md:text-4xl mb-2 text-balance"
       >
         {t("title")}
       </motion.h2>
+      <BloodDrip count={4} seed={41} maxLength={26} className="mb-8 h-7 w-28" />
       <div className="relative border-l border-[color:var(--card-border)] pl-8 space-y-10">
         {education.map((item, index) => {
           const isCurrent = item.date.includes(t("current"));
@@ -45,15 +49,9 @@ export default function EducationTimeline({ className = "" }: { className?: stri
               className="relative"
             >
               {isCurrent && (
-                <span className="absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-3" />
+                <span className="absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-[15px]" />
               )}
-              <div
-                className={`absolute w-3 h-3 rounded-full left-[-34px] top-3 ring-4 ring-[color:var(--background)] ${
-                  isCurrent
-                    ? "bg-[color:var(--accent)]"
-                    : "bg-[color:var(--color-grey)]"
-                }`}
-              />
+              <BloodDrop muted={!isCurrent} className="absolute left-[-35px] top-[9px] w-3.5 h-[19px]" />
 
               <div className="card card-hover p-6 md:p-7">
                 <div className="flex flex-wrap items-start justify-between gap-3 mb-2">

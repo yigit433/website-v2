@@ -51,7 +51,7 @@ function CommandItem({
         transition-colors duration-75 select-none
         ${
           isSelected
-            ? "bg-[#007AFF] text-white"
+            ? "bg-[color:var(--blood)] text-white"
             : "text-[color:var(--foreground)] hover:bg-[var(--card-bg)]"
         }
       `}

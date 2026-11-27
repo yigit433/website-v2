@@ -6,6 +6,7 @@ import { ArrowUpRight, MapPin } from "lucide-react";
 
 import Config from "@/yigit433.config";
 import { Link } from "@/i18n/navigation";
+import BloodDrip from "@/components/Theme/BloodDrip";
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -32,8 +33,10 @@ export default function Footer() {
   const socials = Config.personal.socialAccounts.filter((a) => a.url !== "#");
 
   return (
-    <footer className="mt-24 border-t border-[color:var(--card-border)] overflow-hidden">
-      <div className="max-w-5xl mx-auto px-6 pt-14 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
+    <footer className="relative mt-24 overflow-hidden">
+      {/* The footer's top edge is a band of blood dripping down the page */}
+      <BloodDrip count={16} seed={61} maxLength={70} className="absolute inset-x-0 top-0 h-20" />
+      <div className="max-w-5xl mx-auto px-6 pt-24 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
         {/* Brand + tagline */}
         <div className="col-span-2 md:col-span-6 flex flex-col gap-5">
           <p className="display text-2xl md:text-3xl leading-snug max-w-md text-balance">
@@ -118,7 +121,7 @@ export default function Footer() {
 
       {/* Oversized wordmark */}
       <div className="max-w-5xl mx-auto px-6 select-none" aria-hidden="true">
-        <p className="display text-[clamp(4rem,20vw,13.5rem)] leading-[0.72] tracking-[-0.06em] text-[color:var(--foreground)] opacity-[0.07] translate-y-[0.12em] whitespace-nowrap">
+        <p className="display text-[clamp(4rem,20vw,13.5rem)] leading-[0.72] tracking-[-0.06em] text-[color:var(--blood)] opacity-[0.16] translate-y-[0.12em] whitespace-nowrap">
           {Config.siteName}
         </p>
       </div>

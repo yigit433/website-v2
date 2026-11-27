@@ -9,6 +9,7 @@ import Config from "../../yigit433.config";
 import DesktopMenu from "./DesktopMenu";
 import MobileMenu from "./MobileMenu";
 import ToggleButton from "./ToggleButton";
+import BloodDrop from "@/components/Theme/BloodDrop";
 
 const Navbar = () => {
   const [mobNavOpen, setMobNavOpen] = useState(false);
@@ -47,9 +48,10 @@ const Navbar = () => {
           }}
         >
           <h1
-            className="display text-lg md:text-xl tracking-tight"
+            className="display text-lg md:text-xl tracking-tight inline-flex items-center gap-2"
             style={{ color: "var(--foreground)" }}
           >
+            <BloodDrop className="w-3 h-4" />
             {Config.siteName}
           </h1>
 

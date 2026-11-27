@@ -4,6 +4,9 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { motion } from "framer-motion";
 
+import BloodDrip from "@/components/Theme/BloodDrip";
+import BloodSlide from "@/components/Theme/BloodSlide";
+
 export default function NotFoundPage() {
   const t = useTranslations("NotFound");
 
@@ -17,6 +20,8 @@ export default function NotFoundPage() {
       >
         {t("title")}
       </motion.h1>
+      <BloodDrip count={6} seed={71} maxLength={48} className="-mt-4 h-14 w-56" />
+      <BloodSlide label="№ 404" seed={72} rotate={-4} className="w-56 md:w-64" />
       <motion.p
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
