@@ -1331,6 +1331,378 @@ body::before {
 }
 
 /* ───────────────────────────────────────────────
+   Route transitions — one per skin
+   Mount animations cover the page and hold it; [data-phase="reveal"] swaps in the
+   uncover animations. Durations stay within COVER_MS / REVEAL_MS in
+   components/Theme/RouteTransition.tsx.
+   ─────────────────────────────────────────────── */
+.route-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.rt-layer {
+  position: absolute;
+  inset: 0;
+}
+
+/* Loader content appears once the page is covered, leaves first on reveal */
+.rt-hold {
+  animation: rt-fade-in 0.25s ease-out 0.45s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-hold {
+  animation: rt-fade-out 0.15s ease-in both;
+}
+
+@keyframes rt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rt-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* Classic: accent sheet, then the panel, slide up; both continue up on reveal */
+.rt-classic-accent {
+  background: var(--color-nightblue-light);
+  animation: rt-up-in 0.5s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+
+.rt-classic-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(900px 500px at 50% 40%, var(--accent-soft), transparent 70%),
+    var(--background-elevated);
+  animation: rt-up-in 0.5s cubic-bezier(0.7, 0, 0.3, 1) 0.08s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-classic-panel {
+  animation: rt-up-out 0.55s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+
+.route-transition[data-phase="reveal"] .rt-classic-accent {
+  animation: rt-up-out 0.55s cubic-bezier(0.7, 0, 0.3, 1) 0.1s both;
+}
+
+@keyframes rt-up-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rt-up-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+/* Indeterminate loading bar */
+.rt-bar {
+  position: relative;
+  width: 132px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--card-border);
+}
+
+.rt-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40%;
+  border-radius: inherit;
+  background: var(--accent);
+  animation: rt-bar 0.9s ease-in-out infinite;
+}
+
+@keyframes rt-bar {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+/* Dexter: blood pours down with drips leading, then drains off the bottom */
+.rt-blood {
+  position: absolute;
+  inset: 0;
+  animation: rt-blood-in 0.58s cubic-bezier(0.55, 0, 0.35, 1) both;
+}
+
+.rt-blood-body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(700px 420px at 30% 20%, rgba(255, 255, 255, 0.08), transparent 60%),
+    linear-gradient(180deg, var(--blood-dark) 0%, var(--blood) 60%);
+}
+
+.rt-blood-drips {
+  position: absolute;
+  inset: 100% 0 auto 0;
+}
+
+.route-transition[data-phase="reveal"] .rt-blood {
+  animation: rt-blood-out 0.62s cubic-bezier(0.55, 0, 0.35, 1) both;
+}
+
+@keyframes rt-blood-in {
+  from {
+    transform: translateY(calc(-100% - 30vh));
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rt-blood-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+/* The Mentalist: cream paper fades in, a red smiley is painted stroke by stroke */
+.rt-mentalist {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(800px 520px at 70% 25%, rgba(255, 214, 140, 0.22), transparent 65%),
+    var(--background);
+  animation: rt-fade-in 0.3s ease-out both;
+}
+
+.route-transition[data-phase="reveal"] .rt-mentalist {
+  animation: rt-fade-out 0.5s ease-in 0.15s both;
+}
+
+/* The gap is longer than the path: with "1" alone a zero-length dash sits at
+   the path's end and its round cap paints a stray dot before the stroke draws. */
+.rt-paint {
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: 1;
+  animation: rt-paint 0.42s cubic-bezier(0.6, 0, 0.4, 1) both;
+}
+
+.rt-paint-ring {
+  animation-duration: 0.5s;
+  animation-delay: 0.12s;
+}
+
+.rt-paint-eye {
+  animation-duration: 0.14s;
+  animation-delay: 0.56s;
+}
+
+.rt-paint-eye-r {
+  animation-delay: 0.66s;
+}
+
+.rt-paint-mouth {
+  animation-duration: 0.32s;
+  animation-delay: 0.78s;
+}
+
+.rt-paint-drip {
+  animation-duration: 0.7s;
+  animation-delay: 1s;
+  animation-timing-function: ease-in;
+}
+
+.rt-paint-drip-2 {
+  animation-delay: 1.2s;
+}
+
+@keyframes rt-paint {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.route-transition[data-phase="reveal"] .rt-smiley {
+  animation: rt-smiley-out 0.5s ease-in both;
+}
+
+@keyframes rt-smiley-out {
+  to {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+/* Breaking Bad: a wall of element tiles flips in along a diagonal wave */
+.rt-chem {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  gap: 4px;
+  padding: 4px;
+  animation: rt-chem-bg 0.2s ease-out 0.4s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-chem {
+  animation: rt-chem-bg-out 0.12s ease-out both;
+}
+
+@keyframes rt-chem-bg {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: #0a120c;
+  }
+}
+
+@keyframes rt-chem-bg-out {
+  from {
+    background-color: #0a120c;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+.rt-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #f2fbe9;
+  line-height: 1;
+  background: linear-gradient(145deg, #4a9c49 0%, #23662a 50%, #123d18 100%);
+  border: 1.5px solid rgba(214, 255, 204, 0.45);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12);
+  animation: rt-tile-in 0.3s cubic-bezier(0.2, 0.8, 0.3, 1) var(--d, 0ms) both;
+}
+
+.route-transition[data-phase="reveal"] .rt-tile {
+  animation: rt-tile-out 0.28s ease-in var(--d, 0ms) both;
+}
+
+.rt-tile-n {
+  position: absolute;
+  top: 8%;
+  left: 10%;
+  font-size: 0.34em;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.rt-tile-name {
+  margin-top: 0.2em;
+  font-size: 0.26em;
+  font-weight: 600;
+}
+
+.rt-tile-hot {
+  color: #151a14;
+  background: linear-gradient(145deg, #f6e08a 0%, var(--hazmat, #e9c43b) 60%, #b8901c 100%);
+  border-color: rgba(255, 246, 200, 0.8);
+}
+
+.route-transition[data-phase="hold"] .rt-tile-hot {
+  animation: rt-tile-glow 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes rt-tile-in {
+  from {
+    transform: perspective(700px) rotateY(-90deg) scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes rt-tile-out {
+  from {
+    transform: none;
+    opacity: 1;
+  }
+  to {
+    transform: perspective(700px) rotateY(90deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes rt-tile-glow {
+  from {
+    box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12), 0 0 0 rgba(233, 196, 59, 0);
+  }
+  to {
+    box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12), 0 0 34px rgba(233, 196, 59, 0.75);
+  }
+}
+
+/* Rick and Morty: a portal opens at the click, swallows the screen, then closes */
+.rt-portal {
+  position: absolute;
+  animation: rt-portal-in 0.6s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+
+.rt-portal-spin {
+  animation: portal-spin 4s linear infinite;
+}
+
+.route-transition[data-phase="reveal"] .rt-portal {
+  animation: rt-portal-out 0.65s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+
+@keyframes rt-portal-in {
+  from {
+    transform: scale(0.02) rotate(-200deg);
+  }
+  to {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes rt-portal-out {
+  from {
+    transform: scale(1) rotate(0deg);
+  }
+  to {
+    transform: scale(0) rotate(220deg);
+  }
+}
+
+/* ───────────────────────────────────────────────
    View Transitions API (progressive enhancement)
    ─────────────────────────────────────────────── */
 @supports (view-transition-name: none) {

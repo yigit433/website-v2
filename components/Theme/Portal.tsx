@@ -6,6 +6,9 @@ type Props = {
   seed?: number;
   /** Number of spiral arms swirling inside the portal. */
   arms?: number;
+  /** Spin the arms and rims inside the SVG. Turn off for very large portals,
+      where rotating the whole element is far cheaper. */
+  animated?: boolean;
   className?: string;
 };
 
@@ -28,7 +31,7 @@ function spiralArm(startAngle: number, turn: number, rStart: number, rEnd: numbe
  * A swirling green portal: a glowing halo, a wobbly rim and spiral arms that
  * keep turning (CSS, paused for reduced motion).
  */
-export default function Portal({ seed = 1, arms = 6, className = "w-40" }: Props) {
+export default function Portal({ seed = 1, arms = 6, animated = true, className = "w-40" }: Props) {
   const rand = seeded(seed);
   // useId output may contain characters that break url(#…) references.
   const uid = useId().replace(/[^a-zA-Z0-9_-]/g, "");
@@ -56,9 +59,9 @@ export default function Portal({ seed = 1, arms = 6, className = "w-40" }: Props
       </defs>
 
       <circle cx="100" cy="100" r="99" fill={`url(#${uid}-halo)`} />
-      <path d={rim} fill={`url(#${uid}-body)`} stroke="#c9f76a" strokeWidth="4" className="portal-wobble" />
+      <path d={rim} fill={`url(#${uid}-body)`} stroke="#c9f76a" strokeWidth="4" className={animated ? "portal-wobble" : undefined} />
 
-      <g className="portal-swirl" fill="none" strokeLinecap="round">
+      <g className={animated ? "portal-swirl" : undefined} fill="none" strokeLinecap="round">
         {spirals.map((s, i) => (
           <path
             key={i}
@@ -70,7 +73,7 @@ export default function Portal({ seed = 1, arms = 6, className = "w-40" }: Props
         ))}
       </g>
 
-      <path d={innerRim} fill="none" stroke="#e9ffb3" strokeOpacity="0.45" strokeWidth="2" className="portal-wobble-reverse" />
+      <path d={innerRim} fill="none" stroke="#e9ffb3" strokeOpacity="0.45" strokeWidth="2" className={animated ? "portal-wobble-reverse" : undefined} />
       <circle cx="100" cy="100" r="13" fill="#fbfff0" opacity="0.9" />
     </svg>
   );

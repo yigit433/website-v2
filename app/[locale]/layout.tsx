@@ -10,6 +10,7 @@ import CommandPaletteProvider from "@/components/CommandPalette/CommandPalettePr
 import Footer from "@/components/Footer";
 import BloodSpatter from "@/components/Theme/BloodSpatter";
 import ClickSplatter from "@/components/Theme/ClickSplatter";
+import RouteTransition from "@/components/Theme/RouteTransition";
 import MentalistBackdrop from "@/components/Theme/MentalistBackdrop";
 import ChemBackdrop from "@/components/Theme/ChemBackdrop";
 import PortalBackdrop from "@/components/Theme/PortalBackdrop";
@@ -75,6 +76,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
             <SkinProvider>
               <ClickSplatter />
+              <RouteTransition />
               <Navbar />
               <CommandPaletteProvider />
               <main className="pt-24 pb-8 min-h-dvh">
