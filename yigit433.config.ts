@@ -15,7 +15,7 @@ export default {
         name: "Yiğit",
         fullName: "Yiğit Efe Avcı",
         position: "Full-stack Developer",
-        email: "yigitefeavc@gmail.com",
+        email: "yigitefeavci@outlook.com.tr",
         description: "I'm a full-stack developer studying statistics at Istanbul Ticaret University. I build scalable web applications with Next.js, Go and Python, and draw on my background in statistics and data analysis to ship data-driven products.",
         birthday: {
             day: process.env.NEXT_PUBLIC_BIRTHDAY,
