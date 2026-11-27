@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { seeded, splatterShapes } from "./random";
 import PaintedSmiley from "./PaintedSmiley";
 import BubbleBurst from "./BubbleBurst";
+import Portal from "./Portal";
 
 type Mark = {
   id: number;
@@ -12,13 +13,14 @@ type Mark = {
   y: number;
   seed: number;
   rot: number;
-  kind: "splatter" | "smiley" | "bubbles";
+  kind: "splatter" | "smiley" | "bubbles" | "portal";
 };
 
 const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
   blood: "splatter",
   mentalist: "smiley",
   chem: "bubbles",
+  portal: "portal",
 };
 
 const LIFETIME_MS = 1100;
@@ -27,7 +29,8 @@ const MAX_MARKS = 6;
 /**
  * Leaves a short-lived mark wherever the visitor clicks, depending on the
  * active skin: a blood splatter (Dexter), a painted smiley (The Mentalist) or
- * a puff of bubbles drifting upwards (Breaking Bad).
+ * a puff of bubbles drifting upwards (Breaking Bad) or a tiny portal that
+ * opens and snaps shut (Rick and Morty).
  * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
@@ -65,6 +68,14 @@ export default function ClickSplatter() {
     <>
       {marks.map((m) => {
         const style = { left: m.x, top: m.y, ["--rot" as string]: `${m.rot}deg` };
+
+        if (m.kind === "portal") {
+          return (
+            <div key={m.id} aria-hidden="true" className="click-portal w-16" style={style}>
+              <Portal seed={m.seed} arms={4} className="w-full" />
+            </div>
+          );
+        }
 
         if (m.kind === "bubbles") {
           return (

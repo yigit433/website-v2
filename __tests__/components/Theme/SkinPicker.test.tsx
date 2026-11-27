@@ -70,6 +70,13 @@ describe("SkinProvider", () => {
     expect(screen.getByRole("radio", { name: /chem\.name/ })).toHaveAttribute("aria-checked", "true");
   });
 
+  it("restores the Rick and Morty skin", () => {
+    localStorage.setItem("skin", "portal");
+    renderPicker(true);
+    expect(document.documentElement.dataset.skin).toBe("portal");
+    expect(screen.getByRole("radio", { name: /portal\.name/ })).toHaveAttribute("aria-checked", "true");
+  });
+
   it("falls back to the default skin for unknown saved values", () => {
     localStorage.setItem("skin", "not-a-skin");
     renderPicker(true);

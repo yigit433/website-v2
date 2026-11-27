@@ -14,6 +14,9 @@ import TeaCup from "@/components/Theme/TeaCup";
 import ElementTile from "@/components/Theme/ElementTile";
 import TestTubes from "@/components/Theme/TestTubes";
 import HazardStripe from "@/components/Theme/HazardStripe";
+import Portal from "@/components/Theme/Portal";
+import PortalWave from "@/components/Theme/PortalWave";
+import Saucer from "@/components/Theme/Saucer";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -55,6 +58,7 @@ export default function Hero() {
                         className="skin-mentalist mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
                     />
                     <HazardStripe className="skin-chem mt-4 h-2.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
+                    <PortalWave className="skin-portal mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                 </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
@@ -72,11 +76,15 @@ export default function Hero() {
                     </Link>
                 </div>
             </div>
-            {/* Portrait, dressed per skin: evidence slides (Dexter) or a painted
-                smiley on the wall and a cup of tea (The Mentalist). */}
+            {/* Portrait, dressed per skin: evidence slides (Dexter), a painted
+                smiley on the wall and a cup of tea (The Mentalist), periodic tiles
+                (Breaking Bad) or stepping out of a portal (Rick and Morty). */}
             <div className="hero-photo relative isolate">
                 <div className="skin-mentalist pointer-events-none absolute -top-16 -right-24 -z-10 w-60 md:w-72 rotate-[8deg] opacity-90">
                     <PaintedSmiley seed={9} className="w-full" />
+                </div>
+                <div className="skin-portal pointer-events-none absolute left-1/2 top-1/2 -z-10 w-[350px] sm:w-[420px] md:w-[500px] -translate-x-1/2 -translate-y-1/2">
+                    <Portal seed={137} arms={7} className="w-full" />
                 </div>
                 <HeroImage />
                 <div className="skin-mentalist pointer-events-none absolute -bottom-7 -left-12 w-20 md:w-24 drop-shadow-[0_8px_12px_rgba(0,0,0,0.25)]">
@@ -104,6 +112,12 @@ export default function Hero() {
                 <div className="skin-chem pointer-events-none absolute -bottom-8 -right-14 w-24 md:w-28 drop-shadow-[0_10px_14px_rgba(0,0,0,0.3)]">
                     <TestTubes className="w-full" />
                 </div>
+                <div className="skin-portal pointer-events-none absolute -top-12 -right-16 w-24 md:w-28 rotate-[-10deg] max-[940px]:hidden">
+                    <Saucer className="w-full" />
+                </div>
+                <span aria-hidden="true" className="skin-portal dimension-tag hand pointer-events-none absolute -bottom-5 -left-6 -rotate-6">
+                    C-433
+                </span>
             </div>
         </motion.section>
     );

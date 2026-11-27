@@ -12,6 +12,7 @@ import BloodSpatter from "@/components/Theme/BloodSpatter";
 import ClickSplatter from "@/components/Theme/ClickSplatter";
 import MentalistBackdrop from "@/components/Theme/MentalistBackdrop";
 import ChemBackdrop from "@/components/Theme/ChemBackdrop";
+import PortalBackdrop from "@/components/Theme/PortalBackdrop";
 import { SkinProvider, skinInitScript } from "@/components/Theme/SkinProvider";
 
 const geistSans = Geist({
@@ -69,6 +70,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <BloodSpatter />
         <MentalistBackdrop />
         <ChemBackdrop />
+        <PortalBackdrop />
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
             <SkinProvider>

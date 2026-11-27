@@ -8,7 +8,7 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
  * `data-skin` attribute on <html>; all colours and decorations react to it
  * in CSS, so switching never needs a re-render of the page content.
  */
-export const SKINS = ["default", "blood", "mentalist", "chem"] as const;
+export const SKINS = ["default", "blood", "mentalist", "chem", "portal"] as const;
 export type Skin = (typeof SKINS)[number];
 
 export const DEFAULT_SKIN: Skin = "default";

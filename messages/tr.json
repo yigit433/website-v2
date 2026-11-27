@@ -285,6 +285,10 @@
     "chem": {
       "name": "Breaking Bad",
       "description": "Periyodik tablo ve kimya laboratuvarı"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portallar, uzay ve uçan daire"
     }
   },
   "TechStack": {

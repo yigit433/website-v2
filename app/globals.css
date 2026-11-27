@@ -338,6 +338,82 @@
   --btn-primary-hover-bg: #3f9a44;
 }
 
+/* ── Skin: "Rick and Morty" ──────────────────────────────────────────────
+   Portal-fluid green, sci-fi cyan and deep-space navy. */
+:root[data-skin="portal"] {
+  --background: #eef5f4;
+  --background-elevated: #fbfefd;
+  --foreground: #131a2c;
+  --muted-foreground: #5a6679;
+
+  --portal: #4f9f24;
+  --portal-bright: #97ce4c;
+  --portal-cyan: #2aa7c0;
+
+  --color-icewhite: #f3fbec;
+  --color-babyblue: #b9e48a;
+  --color-nightblue-light: #1d2a4a;
+  --color-nightblue-dark: #0e1428;
+  --color-grey: #a3adb9;
+
+  --accent: #3d8a1c;
+  --accent-soft: rgba(61, 138, 28, 0.1);
+  --accent-ring: rgba(61, 138, 28, 0.35);
+
+  --card-bg: rgba(251, 254, 253, 0.8);
+  --card-border: rgba(19, 26, 44, 0.09);
+
+  --shadow-tint: 18 30 48;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfefd;
+  --btn-text: #131a2c;
+  --btn-hover-bg: #1d2a4a;
+  --btn-hover-text: #f3fbec;
+  --btn-primary-hover-bg: #3d8a1c;
+}
+
+:root.dark[data-skin="portal"] {
+  --background: #080b18;
+  --background-elevated: #0e1224;
+  --foreground: #e7edf6;
+  --muted-foreground: #96a1b9;
+
+  --portal: #97ce4c;
+  --portal-bright: #c6f26e;
+  --portal-cyan: #4fd6e8;
+
+  --color-icewhite: #f3fbec;
+  --color-babyblue: #a8e063;
+  --color-nightblue-light: #3f8f1f;
+  --color-nightblue-dark: #0c1a12;
+  --color-grey: #5f6a80;
+
+  --accent: #a8e063;
+  --accent-soft: rgba(168, 224, 99, 0.12);
+  --accent-ring: rgba(168, 224, 99, 0.4);
+
+  --card-bg: rgba(18, 23, 44, 0.66);
+  --card-border: rgba(231, 237, 246, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #121831;
+  --btn-text: #e7edf6;
+  --btn-hover-bg: #3f8f1f;
+  --btn-hover-text: #f3fbec;
+  --btn-primary-hover-bg: #5aa82e;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -412,6 +488,21 @@ body::before {
   background:
     radial-gradient(1100px 600px at 88% -12%, rgba(91, 196, 99, 0.14), transparent 60%),
     radial-gradient(900px 520px at -10% 108%, rgba(95, 211, 255, 0.07), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+/* Rick and Morty: portal glow up top, a cyan/violet nebula below */
+:root[data-skin="portal"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(151, 206, 76, 0.26), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(42, 167, 192, 0.14), transparent 58%);
+}
+
+:root.dark[data-skin="portal"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(151, 206, 76, 0.15), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(124, 77, 255, 0.13), transparent 58%),
+    radial-gradient(700px 500px at 30% 45%, rgba(79, 214, 232, 0.04), transparent 70%),
     radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
 }
 
@@ -550,6 +641,14 @@ body::before {
   background-image: linear-gradient(100deg, #6fd877 0%, var(--hazmat) 50%, #6fd877 100%);
 }
 
+:root[data-skin="portal"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #3d8a1c 0%, #1f93ad 50%, #3d8a1c 100%);
+}
+
+:root.dark[data-skin="portal"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #a8e063 0%, var(--portal-cyan) 50%, #a8e063 100%);
+}
+
 /* ───────────────────────────────────────────────
    Surfaces
    ─────────────────────────────────────────────── */
@@ -660,9 +759,11 @@ body::before {
 :root:not([data-skin="blood"]) .skin-blood,
 :root:not([data-skin="mentalist"]) .skin-mentalist,
 :root:not([data-skin="chem"]) .skin-chem,
+:root:not([data-skin="portal"]) .skin-portal,
 :root[data-skin="blood"] .skin-default,
 :root[data-skin="mentalist"] .skin-default,
 :root[data-skin="chem"] .skin-default,
+:root[data-skin="portal"] .skin-default,
 :root[data-skin="blood"] .skin-not-blood {
   display: none !important;
 }
@@ -694,6 +795,16 @@ body::before {
 
 :root[data-skin="chem"] {
   scrollbar-color: var(--chem-green) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="portal"] ::selection {
+  background: var(--portal-bright);
+  color: #0e1428;
+}
+
+:root[data-skin="portal"] {
+  scrollbar-color: var(--portal) transparent;
   scrollbar-width: thin;
 }
 
@@ -893,6 +1004,11 @@ body::before {
   opacity: 0.14;
 }
 
+:root[data-skin="portal"] .footer-wordmark {
+  color: var(--portal);
+  opacity: 0.14;
+}
+
 /* ── Breaking Bad art ─────────────────────────────────────────────────── */
 
 /* Periodic-table tile: green square, atomic number, symbol, name */
@@ -1009,6 +1125,185 @@ body::before {
   100% {
     transform: translate(-50%, -110%) scale(1.08);
     opacity: 0;
+  }
+}
+
+/* ── Rick and Morty art ───────────────────────────────────────────────── */
+
+/* Portal: arms swirl fast, the rims drift slowly the other way */
+.portal-swirl,
+.portal-wobble,
+.portal-wobble-reverse {
+  transform-box: view-box;
+  transform-origin: center;
+}
+
+.portal-swirl {
+  animation: portal-spin 9s linear infinite;
+}
+
+.portal-wobble {
+  animation: portal-spin 40s linear infinite reverse;
+}
+
+.portal-wobble-reverse {
+  animation: portal-spin 22s linear infinite;
+}
+
+.portal-mark-spin {
+  animation: portal-spin 6s linear infinite;
+}
+
+@keyframes portal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* The portrait steps out of a portal; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="portal"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Glowing energy wave under headings */
+.portal-wave {
+  overflow: visible;
+  filter: drop-shadow(0 0 4px rgba(151, 206, 76, 0.55));
+}
+
+/* Glowing green line across the top of the footer */
+.portal-beam {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--portal) 20%,
+    var(--portal-cyan) 50%,
+    var(--portal) 80%,
+    transparent
+  );
+  box-shadow: 0 0 12px var(--portal), 0 0 2px var(--portal-bright);
+}
+
+/* Glowing dimension label stuck on project images */
+.dimension-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem 0.25rem 0.6rem;
+  background: #0d1426;
+  color: #c6f26e;
+  border: 1px solid rgba(151, 206, 76, 0.55);
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 12px rgba(151, 206, 76, 0.3);
+  text-shadow: 0 0 6px rgba(198, 242, 110, 0.55);
+  font-size: 1.05rem;
+}
+
+.dimension-tag::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: #c6f26e;
+  box-shadow: 0 0 6px #c6f26e;
+}
+
+/* Flying saucer: gentle bob and blinking lights */
+.saucer {
+  animation: saucer-bob 4s ease-in-out infinite;
+}
+
+@keyframes saucer-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.saucer-light {
+  animation: saucer-blink 1.25s ease-in-out infinite;
+}
+
+@keyframes saucer-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Starfield and ringed planet behind everything */
+.portal-stars {
+  color: var(--foreground);
+  fill: currentColor;
+  opacity: 0.12;
+}
+
+.dark .portal-stars {
+  opacity: 0.6;
+}
+
+.star-twinkle {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.planet-watermark {
+  opacity: 0.1;
+}
+
+.dark .planet-watermark {
+  opacity: 0.14;
+}
+
+/* Click portal: snaps open, spins, then closes */
+.click-portal {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: portal-pop 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes portal-pop {
+  0% {
+    transform: translate(-50%, -50%) scale(0) rotate(-120deg);
+    opacity: 0;
+  }
+  22% {
+    transform: translate(-50%, -50%) scale(1.05) rotate(0deg);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(1) rotate(40deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0) rotate(160deg);
+    opacity: 0;
+  }
+}
+
+/* The wave's travelling spark is SMIL, which reduced-motion CSS can't pause */
+@media (prefers-reduced-motion: reduce) {
+  .portal-wave-spark {
+    display: none;
   }
 }
 

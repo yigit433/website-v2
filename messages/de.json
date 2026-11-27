@@ -285,6 +285,10 @@
     "chem": {
       "name": "Breaking Bad",
       "description": "Periodensystem und Chemielabor"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portale, Weltraum und eine fliegende Untertasse"
     }
   },
   "TechStack": {

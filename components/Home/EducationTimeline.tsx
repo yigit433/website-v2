@@ -9,6 +9,8 @@ import BrushStroke from "@/components/Theme/BrushStroke";
 import SmileyMark from "@/components/Theme/SmileyMark";
 import HexMark from "@/components/Theme/HexMark";
 import HazardStripe from "@/components/Theme/HazardStripe";
+import PortalMark from "@/components/Theme/PortalMark";
+import PortalWave from "@/components/Theme/PortalWave";
 
 export default function EducationTimeline({ className = "" }: { className?: string }) {
   const t = useTranslations("Education");
@@ -43,6 +45,7 @@ export default function EducationTimeline({ className = "" }: { className?: stri
         <BloodDrip count={4} seed={41} maxLength={26} className="skin-blood h-7 w-28" />
         <BrushStroke seed={42} className="skin-mentalist mt-1 h-3 w-28" />
         <HazardStripe className="skin-chem mt-1.5 h-2 w-28" />
+        <PortalWave className="skin-portal mt-1 h-3 w-28" />
       </div>
       <div className="relative border-l border-[color:var(--card-border)] pl-8 space-y-10">
         {education.map((item, index) => {
@@ -76,6 +79,10 @@ export default function EducationTimeline({ className = "" }: { className?: stri
               <HexMark
                 muted={!isCurrent}
                 className="skin-chem absolute left-[-37px] top-[9px] w-[18px] h-[18px] bg-[color:var(--background)]"
+              />
+              <PortalMark
+                muted={!isCurrent}
+                className="skin-portal absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
               />
 
               <div className="card card-hover p-6 md:p-7">
