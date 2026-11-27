@@ -4,15 +4,30 @@ import { useEffect, useRef, useState } from "react";
 
 import { seeded, splatterShapes } from "./random";
 import PaintedSmiley from "./PaintedSmiley";
+import Crystals from "./Crystals";
 
-type Mark = { id: number; x: number; y: number; seed: number; rot: number; kind: "splatter" | "smiley" };
+type Mark = {
+  id: number;
+  x: number;
+  y: number;
+  seed: number;
+  rot: number;
+  kind: "splatter" | "smiley" | "crystals";
+};
+
+const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
+  blood: "splatter",
+  mentalist: "smiley",
+  chem: "crystals",
+};
 
 const LIFETIME_MS = 1100;
 const MAX_MARKS = 6;
 
 /**
  * Leaves a short-lived mark wherever the visitor clicks, depending on the
- * active skin: a blood splatter (Dexter) or a painted smiley (The Mentalist).
+ * active skin: a blood splatter (Dexter), a painted smiley (The Mentalist) or
+ * a burst of blue crystals (Breaking Bad).
  * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
@@ -24,8 +39,7 @@ export default function ClickSplatter() {
 
     const onPointerDown = (e: PointerEvent) => {
       if (reduced.matches || e.button !== 0) return;
-      const skin = document.documentElement.dataset.skin;
-      const kind = skin === "blood" ? "splatter" : skin === "mentalist" ? "smiley" : null;
+      const kind = KIND_BY_SKIN[document.documentElement.dataset.skin ?? ""];
       if (!kind) return;
 
       const id = nextId.current++;
@@ -35,7 +49,7 @@ export default function ClickSplatter() {
         x: e.clientX,
         y: e.clientY,
         seed: Math.floor(Math.random() * 1e9),
-        rot: kind === "smiley" ? Math.floor(Math.random() * 30) - 15 : Math.floor(Math.random() * 360),
+        rot: kind === "splatter" ? Math.floor(Math.random() * 360) : Math.floor(Math.random() * 30) - 15,
       };
       setMarks((prev) => [...prev.slice(-(MAX_MARKS - 1)), mark]);
       window.setTimeout(() => {
@@ -51,6 +65,14 @@ export default function ClickSplatter() {
     <>
       {marks.map((m) => {
         const style = { left: m.x, top: m.y, ["--rot" as string]: `${m.rot}deg` };
+
+        if (m.kind === "crystals") {
+          return (
+            <div key={m.id} aria-hidden="true" className="click-splatter w-14" style={style}>
+              <Crystals seed={m.seed} count={5} className="w-full" />
+            </div>
+          );
+        }
 
         if (m.kind === "smiley") {
           return (

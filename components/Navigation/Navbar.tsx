@@ -11,6 +11,7 @@ import MobileMenu from "./MobileMenu";
 import ToggleButton from "./ToggleButton";
 import BloodDrop from "@/components/Theme/BloodDrop";
 import SmileyMark from "@/components/Theme/SmileyMark";
+import { FlaskConical } from "lucide-react";
 
 const Navbar = () => {
   const [mobNavOpen, setMobNavOpen] = useState(false);
@@ -54,6 +55,7 @@ const Navbar = () => {
           >
             <BloodDrop className="skin-blood w-3 h-4" />
             <SmileyMark className="skin-mentalist w-[18px] h-[18px]" />
+            <FlaskConical className="skin-chem w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={2} />
             {Config.siteName}
           </h1>
 

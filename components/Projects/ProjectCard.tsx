@@ -48,6 +48,9 @@ export default function ProjectCard({ project, index, wide = false, selectedTech
         <span aria-hidden="true" className="skin-mentalist case-tag hand absolute right-3 top-0 z-10">
           № {String(index + 1).padStart(2, "0")}
         </span>
+        <span aria-hidden="true" className="skin-chem lab-tag hand absolute right-3 top-3 z-10 -rotate-2">
+          № {String(index + 1).padStart(2, "0")}
+        </span>
         <Image
           src={project.image}
           alt={project.title}

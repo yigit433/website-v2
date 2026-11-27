@@ -9,6 +9,7 @@ import { Link } from "@/i18n/navigation";
 import { getFeaturedProjects } from "@/data/projects";
 import BloodDrip from "@/components/Theme/BloodDrip";
 import BrushStroke from "@/components/Theme/BrushStroke";
+import HazardStripe from "@/components/Theme/HazardStripe";
 
 export default function FeaturedProjects() {
   const tHome = useTranslations("Home");
@@ -32,6 +33,7 @@ export default function FeaturedProjects() {
           </h2>
           <BloodDrip count={4} seed={31} maxLength={26} className="skin-blood h-7 w-28 -mt-1" />
           <BrushStroke seed={32} className="skin-mentalist h-3 w-28" />
+          <HazardStripe className="skin-chem h-2 w-28" />
           <p className="text-[color:var(--muted-foreground)] text-sm md:text-base text-pretty">
             {tHome("featuredProjectsDescription")}
           </p>
@@ -73,6 +75,9 @@ export default function FeaturedProjects() {
                   № {String(i + 1).padStart(2, "0")}
                 </span>
                 <span aria-hidden="true" className="skin-mentalist case-tag hand absolute right-3 top-0 z-10">
+                  № {String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-chem lab-tag hand absolute right-3 top-3 z-10 -rotate-2">
                   № {String(i + 1).padStart(2, "0")}
                 </span>
                 <Image

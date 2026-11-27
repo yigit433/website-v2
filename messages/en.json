@@ -281,6 +281,10 @@
     "mentalist": {
       "name": "The Mentalist",
       "description": "A red smiley and a cup of tea"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periodic tiles and a chemistry lab"
     }
   },
   "TechStack": {

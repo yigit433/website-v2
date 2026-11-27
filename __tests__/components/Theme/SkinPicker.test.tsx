@@ -56,3 +56,23 @@ describe("SkinPicker", () => {
     expect(screen.getByRole("radio", { name: /blood\.name/ })).toHaveAttribute("aria-checked", "true");
   });
 });
+
+describe("SkinProvider", () => {
+  beforeEach(() => {
+    localStorage.clear();
+    delete document.documentElement.dataset.skin;
+  });
+
+  it("restores the saved skin when the init script did not run", () => {
+    localStorage.setItem("skin", "chem");
+    renderPicker(true);
+    expect(document.documentElement.dataset.skin).toBe("chem");
+    expect(screen.getByRole("radio", { name: /chem\.name/ })).toHaveAttribute("aria-checked", "true");
+  });
+
+  it("falls back to the default skin for unknown saved values", () => {
+    localStorage.setItem("skin", "not-a-skin");
+    renderPicker(true);
+    expect(document.documentElement.dataset.skin).toBe("default");
+  });
+});

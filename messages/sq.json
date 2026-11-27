@@ -281,6 +281,10 @@
     "mentalist": {
       "name": "The Mentalist",
       "description": "Një fytyrë e qeshur e kuqe dhe një filxhan çaj"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Tabela periodike dhe laboratori i kimisë"
     }
   },
   "TechStack": {

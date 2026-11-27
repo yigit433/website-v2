@@ -281,6 +281,10 @@
     "mentalist": {
       "name": "The Mentalist",
       "description": "Kırmızı gülen yüz ve bir fincan çay"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periyodik tablo ve kimya laboratuvarı"
     }
   },
   "TechStack": {

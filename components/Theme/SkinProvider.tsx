@@ -8,7 +8,7 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
  * `data-skin` attribute on <html>; all colours and decorations react to it
  * in CSS, so switching never needs a re-render of the page content.
  */
-export const SKINS = ["default", "blood", "mentalist"] as const;
+export const SKINS = ["default", "blood", "mentalist", "chem"] as const;
 export type Skin = (typeof SKINS)[number];
 
 export const DEFAULT_SKIN: Skin = "default";
@@ -37,10 +37,21 @@ const SkinContext = createContext<SkinContextValue>({
 export function SkinProvider({ children }: { children: ReactNode }) {
   const [skin, setSkinState] = useState<Skin>(DEFAULT_SKIN);
 
-  // Pick up whatever the init script applied.
+  // Pick up whatever the init script applied. Some responses (e.g. 404
+  // pages) are rendered without the <head> script, so fall back to reading
+  // the saved choice here and applying it ourselves.
   useEffect(() => {
-    const current = document.documentElement.dataset.skin;
-    if (isSkin(current)) setSkinState(current);
+    let current = document.documentElement.dataset.skin;
+    if (!isSkin(current)) {
+      try {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        current = isSkin(stored) ? stored : DEFAULT_SKIN;
+      } catch {
+        current = DEFAULT_SKIN;
+      }
+      document.documentElement.dataset.skin = current;
+    }
+    setSkinState(current as Skin);
   }, []);
 
   const setSkin = useCallback((next: Skin) => {

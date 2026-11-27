@@ -281,6 +281,10 @@
     "mentalist": {
       "name": "The Mentalist",
       "description": "Ein rotes Smiley und eine Tasse Tee"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periodensystem und Chemielabor"
     }
   },
   "TechStack": {

@@ -11,6 +11,9 @@ import BloodSlide from "@/components/Theme/BloodSlide";
 import BrushStroke from "@/components/Theme/BrushStroke";
 import PaintedSmiley from "@/components/Theme/PaintedSmiley";
 import TeaCup from "@/components/Theme/TeaCup";
+import ElementTile from "@/components/Theme/ElementTile";
+import Crystals from "@/components/Theme/Crystals";
+import HazardStripe from "@/components/Theme/HazardStripe";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -51,6 +54,7 @@ export default function Hero() {
                         seed={5}
                         className="skin-mentalist mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
                     />
+                    <HazardStripe className="skin-chem mt-4 h-2.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                 </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
@@ -86,6 +90,19 @@ export default function Hero() {
                 </div>
                 <div className="skin-blood pointer-events-none absolute -top-6 -right-10 w-36 md:w-40 max-[940px]:hidden">
                     <BloodSlide label="Full-stack" seed={23} rotate={14} className="w-full" />
+                </div>
+                {/* Breaking Bad: the stack as periodic tiles — atomic numbers spell 4-3-3 */}
+                <div className="skin-chem pointer-events-none absolute -bottom-8 -left-12">
+                    <ElementTile symbol="Go" number={4} name="Golang" size={76} rotate={-8} />
+                </div>
+                <div className="skin-chem pointer-events-none absolute -bottom-12 left-12">
+                    <ElementTile symbol="Py" number={3} name="Python" size={64} rotate={5} />
+                </div>
+                <div className="skin-chem pointer-events-none absolute -top-7 -right-8 max-[940px]:hidden">
+                    <ElementTile symbol="Nx" number={3} name="Next.js" size={64} rotate={10} />
+                </div>
+                <div className="skin-chem pointer-events-none absolute -bottom-6 -right-14 w-28 md:w-32">
+                    <Crystals seed={12} className="w-full" />
                 </div>
             </div>
         </motion.section>

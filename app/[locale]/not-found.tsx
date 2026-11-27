@@ -7,6 +7,7 @@ import { motion } from "framer-motion";
 import BloodDrip from "@/components/Theme/BloodDrip";
 import BloodSlide from "@/components/Theme/BloodSlide";
 import PaintedSmiley from "@/components/Theme/PaintedSmiley";
+import ElementTile from "@/components/Theme/ElementTile";
 
 export default function NotFoundPage() {
   const t = useTranslations("NotFound");
@@ -24,6 +25,7 @@ export default function NotFoundPage() {
       <BloodDrip count={6} seed={71} maxLength={48} className="skin-blood -mt-4 h-14 w-56" />
       <BloodSlide label="№ 404" seed={72} rotate={-4} className="skin-blood w-56 md:w-64" />
       <PaintedSmiley seed={73} className="skin-mentalist w-36 md:w-44 -rotate-6" />
+      <ElementTile symbol="Nf" number={404} name="Notfoundium" size={104} rotate={-4} className="skin-chem" />
       <motion.p
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}

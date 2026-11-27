@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Check, Palette, Sparkles } from "lucide-react";
+import { Check, FlaskConical, Palette, Sparkles } from "lucide-react";
 
 import { SKINS, useSkin, type Skin } from "./SkinProvider";
 import BloodDrop from "./BloodDrop";
@@ -14,6 +14,7 @@ function SkinSwatch({ skin, size = "w-9 h-9" }: { skin: Skin; size?: string }) {
     default: "bg-[linear-gradient(135deg,#212a3e_0%,#394867_45%,#7ec2e6_100%)]",
     blood: "bg-[linear-gradient(135deg,#0c0909_0%,#2a0a0e_55%,#b3121f_100%)]",
     mentalist: "bg-[linear-gradient(135deg,#f4ede1_0%,#e7c98f_60%,#c8913a_100%)]",
+    chem: "bg-[linear-gradient(135deg,#0a120c_0%,#2f7d32_60%,#e9c43b_100%)]",
   };
   return (
     <span
@@ -22,6 +23,7 @@ function SkinSwatch({ skin, size = "w-9 h-9" }: { skin: Skin; size?: string }) {
     >
       {skin === "default" && <Sparkles className="w-4 h-4 text-white/90" strokeWidth={1.75} />}
       {skin === "blood" && <BloodDrop className="w-3.5 h-[18px]" />}
+      {skin === "chem" && <FlaskConical className="w-4 h-4 text-[#d9ffd2]" strokeWidth={2} />}
       {skin === "mentalist" && (
         <span style={{ ["--smiley" as string]: "#b3362b" }}>
           <SmileyMark className="w-5 h-5" />
@@ -59,7 +61,7 @@ export default function SkinPicker({ mobile = false }: { mobile?: boolean }) {
 
   if (mobile) {
     return (
-      <div role="radiogroup" aria-label={t("picker")} className="grid grid-cols-3 gap-2">
+      <div role="radiogroup" aria-label={t("picker")} className="grid grid-cols-2 gap-2">
         {SKINS.map((s) => {
           const active = skin === s;
           return (

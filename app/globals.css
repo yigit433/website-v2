@@ -260,6 +260,84 @@
   --btn-primary-hover-bg: #d64a3d;
 }
 
+/* ── Skin: "Breaking Bad" ─────────────────────────────────────────────────
+   Chemistry-lab greens, hazmat yellow and crystal blue. */
+:root[data-skin="chem"] {
+  --background: #eef2e8;
+  --background-elevated: #fbfdf8;
+  --foreground: #172116;
+  --muted-foreground: #5f6d5c;
+
+  --chem-green: #2f7d32;
+  --chem-dark: #123d18;
+  --hazmat: #e9c43b;
+  --crystal: #46b9e6;
+
+  --color-icewhite: #f4fbef;
+  --color-babyblue: #a8d5a0;
+  --color-nightblue-light: #2f6b33;
+  --color-nightblue-dark: #123d18;
+  --color-grey: #a9b4a5;
+
+  --accent: #2e7a33;
+  --accent-soft: rgba(46, 122, 51, 0.09);
+  --accent-ring: rgba(46, 122, 51, 0.35);
+
+  --card-bg: rgba(251, 253, 248, 0.8);
+  --card-border: rgba(23, 33, 22, 0.1);
+
+  --shadow-tint: 20 40 22;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfdf8;
+  --btn-text: #172116;
+  --btn-hover-bg: #2f6b33;
+  --btn-hover-text: #f4fbef;
+  --btn-primary-hover-bg: #123d18;
+}
+
+:root.dark[data-skin="chem"] {
+  --background: #0a120c;
+  --background-elevated: #101b13;
+  --foreground: #e4eee0;
+  --muted-foreground: #93a58f;
+
+  --chem-green: #5bc463;
+  --chem-dark: #0f3315;
+  --hazmat: #f2cf4a;
+  --crystal: #5fd3ff;
+
+  --color-icewhite: #f4fbef;
+  --color-babyblue: #8fd796;
+  --color-nightblue-light: #2f7d32;
+  --color-nightblue-dark: #0f3315;
+  --color-grey: #5f6f5c;
+
+  --accent: #6fd877;
+  --accent-soft: rgba(111, 216, 119, 0.12);
+  --accent-ring: rgba(111, 216, 119, 0.4);
+
+  --card-bg: rgba(20, 34, 24, 0.66);
+  --card-border: rgba(228, 238, 224, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #142218;
+  --btn-text: #e4eee0;
+  --btn-hover-bg: #2f7d32;
+  --btn-hover-text: #f4fbef;
+  --btn-primary-hover-bg: #3f9a44;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -321,6 +399,20 @@ body::before {
     radial-gradient(1200px 640px at 88% -14%, rgba(226, 192, 127, 0.12), transparent 62%),
     radial-gradient(900px 520px at -10% 108%, rgba(214, 74, 61, 0.1), transparent 58%),
     radial-gradient(1600px 900px at 50% 50%, transparent 60%, rgba(0, 0, 0, 0.45) 100%);
+}
+
+/* Breaking Bad: desert light over a green lab haze */
+:root[data-skin="chem"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(233, 196, 59, 0.22), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(47, 125, 50, 0.12), transparent 58%);
+}
+
+:root.dark[data-skin="chem"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(91, 196, 99, 0.14), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(95, 211, 255, 0.07), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -450,6 +542,14 @@ body::before {
   background-image: linear-gradient(100deg, var(--honey) 0%, #f08a7c 50%, var(--honey) 100%);
 }
 
+:root[data-skin="chem"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #1f6e2a 0%, #b8901c 50%, #1f6e2a 100%);
+}
+
+:root.dark[data-skin="chem"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #6fd877 0%, var(--hazmat) 50%, #6fd877 100%);
+}
+
 /* ───────────────────────────────────────────────
    Surfaces
    ─────────────────────────────────────────────── */
@@ -559,8 +659,10 @@ body::before {
    applies untouched when its skin is active. */
 :root:not([data-skin="blood"]) .skin-blood,
 :root:not([data-skin="mentalist"]) .skin-mentalist,
+:root:not([data-skin="chem"]) .skin-chem,
 :root[data-skin="blood"] .skin-default,
 :root[data-skin="mentalist"] .skin-default,
+:root[data-skin="chem"] .skin-default,
 :root[data-skin="blood"] .skin-not-blood {
   display: none !important;
 }
@@ -582,6 +684,16 @@ body::before {
 
 :root[data-skin="mentalist"] {
   scrollbar-color: var(--honey) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="chem"] ::selection {
+  background: var(--chem-green);
+  color: #f4fbef;
+}
+
+:root[data-skin="chem"] {
+  scrollbar-color: var(--chem-green) transparent;
   scrollbar-width: thin;
 }
 
@@ -774,6 +886,106 @@ body::before {
 :root[data-skin="mentalist"] .footer-wordmark {
   color: var(--smiley);
   opacity: 0.12;
+}
+
+:root[data-skin="chem"] .footer-wordmark {
+  color: var(--chem-green);
+  opacity: 0.14;
+}
+
+/* ── Breaking Bad art ─────────────────────────────────────────────────── */
+
+/* Periodic-table tile: green square, atomic number, symbol, name */
+.element-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  color: #f2fbe9;
+  background: linear-gradient(145deg, #4a9c49 0%, #23662a 50%, #123d18 100%);
+  border: 1.5px solid rgba(214, 255, 204, 0.55);
+  box-shadow:
+    inset 0 0 0 3px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 12px 26px rgba(0, 0, 0, 0.3);
+  line-height: 1;
+}
+
+/* Hazmat warning tape */
+.hazard-stripe {
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--hazmat, #e9c43b) 0 8px,
+    #151a14 8px 16px
+  );
+}
+
+/* Yellow lab label stuck on project images */
+.lab-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem 0.25rem 0.75rem;
+  background: var(--hazmat, #e9c43b);
+  color: #151a14;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25), inset 4px 0 0 #151a14;
+  font-size: 1.05rem;
+}
+
+/* Slow drifting lab smoke */
+.chem-smoke {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 999px;
+  filter: blur(60px);
+  opacity: 0.35;
+  animation: smoke-drift 26s ease-in-out infinite alternate;
+}
+
+.dark .chem-smoke {
+  opacity: 0.22;
+}
+
+@keyframes smoke-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-6vw, 4vh, 0) scale(1.15);
+  }
+}
+
+.molecule-watermark {
+  opacity: 0.09;
+}
+
+.dark .molecule-watermark {
+  opacity: 0.12;
+}
+
+/* Bubbles rising in the flask */
+.flask-bubble {
+  animation: bubble-rise 2.6s ease-in infinite;
+}
+
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-22px);
+    opacity: 0;
+  }
 }
 
 /* Paper evidence tag stuck on images */
