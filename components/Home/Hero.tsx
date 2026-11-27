@@ -4,24 +4,14 @@ import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 import { ArrowRight, Mail } from "lucide-react";
 
-import Config from "@/yigit433.config";
 import { Link } from "@/i18n/navigation";
 import HeroImage from "@/components/Home/HeroImage";
-import AgeCalculator from "@/lib/age_calculator";
 import BloodDrip from "@/components/Theme/BloodDrip";
 import BloodSlide from "@/components/Theme/BloodSlide";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
     const tConfig = useTranslations("Config");
-
-    const age = AgeCalculator({
-        day: Config.personal.birthday.day ?? "",
-        month: Config.personal.birthday.month ?? "",
-        year: Config.personal.birthday.year ?? "",
-        time: Config.personal.birthday.time ?? "",
-        gmt: Config.personal.birthday.gmt ?? "",
-    });
 
     return (
         <motion.section
@@ -57,7 +47,7 @@ export default function Hero() {
                 </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
-                    {tConfig("description", { age: String(age) })}
+                    {tConfig("description")}
                 </p>
 
                 <div className="flex flex-wrap gap-3 min-[940px]:justify-start justify-center pt-2">
