@@ -7,6 +7,7 @@ import { ArrowUpRight, MapPin } from "lucide-react";
 import Config from "@/yigit433.config";
 import { Link } from "@/i18n/navigation";
 import BloodDrip from "@/components/Theme/BloodDrip";
+import TeaCup from "@/components/Theme/TeaCup";
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -34,14 +35,18 @@ export default function Footer() {
 
   return (
     <footer className="relative mt-24 overflow-hidden">
-      {/* The footer's top edge is a band of blood dripping down the page */}
-      <BloodDrip count={16} seed={61} maxLength={70} className="absolute inset-x-0 top-0 h-20" />
-      <div className="max-w-5xl mx-auto px-6 pt-24 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
+      {/* Top edge: a hairline, or a band of blood dripping down the page (Dexter) */}
+      <div className="skin-not-blood absolute inset-x-0 top-0 border-t border-[color:var(--card-border)]" />
+      <BloodDrip count={16} seed={61} maxLength={70} className="skin-blood absolute inset-x-0 top-0 h-20" />
+      <div className="footer-body max-w-5xl mx-auto px-6 pt-14 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
         {/* Brand + tagline */}
         <div className="col-span-2 md:col-span-6 flex flex-col gap-5">
-          <p className="display text-2xl md:text-3xl leading-snug max-w-md text-balance">
-            {t("tagline")}
-          </p>
+          <div className="flex items-start gap-4">
+            <p className="display text-2xl md:text-3xl leading-snug max-w-md text-balance">
+              {t("tagline")}
+            </p>
+            <TeaCup className="skin-mentalist w-16 shrink-0 -mt-4 hidden sm:block" />
+          </div>
 
           <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-medium tracking-wide text-[color:var(--muted-foreground)] border border-[color:var(--card-border)] bg-[color:var(--card-bg)] backdrop-blur-md">
@@ -121,7 +126,7 @@ export default function Footer() {
 
       {/* Oversized wordmark */}
       <div className="max-w-5xl mx-auto px-6 select-none" aria-hidden="true">
-        <p className="display text-[clamp(4rem,20vw,13.5rem)] leading-[0.72] tracking-[-0.06em] text-[color:var(--blood)] opacity-[0.16] translate-y-[0.12em] whitespace-nowrap">
+        <p className="footer-wordmark display text-[clamp(4rem,20vw,13.5rem)] leading-[0.72] tracking-[-0.06em] translate-y-[0.12em] whitespace-nowrap">
           {Config.siteName}
         </p>
       </div>

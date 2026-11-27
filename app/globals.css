@@ -3,10 +3,104 @@
 /* ───────────────────────────────────────────────
    Design tokens
    ─────────────────────────────────────────────── */
-/* Blood-slide theme: forensic-lab blacks, bone whites and one blood red.
-   Legacy token names (icewhite / babyblue / nightblue) are kept so every
-   existing component picks up the new palette without changes. */
+/* ── Skin: "Classic" (default) ───────────────────────────────────────────
+   The original design. Show skins below override these tokens via the
+   data-skin attribute on <html>. */
 :root {
+  /* Surface */
+  --background: #f6f8fb;
+  --background-elevated: #ffffff;
+  --foreground: #212a3e;
+  --muted-foreground: #5a6478;
+
+  /* Palette (warm blue, single-family grays) */
+  --color-icewhite: #f1f6f9;
+  --color-babyblue: #c3e4f8;
+  --color-nightblue-light: #394867;
+  --color-nightblue-dark: #212a3e;
+  --color-grey: #9ba4b5;
+
+  /* Accent — single focused accent */
+  --accent: #3d6fa1;
+  --accent-soft: rgba(61, 111, 161, 0.12);
+  --accent-ring: rgba(61, 111, 161, 0.35);
+
+  /* Cards + borders (warm, unified) */
+  --card-bg: rgba(255, 255, 255, 0.72);
+  --card-border: rgba(33, 42, 62, 0.08);
+
+  /* Tinted shadow — nightblue base, never pure black */
+  --shadow-tint: 33 42 62;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.08),
+    0 1px 2px rgba(var(--shadow-tint) / 0.05);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.12),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  /* Button legacy tokens (kept for .btn utility) */
+  --btn-bg: #e9f2fa;
+  --btn-text: #212a3e;
+  --btn-hover-bg: #394867;
+  --btn-hover-text: #f6f8fb;
+
+  /* Primary button hover — goes darker on light backgrounds for emphasis. */
+  --btn-primary-hover-bg: #212a3e;
+
+  /* Fonts */
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-hand: var(--font-caveat), "Bradley Hand", cursive;
+
+  /* Theme-art colours (only visible in the show skins) */
+  --blood: #a3111f;
+  --blood-bright: #d01c2c;
+  --blood-dark: #5e0711;
+  --smiley: #b3362b;
+}
+
+.dark {
+  --background: #0e1420;
+  --background-elevated: #131a29;
+  --foreground: #edf1f7;
+  --muted-foreground: #8b93a8;
+
+  /* icewhite stays light in both modes — used as readable text on the
+     always-dark primary button background. */
+  --color-icewhite: #f1f6f9;
+  --color-babyblue: #7ec2e6;
+  --color-nightblue-light: #2f3b57;
+  --color-nightblue-dark: #0e1725;
+  --color-grey: #8b93a8;
+
+  --accent: #7ec2e6;
+  --accent-soft: rgba(126, 194, 230, 0.14);
+  --accent-ring: rgba(126, 194, 230, 0.4);
+
+  --card-bg: rgba(33, 42, 62, 0.55);
+  --card-border: rgba(237, 241, 247, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.35),
+    0 1px 2px rgba(0 0 0 / 0.25);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.5),
+    0 6px 18px rgba(0 0 0 / 0.35);
+
+  --btn-bg: #1c2539;
+  --btn-text: #edf1f7;
+  --btn-hover-bg: #2f3b57;
+  --btn-hover-text: #ffffff;
+
+  /* Primary button hover — clearly lighter on dark backgrounds so the
+     button is unmistakably highlighted on hover. */
+  --btn-primary-hover-bg: #6b7ca1;
+}
+
+/* ── Skin: "Dexter" (blood slides) ─────────────────────────────────────
+   Forensic-lab blacks, bone whites and one blood red. Legacy token names
+   (icewhite / babyblue / nightblue) are remapped so existing components
+   pick up the palette without changes. */
+:root[data-skin="blood"] {
   /* Surface — bone-white lab bench */
   --background: #f3f0ec;
   --background-elevated: #ffffff;
@@ -49,14 +143,9 @@
   --btn-hover-bg: #a3111f;
   --btn-hover-text: #fff6f6;
   --btn-primary-hover-bg: #5e0711;
-
-  /* Fonts */
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
-  --font-hand: var(--font-caveat), "Bradley Hand", cursive;
 }
 
-.dark {
+:root.dark[data-skin="blood"] {
   /* Surface — the lab at night */
   --background: #0c0909;
   --background-elevated: #161011;
@@ -95,6 +184,82 @@
   --btn-primary-hover-bg: #e0283a;
 }
 
+
+/* ── Skin: "The Mentalist" ────────────────────────────────────────────────
+   Warm Sacramento sunlight, honey and cream paper, dark leather, and one
+   painted red. */
+:root[data-skin="mentalist"] {
+  --background: #f4ede1;
+  --background-elevated: #fffaf2;
+  --foreground: #2b231d;
+  --muted-foreground: #6f6257;
+
+  --smiley: #b3362b;
+  --honey: #c8913a;
+
+  --color-icewhite: #fff8ee;
+  --color-babyblue: #e7c98f;
+  --color-nightblue-light: #3a2d24;
+  --color-nightblue-dark: #241b15;
+  --color-grey: #b8aa99;
+
+  --accent: #b3362b;
+  --accent-soft: rgba(179, 54, 43, 0.09);
+  --accent-ring: rgba(179, 54, 43, 0.35);
+
+  --card-bg: rgba(255, 250, 242, 0.82);
+  --card-border: rgba(43, 35, 29, 0.1);
+
+  --shadow-tint: 58 40 24;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fffaf2;
+  --btn-text: #2b231d;
+  --btn-hover-bg: #3a2d24;
+  --btn-hover-text: #fff8ee;
+  --btn-primary-hover-bg: #b3362b;
+}
+
+:root.dark[data-skin="mentalist"] {
+  --background: #15110e;
+  --background-elevated: #1e1814;
+  --foreground: #f1e7d8;
+  --muted-foreground: #a89a8a;
+
+  --smiley: #d64a3d;
+  --honey: #e2c07f;
+
+  --color-icewhite: #fff8ee;
+  --color-babyblue: #e2c07f;
+  --color-nightblue-light: #b3362b;
+  --color-nightblue-dark: #2a1d16;
+  --color-grey: #75695d;
+
+  --accent: #e0675a;
+  --accent-soft: rgba(224, 103, 90, 0.12);
+  --accent-ring: rgba(224, 103, 90, 0.4);
+
+  --card-bg: rgba(38, 30, 24, 0.66);
+  --card-border: rgba(241, 231, 216, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #241c17;
+  --btn-text: #f1e7d8;
+  --btn-hover-bg: #b3362b;
+  --btn-hover-text: #fff8ee;
+  --btn-primary-hover-bg: #d64a3d;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -112,23 +277,50 @@ body {
   transition: background 0.4s ease, color 0.4s ease;
 }
 
-/* Blood-red vignette instead of the old blue glow */
+/* Subtle atmospheric gradient, not a harsh linear fade */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -2;
   background:
-    radial-gradient(1100px 560px at 90% -12%, rgba(163, 17, 31, 0.10), transparent 60%),
-    radial-gradient(900px 520px at -10% 108%, rgba(94, 7, 17, 0.08), transparent 58%);
+    radial-gradient(1200px 600px at 85% -10%, rgba(195, 228, 248, 0.35), transparent 60%),
+    radial-gradient(900px 500px at -10% 100%, rgba(57, 72, 103, 0.08), transparent 55%);
   pointer-events: none;
 }
 
 .dark body::before {
   background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(126, 194, 230, 0.08), transparent 60%),
+    radial-gradient(900px 500px at -10% 100%, rgba(57, 72, 103, 0.25), transparent 55%);
+}
+
+/* Dexter: blood-red vignette */
+:root[data-skin="blood"] body::before {
+  background:
+    radial-gradient(1100px 560px at 90% -12%, rgba(163, 17, 31, 0.10), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(94, 7, 17, 0.08), transparent 58%);
+}
+
+:root.dark[data-skin="blood"] body::before {
+  background:
     radial-gradient(1100px 560px at 90% -12%, rgba(179, 18, 31, 0.20), transparent 60%),
     radial-gradient(900px 520px at -10% 108%, rgba(120, 8, 20, 0.18), transparent 58%),
     radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+/* The Mentalist: low afternoon sun */
+:root[data-skin="mentalist"] body::before {
+  background:
+    radial-gradient(1200px 640px at 88% -14%, rgba(232, 184, 101, 0.32), transparent 62%),
+    radial-gradient(900px 520px at -10% 108%, rgba(179, 54, 43, 0.07), transparent 58%);
+}
+
+:root.dark[data-skin="mentalist"] body::before {
+  background:
+    radial-gradient(1200px 640px at 88% -14%, rgba(226, 192, 127, 0.12), transparent 62%),
+    radial-gradient(900px 520px at -10% 108%, rgba(214, 74, 61, 0.1), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 60%, rgba(0, 0, 0, 0.45) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -184,9 +376,9 @@ body::before {
 .text-accent-gradient {
   background-image: linear-gradient(
     100deg,
-    var(--blood-dark) 0%,
-    var(--blood-bright) 50%,
-    var(--blood-dark) 100%
+    var(--color-nightblue-light) 0%,
+    var(--accent) 50%,
+    var(--color-nightblue-light) 100%
   );
   background-size: 200% 100%;
   background-clip: text;
@@ -198,9 +390,9 @@ body::before {
 .dark .text-accent-gradient {
   background-image: linear-gradient(
     100deg,
-    #ff6b78 0%,
-    var(--blood) 50%,
-    #ff6b78 100%
+    var(--color-babyblue) 0%,
+    #b8dfff 50%,
+    var(--color-babyblue) 100%
   );
   background-size: 200% 100%;
   background-clip: text;
@@ -236,10 +428,26 @@ body::before {
 .dark .text-gradient-animated {
   background-image: linear-gradient(
     100deg,
-    #ff6b78 0%,
-    var(--blood) 50%,
-    #ff6b78 100%
+    var(--color-babyblue) 0%,
+    #b8dfff 50%,
+    var(--color-babyblue) 100%
   );
+}
+
+:root[data-skin="blood"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--blood-dark) 0%, var(--blood-bright) 50%, var(--blood-dark) 100%);
+}
+
+:root.dark[data-skin="blood"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff6b78 0%, var(--blood) 50%, #ff6b78 100%);
+}
+
+:root[data-skin="mentalist"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--smiley) 0%, var(--honey) 50%, var(--smiley) 100%);
+}
+
+:root.dark[data-skin="mentalist"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--honey) 0%, #f08a7c 50%, var(--honey) 100%);
 }
 
 /* ───────────────────────────────────────────────
@@ -346,13 +554,34 @@ body::before {
 /* ───────────────────────────────────────────────
    Blood-slide theme
    ─────────────────────────────────────────────── */
-::selection {
+/* Show-only decorations: each element carries the skin(s) it belongs to.
+   Hidden with display:none so the element's own display (flex, block…)
+   applies untouched when its skin is active. */
+:root:not([data-skin="blood"]) .skin-blood,
+:root:not([data-skin="mentalist"]) .skin-mentalist,
+:root[data-skin="blood"] .skin-default,
+:root[data-skin="mentalist"] .skin-default,
+:root[data-skin="blood"] .skin-not-blood {
+  display: none !important;
+}
+
+:root[data-skin="blood"] ::selection {
   background: var(--blood);
   color: #fff6f6;
 }
 
-html {
+:root[data-skin="mentalist"] ::selection {
+  background: var(--smiley);
+  color: #fff8ee;
+}
+
+:root[data-skin="blood"] {
   scrollbar-color: var(--blood) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="mentalist"] {
+  scrollbar-color: var(--honey) transparent;
   scrollbar-width: thin;
 }
 
@@ -450,6 +679,101 @@ html {
 
 .dark .blood-spatter {
   opacity: 0.16;
+}
+
+/* Dexter slides overlap the portrait; give them room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="blood"] .hero-photo {
+    margin-bottom: 4rem;
+  }
+}
+
+/* ── The Mentalist art ─────────────────────────────────────────────────── */
+
+/* Venetian-blind light falling across the page */
+.blinds-light {
+  position: fixed;
+  inset: -10% -10% auto auto;
+  width: 70vw;
+  height: 90vh;
+  z-index: -1;
+  pointer-events: none;
+  transform: rotate(-18deg);
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(255, 214, 140, 0.16) 0 22px,
+    transparent 22px 46px
+  );
+  mask-image: radial-gradient(ellipse at 70% 30%, black 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 70% 30%, black 10%, transparent 70%);
+}
+
+.dark .blinds-light {
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(226, 192, 127, 0.06) 0 22px,
+    transparent 22px 46px
+  );
+}
+
+.smiley-watermark {
+  opacity: 0.06;
+}
+
+.dark .smiley-watermark {
+  opacity: 0.09;
+}
+
+/* Rising tea steam */
+.tea-steam {
+  animation: steam 3.2s ease-in-out infinite;
+}
+
+@keyframes steam {
+  0% {
+    transform: translateY(4px) scaleY(0.9);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-12px) scaleY(1.1);
+    opacity: 0;
+  }
+}
+
+/* Manila case-file tab stuck on project images */
+.case-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem 0.25rem;
+  background: #e8d3a1;
+  color: #3a2d24;
+  border-radius: 4px 4px 2px 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+  font-size: 1.05rem;
+}
+
+/* Footer: room for the drip band, and a wordmark tinted per skin */
+:root[data-skin="blood"] .footer-body {
+  padding-top: 6rem;
+}
+
+.footer-wordmark {
+  color: var(--foreground);
+  opacity: 0.07;
+}
+
+:root[data-skin="blood"] .footer-wordmark {
+  color: var(--blood);
+  opacity: 0.16;
+}
+
+:root[data-skin="mentalist"] .footer-wordmark {
+  color: var(--smiley);
+  opacity: 0.12;
 }
 
 /* Paper evidence tag stuck on images */

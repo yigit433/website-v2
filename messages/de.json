@@ -268,6 +268,21 @@
   "ThemeToggle": {
     "label": "Thema wechseln"
   },
+  "Skins": {
+    "picker": "Design wählen",
+    "default": {
+      "name": "Klassisch",
+      "description": "Das schlichte Standarddesign"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Blutobjektträger und Tropfen"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Ein rotes Smiley und eine Tasse Tee"
+    }
+  },
   "TechStack": {
     "framerMotion": "Leistungsstarke Animationsbibliothek für React und moderne UIs.",
     "react": "UI-Bibliothek zum Erstellen von Benutzeroberflächen.",

@@ -8,6 +8,9 @@ import { Link } from "@/i18n/navigation";
 import HeroImage from "@/components/Home/HeroImage";
 import BloodDrip from "@/components/Theme/BloodDrip";
 import BloodSlide from "@/components/Theme/BloodSlide";
+import BrushStroke from "@/components/Theme/BrushStroke";
+import PaintedSmiley from "@/components/Theme/PaintedSmiley";
+import TeaCup from "@/components/Theme/TeaCup";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -42,7 +45,11 @@ export default function Hero() {
                         count={7}
                         seed={4}
                         maxLength={44}
-                        className="mt-3 h-12 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
+                        className="skin-blood mt-3 h-12 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
+                    />
+                    <BrushStroke
+                        seed={5}
+                        className="skin-mentalist mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0"
                     />
                 </div>
 
@@ -61,16 +68,23 @@ export default function Hero() {
                     </Link>
                 </div>
             </div>
-            {/* Portrait with a few "evidence" slides scattered across its corner */}
-            <div className="relative max-[940px]:mb-16">
+            {/* Portrait, dressed per skin: evidence slides (Dexter) or a painted
+                smiley on the wall and a cup of tea (The Mentalist). */}
+            <div className="hero-photo relative isolate">
+                <div className="skin-mentalist pointer-events-none absolute -top-16 -right-24 -z-10 w-60 md:w-72 rotate-[8deg] opacity-90">
+                    <PaintedSmiley seed={9} className="w-full" />
+                </div>
                 <HeroImage />
-                <div className="pointer-events-none absolute -bottom-10 -left-16 w-44 md:w-52">
+                <div className="skin-mentalist pointer-events-none absolute -bottom-7 -left-12 w-20 md:w-24 drop-shadow-[0_8px_12px_rgba(0,0,0,0.25)]">
+                    <TeaCup className="w-full" />
+                </div>
+                <div className="skin-blood pointer-events-none absolute -bottom-10 -left-16 w-44 md:w-52">
                     <BloodSlide label="yigit433" seed={21} rotate={-9} className="w-full" />
                 </div>
-                <div className="pointer-events-none absolute -bottom-16 left-10 w-40 md:w-48">
+                <div className="skin-blood pointer-events-none absolute -bottom-16 left-10 w-40 md:w-48">
                     <BloodSlide label="№ 433" seed={22} rotate={6} className="w-full" />
                 </div>
-                <div className="pointer-events-none absolute -top-6 -right-10 w-36 md:w-40 max-[940px]:hidden">
+                <div className="skin-blood pointer-events-none absolute -top-6 -right-10 w-36 md:w-40 max-[940px]:hidden">
                     <BloodSlide label="Full-stack" seed={23} rotate={14} className="w-full" />
                 </div>
             </div>

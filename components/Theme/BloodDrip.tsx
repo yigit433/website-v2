@@ -1,4 +1,4 @@
-import { seeded } from "./random";
+import { dripPath, seeded } from "./random";
 
 type Props = {
   /** Number of drips hanging from the band. */
@@ -10,16 +10,6 @@ type Props = {
   band?: boolean;
   className?: string;
 };
-
-function dripPath(w: number, l: number) {
-  const neck = l - w * 1.05;
-  return [
-    `M0 0 H${w}`,
-    `C${w} ${l * 0.3} ${w * 0.8} ${l * 0.5} ${w * 0.84} ${neck}`,
-    `A${w / 2} ${w / 2} 0 1 1 ${w * 0.16} ${neck}`,
-    `C${w * 0.2} ${l * 0.5} 0 ${l * 0.3} 0 0 Z`,
-  ].join(" ");
-}
 
 /**
  * A band of blood with drips of varying length hanging from it.

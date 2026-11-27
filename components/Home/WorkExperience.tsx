@@ -16,6 +16,8 @@ import { formatMonth } from "@/lib/format_month";
 import CompanyLogo from "@/components/Home/CompanyLogo";
 import BloodDrip from "@/components/Theme/BloodDrip";
 import BloodDrop from "@/components/Theme/BloodDrop";
+import BrushStroke from "@/components/Theme/BrushStroke";
+import SmileyMark from "@/components/Theme/SmileyMark";
 
 const INITIAL_VISIBLE = 4;
 
@@ -85,9 +87,22 @@ function CompanyCard({ group, index }: { group: ExperienceGroup; index: number }
       className="relative"
     >
       {current && (
-        <span className="absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-[15px]" />
+        <>
+          <span className="skin-blood absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-[15px]" />
+          <span className="skin-not-blood absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-3" />
+        </>
       )}
-      <BloodDrop muted={!current} className="absolute left-[-35px] top-[9px] w-3.5 h-[19px]" />
+      {/* Timeline marker per skin: dot (Classic), blood drop (Dexter), smiley (The Mentalist) */}
+      <div
+        className={`skin-default absolute w-3 h-3 rounded-full left-[-34px] top-3 ring-4 ring-[color:var(--background)] ${
+          current ? "bg-[color:var(--accent)]" : "bg-[color:var(--color-grey)]"
+        }`}
+      />
+      <BloodDrop muted={!current} className="skin-blood absolute left-[-35px] top-[9px] w-3.5 h-[19px]" />
+      <SmileyMark
+        muted={!current}
+        className="skin-mentalist absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
+      />
 
       <div className="card card-hover p-5 sm:p-6 md:p-7">
         <div className="flex items-start gap-4">
@@ -130,7 +145,10 @@ export default function WorkExperience({ className = "" }: { className?: string 
       >
         {t("title")}
       </motion.h2>
-      <BloodDrip count={4} seed={51} maxLength={26} className="mb-8 h-7 w-28" />
+      <div className="mb-6 h-6">
+        <BloodDrip count={4} seed={51} maxLength={26} className="skin-blood h-7 w-28" />
+        <BrushStroke seed={52} className="skin-mentalist mt-1 h-3 w-28" />
+      </div>
 
       <ol className="relative border-l border-[color:var(--card-border)] pl-8 space-y-10">
         <AnimatePresence initial={false}>

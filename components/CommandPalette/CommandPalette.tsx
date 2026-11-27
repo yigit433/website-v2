@@ -15,9 +15,11 @@ import {
   Sun,
   Moon,
   Languages,
+  Palette,
   Search,
 } from "lucide-react";
 import { useLocale } from "next-intl";
+import { SKINS, useSkin } from "@/components/Theme/SkinProvider";
 
 interface Command {
   id: string;
@@ -75,7 +77,9 @@ export default function CommandPalette({
 }) {
   const t = useTranslations("CommandPalette");
   const navT = useTranslations("Navigation");
+  const skinT = useTranslations("Skins");
   const { theme, setTheme } = useTheme();
+  const { skin, setSkin } = useSkin();
   const router = useRouter();
   const pathname = usePathname();
   const locale = useLocale();
@@ -146,10 +150,18 @@ export default function CommandPalette({
           section: "actions" as const,
           action: () => router.push(pathname, { locale: loc }),
         })),
+      ...SKINS.filter((s) => s !== skin).map((s) => ({
+        id: `skin-${s}`,
+        icon: <Palette className="w-[18px] h-[18px]" />,
+        label: `${skinT("picker")} — ${skinT(`${s}.name`)}`,
+        keywords: `theme tema design skin dizi series show ${s} ${skinT(`${s}.name`)}`,
+        section: "actions" as const,
+        action: () => setSkin(s),
+      })),
     ];
 
     return [...nav, ...actions];
-  }, [navT, t, theme, locale, pathname, router, setTheme]);
+  }, [navT, t, skinT, theme, locale, pathname, router, setTheme, skin, setSkin]);
 
   const filtered = useMemo(() => {
     if (!query.trim()) return commands;

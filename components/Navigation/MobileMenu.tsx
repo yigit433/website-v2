@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import NavItem from "./NavItem";
 import LocaleSwitcher from "./LocaleSwitcher";
 import ThemeToggle from "./ThemeToggle";
+import SkinPicker from "@/components/Theme/SkinPicker";
 
 type Props = {
   routes: { name: string; to: string }[];
@@ -37,6 +38,9 @@ const MobileMenu = ({ routes, currentPath, closeMenu, router }: Props) => (
       <div className="mt-3 pt-3 flex items-center justify-between gap-3 border-t border-[color:var(--card-border)]">
         <LocaleSwitcher mobile />
         <ThemeToggle />
+      </div>
+      <div className="mt-3 pt-3 border-t border-[color:var(--card-border)]">
+        <SkinPicker mobile />
       </div>
     </nav>
   </motion.div>

@@ -10,6 +10,8 @@ import CommandPaletteProvider from "@/components/CommandPalette/CommandPalettePr
 import Footer from "@/components/Footer";
 import BloodSpatter from "@/components/Theme/BloodSpatter";
 import ClickSplatter from "@/components/Theme/ClickSplatter";
+import MentalistBackdrop from "@/components/Theme/MentalistBackdrop";
+import { SkinProvider, skinInitScript } from "@/components/Theme/SkinProvider";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -56,19 +58,26 @@ export default async function LocaleLayout({ children, params }: Props) {
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${caveat.variable}`}
     >
+      <head>
+        {/* Apply the saved show skin before first paint (no flash of Classic). */}
+        <script dangerouslySetInnerHTML={{ __html: skinInitScript }} />
+      </head>
       <body className="antialiased">
         <div className="noise-overlay" aria-hidden="true" />
-        <div className="plastic-overlay" aria-hidden="true" />
+        <div className="plastic-overlay skin-blood" aria-hidden="true" />
         <BloodSpatter />
+        <MentalistBackdrop />
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-            <ClickSplatter />
-            <Navbar />
-            <CommandPaletteProvider />
-            <main className="pt-24 pb-8 min-h-dvh">
-              <PageTransition>{children}</PageTransition>
-            </main>
-            <Footer />
+          <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+            <SkinProvider>
+              <ClickSplatter />
+              <Navbar />
+              <CommandPaletteProvider />
+              <main className="pt-24 pb-8 min-h-dvh">
+                <PageTransition>{children}</PageTransition>
+              </main>
+              <Footer />
+            </SkinProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

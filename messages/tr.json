@@ -268,6 +268,21 @@
   "ThemeToggle": {
     "label": "Tema değiştir"
   },
+  "Skins": {
+    "picker": "Tema seç",
+    "default": {
+      "name": "Klasik",
+      "description": "Sade, varsayılan görünüm"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Kan camları ve damlayan kan"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Kırmızı gülen yüz ve bir fincan çay"
+    }
+  },
   "TechStack": {
     "framerMotion": "React için güçlü animasyon kütüphanesi.",
     "react": "Kullanıcı arayüzleri oluşturmak için UI kütüphanesi.",

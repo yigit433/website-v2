@@ -15,7 +15,7 @@ export default function BloodSpatter() {
   return (
     <svg
       aria-hidden="true"
-      className="blood-spatter pointer-events-none fixed inset-0 -z-10 h-full w-full"
+      className="blood-spatter skin-blood pointer-events-none fixed inset-0 -z-10 h-full w-full"
       viewBox="0 0 1440 900"
       preserveAspectRatio="xMidYMid slice"
     >

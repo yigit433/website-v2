@@ -10,6 +10,7 @@ import DesktopMenu from "./DesktopMenu";
 import MobileMenu from "./MobileMenu";
 import ToggleButton from "./ToggleButton";
 import BloodDrop from "@/components/Theme/BloodDrop";
+import SmileyMark from "@/components/Theme/SmileyMark";
 
 const Navbar = () => {
   const [mobNavOpen, setMobNavOpen] = useState(false);
@@ -51,7 +52,8 @@ const Navbar = () => {
             className="display text-lg md:text-xl tracking-tight inline-flex items-center gap-2"
             style={{ color: "var(--foreground)" }}
           >
-            <BloodDrop className="w-3 h-4" />
+            <BloodDrop className="skin-blood w-3 h-4" />
+            <SmileyMark className="skin-mentalist w-[18px] h-[18px]" />
             {Config.siteName}
           </h1>
 

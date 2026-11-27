@@ -268,6 +268,21 @@
   "ThemeToggle": {
     "label": "Ndrysho temën"
   },
+  "Skins": {
+    "picker": "Zgjidh temën",
+    "default": {
+      "name": "Klasik",
+      "description": "Pamja e thjeshtë standarde"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Xhama mikroskopi me gjak dhe pika"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Një fytyrë e qeshur e kuqe dhe një filxhan çaj"
+    }
+  },
   "TechStack": {
     "framerMotion": "Bibliotekë e fuqishme animacionesh për React.",
     "react": "Bibliotekë UI për ndërtimin e ndërfaqeve të përdoruesit.",

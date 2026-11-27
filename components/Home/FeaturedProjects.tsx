@@ -8,6 +8,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { getFeaturedProjects } from "@/data/projects";
 import BloodDrip from "@/components/Theme/BloodDrip";
+import BrushStroke from "@/components/Theme/BrushStroke";
 
 export default function FeaturedProjects() {
   const tHome = useTranslations("Home");
@@ -29,7 +30,8 @@ export default function FeaturedProjects() {
           <h2 className="display text-3xl md:text-4xl text-balance">
             {tHome("featuredProjectsTitle")}
           </h2>
-          <BloodDrip count={4} seed={31} maxLength={26} className="h-7 w-28 -mt-1" />
+          <BloodDrip count={4} seed={31} maxLength={26} className="skin-blood h-7 w-28 -mt-1" />
+          <BrushStroke seed={32} className="skin-mentalist h-3 w-28" />
           <p className="text-[color:var(--muted-foreground)] text-sm md:text-base text-pretty">
             {tHome("featuredProjectsDescription")}
           </p>
@@ -67,7 +69,10 @@ export default function FeaturedProjects() {
               className="group block h-full"
             >
               <div className="relative overflow-hidden aspect-[16/9]">
-                <span aria-hidden="true" className="evidence-tag hand absolute right-3 top-3 z-10 rotate-3">
+                <span aria-hidden="true" className="skin-blood evidence-tag hand absolute right-3 top-3 z-10 rotate-3">
+                  № {String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-mentalist case-tag hand absolute right-3 top-0 z-10">
                   № {String(i + 1).padStart(2, "0")}
                 </span>
                 <Image

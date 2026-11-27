@@ -42,7 +42,10 @@ export default function ProjectCard({ project, index, wide = false, selectedTech
           wide ? "border-b md:border-b-0 md:border-r md:aspect-auto md:w-[56%] md:min-h-[340px]" : "border-b"
         }`}
       >
-        <span aria-hidden="true" className="evidence-tag hand absolute right-3 top-3 z-10 rotate-3">
+        <span aria-hidden="true" className="skin-blood evidence-tag hand absolute right-3 top-3 z-10 rotate-3">
+          № {String(index + 1).padStart(2, "0")}
+        </span>
+        <span aria-hidden="true" className="skin-mentalist case-tag hand absolute right-3 top-0 z-10">
           № {String(index + 1).padStart(2, "0")}
         </span>
         <Image

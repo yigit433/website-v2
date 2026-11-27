@@ -72,3 +72,14 @@ export function splatterShapes(rand: () => number, cx: number, cy: number, size:
   });
   return { main, drops, tails };
 }
+
+/** A single drip of width `w` and length `l`, hanging from y = 0. */
+export function dripPath(w: number, l: number): string {
+  const neck = l - w * 1.05;
+  return [
+    `M0 0 H${w}`,
+    `C${w} ${l * 0.3} ${w * 0.8} ${l * 0.5} ${w * 0.84} ${neck}`,
+    `A${w / 2} ${w / 2} 0 1 1 ${w * 0.16} ${neck}`,
+    `C${w * 0.2} ${l * 0.5} 0 ${l * 0.3} 0 0 Z`,
+  ].join(" ");
+}

@@ -3,18 +3,20 @@
 import { useEffect, useRef, useState } from "react";
 
 import { seeded, splatterShapes } from "./random";
+import PaintedSmiley from "./PaintedSmiley";
 
-type Splat = { id: number; x: number; y: number; seed: number; rot: number };
+type Mark = { id: number; x: number; y: number; seed: number; rot: number; kind: "splatter" | "smiley" };
 
 const LIFETIME_MS = 1100;
-const MAX_SPLATS = 6;
+const MAX_MARKS = 6;
 
 /**
- * Leaves a short-lived blood splatter wherever the visitor clicks.
- * Disabled for users who prefer reduced motion; never blocks clicks.
+ * Leaves a short-lived mark wherever the visitor clicks, depending on the
+ * active skin: a blood splatter (Dexter) or a painted smiley (The Mentalist).
+ * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
-  const [splats, setSplats] = useState<Splat[]>([]);
+  const [marks, setMarks] = useState<Mark[]>([]);
   const nextId = useRef(0);
 
   useEffect(() => {
@@ -22,17 +24,22 @@ export default function ClickSplatter() {
 
     const onPointerDown = (e: PointerEvent) => {
       if (reduced.matches || e.button !== 0) return;
+      const skin = document.documentElement.dataset.skin;
+      const kind = skin === "blood" ? "splatter" : skin === "mentalist" ? "smiley" : null;
+      if (!kind) return;
+
       const id = nextId.current++;
-      const splat: Splat = {
+      const mark: Mark = {
         id,
+        kind,
         x: e.clientX,
         y: e.clientY,
         seed: Math.floor(Math.random() * 1e9),
-        rot: Math.floor(Math.random() * 360),
+        rot: kind === "smiley" ? Math.floor(Math.random() * 30) - 15 : Math.floor(Math.random() * 360),
       };
-      setSplats((prev) => [...prev.slice(-(MAX_SPLATS - 1)), splat]);
+      setMarks((prev) => [...prev.slice(-(MAX_MARKS - 1)), mark]);
       window.setTimeout(() => {
-        setSplats((prev) => prev.filter((s) => s.id !== id));
+        setMarks((prev) => prev.filter((m) => m.id !== id));
       }, LIFETIME_MS);
     };
 
@@ -42,17 +49,27 @@ export default function ClickSplatter() {
 
   return (
     <>
-      {splats.map((s) => {
-        const { main, drops, tails } = splatterShapes(seeded(s.seed), 60, 60, 13);
+      {marks.map((m) => {
+        const style = { left: m.x, top: m.y, ["--rot" as string]: `${m.rot}deg` };
+
+        if (m.kind === "smiley") {
+          return (
+            <div key={m.id} aria-hidden="true" className="click-splatter w-12" style={style}>
+              <PaintedSmiley seed={m.seed} drips={false} className="w-full" />
+            </div>
+          );
+        }
+
+        const { main, drops, tails } = splatterShapes(seeded(m.seed), 60, 60, 13);
         return (
           <svg
-            key={s.id}
+            key={m.id}
             aria-hidden="true"
             className="click-splatter"
             width="120"
             height="120"
             viewBox="0 0 120 120"
-            style={{ left: s.x, top: s.y, ["--rot" as string]: `${s.rot}deg` }}
+            style={style}
           >
             <g style={{ fill: "var(--blood-bright)" }}>
               <path d={main} />

@@ -2,6 +2,7 @@ import NavItem from "./NavItem";
 import ThemeButton from "./ThemeToggle";
 import LocaleSwitcher from "./LocaleSwitcher";
 import CommandPaletteTrigger from "@/components/CommandPalette/CommandPaletteTrigger";
+import SkinPicker from "@/components/Theme/SkinPicker";
 
 type Props = {
   routes: { name: string; to: string }[];
@@ -17,6 +18,7 @@ const DesktopMenu = ({ routes, currentPath, router }: Props) => (
     <li className="mx-2 h-5 w-px bg-[color:var(--card-border)]" aria-hidden="true" />
     <CommandPaletteTrigger />
     <LocaleSwitcher />
+    <SkinPicker />
     <ThemeButton />
   </ul>
 );
