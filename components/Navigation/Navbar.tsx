@@ -12,6 +12,7 @@ import ToggleButton from "./ToggleButton";
 import BloodDrop from "@/components/Theme/BloodDrop";
 import SmileyMark from "@/components/Theme/SmileyMark";
 import PortalMark from "@/components/Theme/PortalMark";
+import SecretMark from "@/components/Games/SecretMark";
 import { FlaskConical } from "lucide-react";
 
 const Navbar = () => {
@@ -56,14 +57,21 @@ const Navbar = () => {
             className="display text-lg md:text-xl tracking-tight inline-flex items-center gap-2"
             style={{ color: "var(--foreground)" }}
           >
-            <BloodDrop className="skin-blood w-3 h-4" />
-            <SmileyMark className="skin-mentalist w-[18px] h-[18px]" />
-            <FlaskConical className="skin-chem w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={2} />
-            {/* Spun on a wrapper: Chrome only runs transform animations of
+            {/* Each mark hides the mini game (click it quickly a few times). */}
+            <SecretMark className="skin-blood">
+              <BloodDrop className="w-3 h-4" />
+            </SecretMark>
+            <SecretMark className="skin-mentalist">
+              <SmileyMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-chem">
+              <FlaskConical className="w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={2} />
+            </SecretMark>
+            {/* Spun on the wrapper: Chrome only runs transform animations of
                 HTML elements, not <svg>, on the compositor. */}
-            <span className="skin-portal portal-mark-spin inline-flex">
+            <SecretMark className="skin-portal portal-mark-spin">
               <PortalMark className="w-[18px] h-[18px]" />
-            </span>
+            </SecretMark>
             {Config.siteName}
           </h1>
 

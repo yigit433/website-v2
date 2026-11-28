@@ -19,7 +19,9 @@ import {
   Languages,
   Palette,
   Search,
+  Sparkles,
 } from "lucide-react";
+import { PALETTE_SECRETS, openEasterEgg } from "@/lib/easter-egg";
 import { useLocale } from "next-intl";
 import { SKINS, useSkin } from "@/components/Theme/SkinProvider";
 
@@ -30,6 +32,8 @@ interface Command {
   keywords: string;
   section: "navigation" | "actions";
   action: () => void;
+  /** Hidden unless the query is exactly one of these words. */
+  secret?: string[];
 }
 
 function CommandItem({
@@ -176,18 +180,27 @@ export default function CommandPalette({
         section: "actions" as const,
         action: () => setSkin(s),
       })),
+      {
+        id: "secret-game",
+        icon: <Sparkles className="w-[18px] h-[18px]" />,
+        label: t("secret"),
+        keywords: "",
+        section: "actions",
+        action: openEasterEgg,
+        secret: PALETTE_SECRETS,
+      },
     ];
 
     return [...nav, ...actions];
   }, [navT, t, skinT, theme, locale, pathname, router, setTheme, skin, setSkin]);
 
   const filtered = useMemo(() => {
-    if (!query.trim()) return commands;
-    const q = query.toLowerCase();
-    return commands.filter(
-      (cmd) =>
-        cmd.label.toLowerCase().includes(q) ||
-        cmd.keywords.toLowerCase().includes(q)
+    const q = query.trim().toLowerCase();
+    if (!q) return commands.filter((cmd) => !cmd.secret);
+    return commands.filter((cmd) =>
+      cmd.secret
+        ? cmd.secret.includes(q)
+        : cmd.label.toLowerCase().includes(q) || cmd.keywords.toLowerCase().includes(q)
     );
   }, [query, commands]);
 

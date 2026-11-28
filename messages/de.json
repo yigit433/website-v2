@@ -361,7 +361,8 @@
     "toggleLight": "Hellmodus aktivieren",
     "switchLocale": "Sprache wechseln",
     "navigate": "Navigieren",
-    "select": "Auswählen"
+    "select": "Auswählen",
+    "secret": "Du hast ein Geheimnis gefunden…"
   },
   "Footer": {
     "tagline": "Maßgeschneiderte Produkte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
@@ -424,5 +425,72 @@
     "pytorch": "Deep-Learning-Framework.",
     "scikitlearn": "Maschinelles Lernen in Python.",
     "r": "Sprache für statistische Berechnung und Grafiken."
+  },
+  "Games": {
+    "found": "Du hast ein Geheimnis gefunden",
+    "close": "Schließen",
+    "best": "Bestwert: {score}",
+    "playAgain": "Nochmal spielen",
+    "default": {
+      "title": "Hier ist nichts versteckt…",
+      "text": "…aber in den anderen Themes schon. Wähle eins, dort wartet das Geheimnis."
+    },
+    "blood": {
+      "title": "Blutspurenanalyse",
+      "intro": "Jeder Fleck ist in Flugrichtung gestreckt, sein Schweif zeigt von der Quelle weg. Schätze, wo das Blut herkam, und klicke auf die Wand.",
+      "keyboard": "Tastatur: mit den Pfeiltasten zielen, mit Enter markieren.",
+      "round": "Runde {n}/{total}",
+      "done": "Analyse abgeschlossen",
+      "total": "Gesamt: {score}/{max}",
+      "error": "Abweichung: {cm} cm",
+      "points": "+{points} Punkte",
+      "next": "Nächste Runde",
+      "finish": "Ergebnis ansehen",
+      "stats": "Mittlere Abweichung {mean} cm · Standardabweichung {sd} cm",
+      "wallLabel": "Eine blutbefleckte Wand. Markiere, wo das Blut herkam."
+    },
+    "mentalist": {
+      "title": "Deine Karte",
+      "pick": "Denk an eine Karte und verrate sie mir nicht. In welcher Spalte liegt sie?",
+      "again": "Gut. In welcher Spalte jetzt?",
+      "last": "Ein letztes Mal: welche Spalte?",
+      "thinking": "Ich denke nach…",
+      "column": "Spalte {n}",
+      "columnLabel": "Meine Karte ist in Spalte {n}",
+      "reveal": "Deine Karte ist {card}.",
+      "how": "Wie hast du das gemacht?",
+      "explain": "Jedes Mal habe ich deine Spalte in die Mitte gelegt und neu ausgeteilt. Nach drei Runden landet deine Karte immer genau in der Mitte der 21, als elfte Karte. Kein Gedankenlesen, nur Mathematik."
+    },
+    "chem": {
+      "title": "Elementwörter",
+      "intro": "Zerlege das Wort in Symbole des Periodensystems. Tippe auf einen Buchstaben, um ihn mit dem nächsten zu verbinden; tippe auf ein verbundenes Feld, um es zu trennen. Du hast 60 Sekunden.",
+      "start": "Los",
+      "time": "{s} s",
+      "score": "Punkte: {score}",
+      "skip": "Überspringen",
+      "solved": "Gelöst!",
+      "over": "Zeit abgelaufen: {score} Punkte",
+      "freeLabel": "Probier dein eigenes Wort",
+      "freePlaceholder": "z. B. Banane",
+      "cannot": "Dieses Wort lässt sich nicht mit Elementen schreiben.",
+      "tileLabel": "{symbol}, Ordnungszahl {n}"
+    },
+    "portal": {
+      "title": "Portalschuss",
+      "intro": "Der Ball fällt in das grüne Portal und kommt mit gleicher Geschwindigkeit aus deinem heraus. Setze dein Ausgangsportal in die gestrichelte Zone, ziele durch Ziehen und bring den Ball ins Ziel.",
+      "keyboard": "Tastatur: Pfeiltasten verschieben, A/D drehen, Leertaste schießt.",
+      "level": "Level {n}/{total}",
+      "done": "Alle Level geschafft",
+      "total": "Gesamt: {score}/{max}",
+      "launch": "Abschießen",
+      "success": "Treffer! +{points}",
+      "crash": "Er ist gegen einen Felsen geprallt.",
+      "fell": "Er ist ins Nichts gefallen.",
+      "lost": "Der Ball ist verschwunden.",
+      "retry": "Nochmal versuchen",
+      "next": "Nächstes Level",
+      "finish": "Ergebnis ansehen",
+      "canvasLabel": "Portal-Spielfeld: grünes Eingangsportal, gestrichelte Zone und das Ziel."
+    }
   }
 }

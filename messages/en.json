@@ -361,7 +361,8 @@
     "toggleLight": "Switch to Light Mode",
     "switchLocale": "Switch Language",
     "navigate": "Navigate",
-    "select": "Select"
+    "select": "Select",
+    "secret": "You found a secret…"
   },
   "Footer": {
     "tagline": "Building tailor-made products at the intersection of full-stack engineering and data.",
@@ -424,5 +425,72 @@
     "pytorch": "Deep learning framework.",
     "scikitlearn": "Machine learning in Python.",
     "r": "Statistical computing and graphics language."
+  },
+  "Games": {
+    "found": "You found a secret",
+    "close": "Close",
+    "best": "Best: {score}",
+    "playAgain": "Play again",
+    "default": {
+      "title": "Nothing hidden here…",
+      "text": "…but the other themes have something. Pick one and the secret is waiting."
+    },
+    "blood": {
+      "title": "Bloodstain Analysis",
+      "intro": "Each stain stretches the way the blood flew, and its tail points away from the source. Guess where the blood came from and click the wall.",
+      "keyboard": "Keyboard: aim with the arrows, mark with Enter.",
+      "round": "Round {n}/{total}",
+      "done": "Analysis complete",
+      "total": "Total: {score}/{max}",
+      "error": "Off by {cm} cm",
+      "points": "+{points} points",
+      "next": "Next round",
+      "finish": "See result",
+      "stats": "Mean error {mean} cm · standard deviation {sd} cm",
+      "wallLabel": "A bloodstained wall. Mark where the blood came from."
+    },
+    "mentalist": {
+      "title": "The Card You're Thinking Of",
+      "pick": "Think of a card and don't tell me. Which column is it in?",
+      "again": "Good. Which column now?",
+      "last": "Last time: which column?",
+      "thinking": "Thinking…",
+      "column": "Column {n}",
+      "columnLabel": "My card is in column {n}",
+      "reveal": "Your card is {card}.",
+      "how": "How did you do that?",
+      "explain": "Each time, I put the column you picked in the middle and dealt the cards again. After three rounds your card always lands in the very middle of the 21, as the 11th card. Not mind reading, just maths."
+    },
+    "chem": {
+      "title": "Element Words",
+      "intro": "Split the word into periodic table symbols. Tap a letter to join it with the next; tap a joined tile to split it. You have 60 seconds.",
+      "start": "Start",
+      "time": "{s} s",
+      "score": "Score: {score}",
+      "skip": "Skip",
+      "solved": "Solved!",
+      "over": "Time's up: {score} points",
+      "freeLabel": "Try your own word",
+      "freePlaceholder": "e.g. Bacon",
+      "cannot": "This word can't be written with elements.",
+      "tileLabel": "{symbol}, atomic number {n}"
+    },
+    "portal": {
+      "title": "Portal Shot",
+      "intro": "The ball drops into the green portal and comes out of yours at the same speed. Put your exit portal in the dashed zone, drag to aim and get the ball to the target.",
+      "keyboard": "Keyboard: move with the arrows, turn with A/D, launch with Space.",
+      "level": "Level {n}/{total}",
+      "done": "All levels cleared",
+      "total": "Total: {score}/{max}",
+      "launch": "Launch",
+      "success": "Hit! +{points}",
+      "crash": "It hit a rock.",
+      "fell": "It fell into the void.",
+      "lost": "The ball got lost.",
+      "retry": "Try again",
+      "next": "Next level",
+      "finish": "See result",
+      "canvasLabel": "Portal playing field: green entry portal, dashed placement zone and the target."
+    }
   }
 }

@@ -11,6 +11,7 @@ import Footer from "@/components/Footer";
 import BloodSpatter from "@/components/Theme/BloodSpatter";
 import ClickSplatter from "@/components/Theme/ClickSplatter";
 import RouteTransition from "@/components/Theme/RouteTransition";
+import EasterEgg from "@/components/Games/EasterEgg";
 import MentalistBackdrop from "@/components/Theme/MentalistBackdrop";
 import ChemBackdrop from "@/components/Theme/ChemBackdrop";
 import PortalBackdrop from "@/components/Theme/PortalBackdrop";
@@ -79,6 +80,7 @@ export default async function LocaleLayout({ children, params }: Props) {
               <RouteTransition />
               <Navbar />
               <CommandPaletteProvider />
+              <EasterEgg />
               <main className="pt-24 pb-8 min-h-dvh">
                 <PageTransition>{children}</PageTransition>
               </main>

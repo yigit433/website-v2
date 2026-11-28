@@ -361,7 +361,8 @@
     "toggleLight": "Kalo në Modalitetin e Ndritshëm",
     "switchLocale": "Ndrysho Gjuhën",
     "navigate": "Navigo",
-    "select": "Zgjidh"
+    "select": "Zgjidh",
+    "secret": "Gjete një sekret…"
   },
   "Footer": {
     "tagline": "Ndërtoj produkte të personalizuara në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
@@ -424,5 +425,72 @@
     "pytorch": "Framework për mësimin e thellë.",
     "scikitlearn": "Mësimi i makinerisë në Python.",
     "r": "Gjuhë për llogaritje statistikore dhe grafikë."
+  },
+  "Games": {
+    "found": "Gjete një sekret",
+    "close": "Mbyll",
+    "best": "Më i miri: {score}",
+    "playAgain": "Luaj përsëri",
+    "default": {
+      "title": "Këtu s'ka asgjë të fshehur…",
+      "text": "…por temat e tjera kanë. Zgjidh një, sekreti të pret atje."
+    },
+    "blood": {
+      "title": "Analiza e njollave të gjakut",
+      "intro": "Çdo njollë zgjatet në drejtimin ku fluturoi gjaku dhe bishti i saj tregon larg burimit. Gjej nga erdhi gjaku dhe kliko murin.",
+      "keyboard": "Tastiera: synoje me shigjetat, shëno me Enter.",
+      "round": "Raundi {n}/{total}",
+      "done": "Analiza përfundoi",
+      "total": "Gjithsej: {score}/{max}",
+      "error": "Gabimi: {cm} cm",
+      "points": "+{points} pikë",
+      "next": "Raundi tjetër",
+      "finish": "Shiko rezultatin",
+      "stats": "Gabimi mesatar {mean} cm · devijimi standard {sd} cm",
+      "wallLabel": "Një mur me njolla gjaku. Shëno nga erdhi gjaku."
+    },
+    "mentalist": {
+      "title": "Karta në mendjen tënde",
+      "pick": "Mendo një kartë dhe mos ma thuaj. Në cilën kolonë është?",
+      "again": "Mirë. Në cilën kolonë tani?",
+      "last": "Hera e fundit: cila kolonë?",
+      "thinking": "Po mendoj…",
+      "column": "Kolona {n}",
+      "columnLabel": "Karta ime është në kolonën {n}",
+      "reveal": "Karta jote është {card}.",
+      "how": "Si e bëre?",
+      "explain": "Çdo herë e vura kolonën që zgjodhe në mes dhe i shpërndava kartat përsëri. Pas tre raundesh karta jote bie gjithmonë në mes të 21 kartave, e 11-ta. Jo lexim mendjesh, thjesht matematikë."
+    },
+    "chem": {
+      "title": "Fjalë me elemente",
+      "intro": "Ndaje fjalën në simbole të tabelës periodike. Prek një shkronjë për ta bashkuar me tjetrën; prek një pllakë të bashkuar për ta ndarë. Ke 60 sekonda.",
+      "start": "Fillo",
+      "time": "{s} s",
+      "score": "Pikë: {score}",
+      "skip": "Kalo",
+      "solved": "U zgjidh!",
+      "over": "Koha mbaroi: {score} pikë",
+      "freeLabel": "Provo fjalën tënde",
+      "freePlaceholder": "p.sh. Banane",
+      "cannot": "Kjo fjalë nuk mund të shkruhet me elemente.",
+      "tileLabel": "{symbol}, numri atomik {n}"
+    },
+    "portal": {
+      "title": "Gjuajtje me portal",
+      "intro": "Topi bie në portalin e gjelbër dhe del nga portali yt me të njëjtën shpejtësi. Vendose portalin e daljes në zonën me vija, tërhiq për të synuar dhe çoje topin te shenja.",
+      "keyboard": "Tastiera: lëviz me shigjetat, rrotullo me A/D, gjuaj me Hapësirë.",
+      "level": "Niveli {n}/{total}",
+      "done": "Të gjitha nivelet u kaluan",
+      "total": "Gjithsej: {score}/{max}",
+      "launch": "Gjuaj",
+      "success": "Goditje! +{points}",
+      "crash": "U përplas me një shkëmb.",
+      "fell": "Ra në boshllëk.",
+      "lost": "Topi humbi.",
+      "retry": "Provo përsëri",
+      "next": "Niveli tjetër",
+      "finish": "Shiko rezultatin",
+      "canvasLabel": "Fusha e lojës me portale: portali i gjelbër i hyrjes, zona me vija dhe shenja."
+    }
   }
 }

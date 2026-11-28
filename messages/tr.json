@@ -361,7 +361,8 @@
     "toggleLight": "Aydınlık Moda Geç",
     "switchLocale": "Dil Değiştir",
     "navigate": "Gezin",
-    "select": "Seç"
+    "select": "Seç",
+    "secret": "Bir sır buldun…"
   },
   "Footer": {
     "tagline": "Full-stack mühendislik ve veri alanında ihtiyaca özel ürünler geliştiriyorum.",
@@ -424,5 +425,72 @@
     "pytorch": "Derin öğrenme framework'ü.",
     "scikitlearn": "Python'da makine öğrenimi.",
     "r": "İstatistiksel hesaplama ve grafik dili."
+  },
+  "Games": {
+    "found": "Bir sır buldun",
+    "close": "Kapat",
+    "best": "En iyi: {score}",
+    "playAgain": "Tekrar oyna",
+    "default": {
+      "title": "Burada saklı bir şey yok…",
+      "text": "…ama diğer temalarda var. Birini seç, sır orada seni bekliyor."
+    },
+    "blood": {
+      "title": "Kan İzi Analizi",
+      "intro": "Her leke, kanın uçtuğu yönde uzar; kuyruğu kaynağın tersini gösterir. Kanın çıktığı noktayı tahmin et ve duvara tıkla.",
+      "keyboard": "Klavye: oklarla nişan al, Enter ile işaretle.",
+      "round": "Tur {n}/{total}",
+      "done": "Analiz tamamlandı",
+      "total": "Toplam: {score}/{max}",
+      "error": "Hata: {cm} cm",
+      "points": "+{points} puan",
+      "next": "Sonraki tur",
+      "finish": "Sonucu gör",
+      "stats": "Ortalama hata {mean} cm · standart sapma {sd} cm",
+      "wallLabel": "Kan lekeli duvar. Kanın çıktığı noktayı işaretle."
+    },
+    "mentalist": {
+      "title": "Aklındaki Kart",
+      "pick": "Aklından bir kart tut, bana söyleme. Kartın hangi sütunda?",
+      "again": "Güzel. Şimdi hangi sütunda?",
+      "last": "Son kez: hangi sütunda?",
+      "thinking": "Düşünüyorum…",
+      "column": "{n}. sütun",
+      "columnLabel": "Kartım {n}. sütunda",
+      "reveal": "Kartın {card}.",
+      "how": "Nasıl yaptın?",
+      "explain": "Her seferinde seçtiğin sütunu ortaya koyup kartları yeniden dağıttım. Üç turdan sonra kartın hep 21 kartın tam ortasına, 11. sıraya düşer. Akıl okuma değil, matematik."
+    },
+    "chem": {
+      "title": "Element Kelimeleri",
+      "intro": "Kelimeyi periyodik tablo sembollerine böl. Bir harfe dokun, yanındakiyle birleşsin; birleşik karoya dokun, ayrılsın. 60 saniyen var.",
+      "start": "Başla",
+      "time": "{s} sn",
+      "score": "Skor: {score}",
+      "skip": "Geç",
+      "solved": "Çözüldü!",
+      "over": "Süre doldu: {score} puan",
+      "freeLabel": "Kendi kelimeni dene",
+      "freePlaceholder": "ör. Kobay",
+      "cannot": "Bu kelime elementlerle yazılamıyor.",
+      "tileLabel": "{symbol}, atom numarası {n}"
+    },
+    "portal": {
+      "title": "Portal Atışı",
+      "intro": "Top yeşil portala düşer, senin portalından aynı hızla çıkar. Çıkış portalını kesikli alana koy, sürükleyerek nişan al ve topu hedefe ulaştır.",
+      "keyboard": "Klavye: oklarla taşı, A/D ile döndür, Boşluk ile fırlat.",
+      "level": "Bölüm {n}/{total}",
+      "done": "Bütün bölümler bitti",
+      "total": "Toplam: {score}/{max}",
+      "launch": "Fırlat",
+      "success": "İsabet! +{points}",
+      "crash": "Kayaya çarptı.",
+      "fell": "Boşluğa düştü.",
+      "lost": "Top kayboldu.",
+      "retry": "Tekrar dene",
+      "next": "Sonraki bölüm",
+      "finish": "Sonucu gör",
+      "canvasLabel": "Portal oyun alanı: yeşil giriş portalı, kesikli yerleştirme alanı ve hedef."
+    }
   }
 }
