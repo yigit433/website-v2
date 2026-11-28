@@ -15,22 +15,38 @@ export default function PortalBackdrop() {
 
   return (
     <div aria-hidden="true" className="skin-portal">
+      {/* Still stars: painted once. */}
       <svg
         className="portal-stars pointer-events-none fixed inset-0 -z-10 h-full w-full"
         viewBox="0 0 1440 900"
         preserveAspectRatio="xMidYMid slice"
       >
-        {stars.map((s, i) => (
-          <circle
-            key={i}
-            cx={s.cx}
-            cy={s.cy}
-            r={s.r}
-            className={s.twinkle ? "star-twinkle" : undefined}
-            style={s.twinkle ? { animationDelay: `${s.delay}s` } : undefined}
-          />
-        ))}
+        {stars
+          .filter((s) => !s.twinkle)
+          .map((s, i) => (
+            <circle key={i} cx={s.cx} cy={s.cy} r={s.r} />
+          ))}
       </svg>
+      {/* Twinkling stars are tiny HTML dots: fading one is a compositor
+          opacity change, while fading a <circle> would repaint the whole
+          full-screen SVG on every frame. */}
+      <div className="portal-stars pointer-events-none fixed inset-0 -z-10">
+        {stars
+          .filter((s) => s.twinkle)
+          .map((s, i) => (
+            <span
+              key={i}
+              className="star-twinkle absolute rounded-full bg-current"
+              style={{
+                left: `${(s.cx / 1440) * 100}%`,
+                top: `${(s.cy / 900) * 100}%`,
+                width: s.r * 2,
+                height: s.r * 2,
+                animationDelay: `${s.delay}s`,
+              }}
+            />
+          ))}
+      </div>
 
       <svg
         className="planet-watermark pointer-events-none fixed bottom-6 left-4 -z-10 w-[min(34vw,340px)]"

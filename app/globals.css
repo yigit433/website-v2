@@ -1132,14 +1132,9 @@ body::before {
 
 /* ── Rick and Morty art ───────────────────────────────────────────────── */
 
-/* Portal: arms swirl fast, the rims drift slowly the other way */
-.portal-swirl,
-.portal-wobble,
-.portal-wobble-reverse {
-  transform-box: view-box;
-  transform-origin: center;
-}
-
+/* Portal: arms swirl fast, the rims drift slowly the other way. Each is a
+   whole stacked <svg> (see Portal.tsx), so the compositor rotates it without
+   repainting. */
 .portal-swirl {
   animation: portal-spin 9s linear infinite;
 }
@@ -1670,10 +1665,37 @@ body::before {
   }
 }
 
-/* Rick and Morty: a portal opens at the click, swallows the screen, then closes */
+/* Rick and Morty: a portal snaps open at the click and its light floods the
+   screen; on reveal the light fades and the portal closes. Only opacity and
+   transform animate, on layers no bigger than the viewport (a portal scaled up
+   to cover the screen was a ~190 MB layer at 2x and stuttered). */
+.rt-portal-flood {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at var(--rt-x) var(--rt-y),
+    #f6ffdc 0,
+    #d4f77c 9vmax,
+    #8fd44a 24vmax,
+    #3f9e35 50vmax,
+    #123f1d 100vmax
+  );
+  /* Fade only: scaling this full-screen layer from the click showed its
+     rectangular edges mid-animation. */
+  will-change: opacity;
+  animation: rt-fade-in 0.42s cubic-bezier(0.4, 0, 0.2, 1) 0.16s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-portal-flood {
+  animation: rt-fade-out 0.45s ease-in both;
+}
+
 .rt-portal {
   position: absolute;
-  animation: rt-portal-in 0.6s cubic-bezier(0.6, 0, 0.2, 1) both;
+  width: min(90vmin, 760px);
+  translate: -50% -50%;
+  will-change: transform;
+  animation: rt-portal-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 .rt-portal-spin {
@@ -1681,12 +1703,12 @@ body::before {
 }
 
 .route-transition[data-phase="reveal"] .rt-portal {
-  animation: rt-portal-out 0.65s cubic-bezier(0.6, 0, 0.2, 1) both;
+  animation: rt-portal-out 0.6s cubic-bezier(0.6, 0, 0.2, 1) both;
 }
 
 @keyframes rt-portal-in {
   from {
-    transform: scale(0.02) rotate(-200deg);
+    transform: scale(0) rotate(-200deg);
   }
   to {
     transform: scale(1) rotate(0deg);

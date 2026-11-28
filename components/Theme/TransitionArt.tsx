@@ -117,19 +117,22 @@ function ChemArt({ vw, vh }: ArtProps) {
   );
 }
 
-/** Rick and Morty: a portal opens where you clicked and swallows the screen. */
-function PortalArt({ vw, vh, x, y, seed }: ArtProps) {
-  // The portal's body is ~36% of its width (minus rim wobble); size it so the
-  // body reaches the farthest corner from the click.
-  const reach = Math.hypot(Math.max(x, vw - x), Math.max(y, vh - y));
-  const size = Math.ceil(reach * 2.96);
-
+/**
+ * Rick and Morty: a portal snaps open where you clicked and its green light
+ * floods the screen (the flood is centred on the click via --rt-x/--rt-y).
+ * The portal keeps a fixed, modest size: scaling it up to cover the screen
+ * made a layer of several thousand pixels that stuttered even on fast GPUs.
+ */
+function PortalArt({ x, y, seed }: ArtProps) {
   return (
-    <div className="rt-portal" style={{ left: x, top: y, width: size, height: size, marginLeft: -size / 2, marginTop: -size / 2 }}>
-      <div className="rt-portal-spin h-full w-full">
-        <Portal seed={seed} arms={7} animated={false} className="h-full w-full" />
+    <>
+      <div className="rt-portal-flood" />
+      <div className="rt-portal" style={{ left: x, top: y }}>
+        <div className="rt-portal-spin">
+          <Portal seed={seed} arms={7} animated={false} className="w-full" />
+        </div>
       </div>
-    </div>
+    </>
   );
 }
 
