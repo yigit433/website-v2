@@ -462,18 +462,28 @@
       "explain": "Her seferinde seçtiğin sütunu ortaya koyup kartları yeniden dağıttım. Üç turdan sonra kartın hep 21 kartın tam ortasına, 11. sıraya düşer. Akıl okuma değil, matematik."
     },
     "chem": {
-      "title": "Element Kelimeleri",
-      "intro": "Kelimeyi periyodik tablo sembollerine böl. Bir harfe dokun, yanındakiyle birleşsin; birleşik karoya dokun, ayrılsın. 60 saniyen var.",
+      "title": "Sentez",
+      "intro": "Tarifteki atomları şişeyle yakala ve molekülü tamamla. Tarifte olmayan ya da fazladan gelen bir atom şişeyi kirletir; 3 hakkın var. Her molekülde atomlar hızlanır. Altın Ld'yi kaçırma!",
+      "controls": "Şişeyi fareyle ya da parmağınla sürükle; klavyede ← → ya da A / D.",
       "start": "Başla",
-      "time": "{s} sn",
+      "target": "Hedef #{n}",
       "score": "Skor: {score}",
-      "skip": "Geç",
-      "solved": "Çözüldü!",
-      "over": "Süre doldu: {score} puan",
-      "freeLabel": "Kendi kelimeni dene",
-      "freePlaceholder": "ör. Kobay",
-      "cannot": "Bu kelime elementlerle yazılamıyor.",
-      "tileLabel": "{symbol}, atom numarası {n}"
+      "lives": "{n} hak kaldı",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Şişe kirlendi!",
+      "result": "{score} puan · {n} molekül",
+      "canvasLabel": "Laboratuvar: yukarıdan düşen element karoları ve alttaki şişe",
+      "molecules": {
+        "water": "su",
+        "salt": "sofra tuzu",
+        "carbonDioxide": "karbondioksit",
+        "ammonia": "amonyak",
+        "methane": "metan",
+        "limestone": "kireç taşı",
+        "bakingSoda": "karbonat",
+        "sulfuricAcid": "sülfürik asit"
+      }
     },
     "portal": {
       "title": "Portal Atışı",

@@ -462,18 +462,28 @@
       "explain": "Çdo herë e vura kolonën që zgjodhe në mes dhe i shpërndava kartat përsëri. Pas tre raundesh karta jote bie gjithmonë në mes të 21 kartave, e 11-ta. Jo lexim mendjesh, thjesht matematikë."
     },
     "chem": {
-      "title": "Fjalë me elemente",
-      "intro": "Ndaje fjalën në simbole të tabelës periodike. Prek një shkronjë për ta bashkuar me tjetrën; prek një pllakë të bashkuar për ta ndarë. Ke 60 sekonda.",
+      "title": "Sinteza",
+      "intro": "Kap atomet e recetës me balonën tënde dhe plotëso molekulën. Një atom që nuk është në recetë, ose një më tepër, e ndot balonën; ke 3 jetë. Me çdo molekulë atomet bien më shpejt. Mos e humb Ld-në e artë!",
+      "controls": "Tërhiq balonën me mi ose me gisht; në tastierë ← → ose A / D.",
       "start": "Fillo",
-      "time": "{s} s",
+      "target": "Objektivi #{n}",
       "score": "Pikë: {score}",
-      "skip": "Kalo",
-      "solved": "U zgjidh!",
-      "over": "Koha mbaroi: {score} pikë",
-      "freeLabel": "Provo fjalën tënde",
-      "freePlaceholder": "p.sh. Banane",
-      "cannot": "Kjo fjalë nuk mund të shkruhet me elemente.",
-      "tileLabel": "{symbol}, numri atomik {n}"
+      "lives": "Të kanë mbetur {n} jetë",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Balona u ndot!",
+      "result": "{score} pikë · {n} molekula",
+      "canvasLabel": "Laboratori: pllaka elementesh që bien nga lart dhe balona poshtë",
+      "molecules": {
+        "water": "ujë",
+        "salt": "kripë guzhine",
+        "carbonDioxide": "dioksid karboni",
+        "ammonia": "amoniak",
+        "methane": "metan",
+        "limestone": "gur gëlqeror",
+        "bakingSoda": "sodë buke",
+        "sulfuricAcid": "acid sulfurik"
+      }
     },
     "portal": {
       "title": "Gjuajtje me portal",

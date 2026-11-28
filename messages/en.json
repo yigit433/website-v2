@@ -462,18 +462,28 @@
       "explain": "Each time, I put the column you picked in the middle and dealt the cards again. After three rounds your card always lands in the very middle of the 21, as the 11th card. Not mind reading, just maths."
     },
     "chem": {
-      "title": "Element Words",
-      "intro": "Split the word into periodic table symbols. Tap a letter to join it with the next; tap a joined tile to split it. You have 60 seconds.",
+      "title": "Synthesis",
+      "intro": "Catch the recipe's atoms in your flask to complete the molecule. An atom that isn't in the recipe, or one too many, contaminates the flask; you have 3 lives. Atoms speed up with every molecule. Don't miss the golden Ld!",
+      "controls": "Drag the flask with the mouse or your finger; on a keyboard, ← → or A / D.",
       "start": "Start",
-      "time": "{s} s",
+      "target": "Target #{n}",
       "score": "Score: {score}",
-      "skip": "Skip",
-      "solved": "Solved!",
-      "over": "Time's up: {score} points",
-      "freeLabel": "Try your own word",
-      "freePlaceholder": "e.g. Bacon",
-      "cannot": "This word can't be written with elements.",
-      "tileLabel": "{symbol}, atomic number {n}"
+      "lives": "{n} lives left",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Flask contaminated!",
+      "result": "{score} points · {n} molecules",
+      "canvasLabel": "Lab: element tiles falling from above and the flask below",
+      "molecules": {
+        "water": "water",
+        "salt": "table salt",
+        "carbonDioxide": "carbon dioxide",
+        "ammonia": "ammonia",
+        "methane": "methane",
+        "limestone": "limestone",
+        "bakingSoda": "baking soda",
+        "sulfuricAcid": "sulfuric acid"
+      }
     },
     "portal": {
       "title": "Portal Shot",

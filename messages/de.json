@@ -462,18 +462,28 @@
       "explain": "Jedes Mal habe ich deine Spalte in die Mitte gelegt und neu ausgeteilt. Nach drei Runden landet deine Karte immer genau in der Mitte der 21, als elfte Karte. Kein Gedankenlesen, nur Mathematik."
     },
     "chem": {
-      "title": "Elementwörter",
-      "intro": "Zerlege das Wort in Symbole des Periodensystems. Tippe auf einen Buchstaben, um ihn mit dem nächsten zu verbinden; tippe auf ein verbundenes Feld, um es zu trennen. Du hast 60 Sekunden.",
+      "title": "Synthese",
+      "intro": "Fang die Atome des Rezepts mit deinem Kolben und vervollständige das Molekül. Ein Atom, das nicht im Rezept steht oder eins zu viel ist, verunreinigt den Kolben; du hast 3 Leben. Mit jedem Molekül fallen die Atome schneller. Verpass das goldene Ld nicht!",
+      "controls": "Zieh den Kolben mit der Maus oder dem Finger; auf der Tastatur ← → oder A / D.",
       "start": "Los",
-      "time": "{s} s",
+      "target": "Ziel #{n}",
       "score": "Punkte: {score}",
-      "skip": "Überspringen",
-      "solved": "Gelöst!",
-      "over": "Zeit abgelaufen: {score} Punkte",
-      "freeLabel": "Probier dein eigenes Wort",
-      "freePlaceholder": "z. B. Banane",
-      "cannot": "Dieses Wort lässt sich nicht mit Elementen schreiben.",
-      "tileLabel": "{symbol}, Ordnungszahl {n}"
+      "lives": "Noch {n} Leben",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Kolben verunreinigt!",
+      "result": "{score} Punkte · {n} Moleküle",
+      "canvasLabel": "Labor: fallende Elementkacheln und der Kolben unten",
+      "molecules": {
+        "water": "Wasser",
+        "salt": "Kochsalz",
+        "carbonDioxide": "Kohlendioxid",
+        "ammonia": "Ammoniak",
+        "methane": "Methan",
+        "limestone": "Kalkstein",
+        "bakingSoda": "Natron",
+        "sulfuricAcid": "Schwefelsäure"
+      }
     },
     "portal": {
       "title": "Portalschuss",

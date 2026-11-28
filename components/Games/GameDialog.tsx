@@ -15,7 +15,7 @@ const Loading = () => <div className="h-72" aria-hidden="true" />;
 const GAMES: Partial<Record<Skin, ComponentType>> = {
   blood: dynamic(() => import("./SpatterGame"), { ssr: false, loading: Loading }),
   mentalist: dynamic(() => import("./CardTrick"), { ssr: false, loading: Loading }),
-  chem: dynamic(() => import("./ElementWords"), { ssr: false, loading: Loading }),
+  chem: dynamic(() => import("./SynthesisGame"), { ssr: false, loading: Loading }),
   portal: dynamic(() => import("./PortalShot"), { ssr: false, loading: Loading }),
 };
 
