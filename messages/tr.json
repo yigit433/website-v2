@@ -397,6 +397,10 @@
     "portal": {
       "name": "Rick and Morty",
       "description": "Portallar, uzay ve uçan daire"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Kırmızı ışın kılıcı ve yıldızlar"
     }
   },
   "TechStack": {
@@ -501,6 +505,18 @@
       "next": "Sonraki bölüm",
       "finish": "Sonucu gör",
       "canvasLabel": "Portal oyun alanı: yeşil giriş portalı, kesikli yerleştirme alanı ve hedef."
+    },
+    "sith": {
+      "title": "Kristal Muhafızı",
+      "intro": "Ortadaki kristali her yönden gelen lazerlere karşı koru. Kılıcını çevir; lazer kılıca çarpınca geri seker. Art arda yansıttıkça çarpan büyür, 3 isabette kristal çatlar.",
+      "controls": "Kılıcı fareyle ya da parmağınla çevir; klavyede ← → ya da A / D.",
+      "start": "Başla",
+      "score": "Skor: {score}",
+      "combo": "×{n}",
+      "lives": "{n} can kaldı",
+      "over": "Kristal çatladı!",
+      "result": "{score} puan · {n} yansıtma",
+      "canvasLabel": "Ortada bir kristal, çevresinde kılıç ve dışarıdan gelen lazerler"
     }
   }
 }

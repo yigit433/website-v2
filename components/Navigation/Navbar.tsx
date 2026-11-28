@@ -13,6 +13,7 @@ import BloodDrop from "@/components/Theme/BloodDrop";
 import SmileyMark from "@/components/Theme/SmileyMark";
 import PortalMark from "@/components/Theme/PortalMark";
 import SecretMark from "@/components/Games/SecretMark";
+import SaberMark from "@/components/Theme/SaberMark";
 import { FlaskConical } from "lucide-react";
 
 const Navbar = () => {
@@ -71,6 +72,9 @@ const Navbar = () => {
                 HTML elements, not <svg>, on the compositor. */}
             <SecretMark className="skin-portal portal-mark-spin">
               <PortalMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-sith">
+              <SaberMark className="w-[18px] h-[18px]" />
             </SecretMark>
             {Config.siteName}
           </h1>

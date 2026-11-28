@@ -9,6 +9,7 @@ import BloodSlide from "@/components/Theme/BloodSlide";
 import PaintedSmiley from "@/components/Theme/PaintedSmiley";
 import ElementTile from "@/components/Theme/ElementTile";
 import Portal from "@/components/Theme/Portal";
+import Saber from "@/components/Theme/Saber";
 
 export default function NotFoundPage() {
   const t = useTranslations("NotFound");
@@ -32,6 +33,11 @@ export default function NotFoundPage() {
         <span aria-hidden="true" className="dimension-tag hand absolute -bottom-1 -right-6 rotate-6">
           C-404
         </span>
+      </div>
+      {/* Star Wars: a damaged blade that keeps sputtering out. */}
+      <div className="skin-sith flex flex-col items-center gap-4">
+        <Saber flicker className="h-4 w-60 md:w-72 -rotate-6" />
+        <span aria-hidden="true" className="sith-tag">TK-404</span>
       </div>
       <motion.p
         initial={{ opacity: 0, y: 12 }}

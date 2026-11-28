@@ -397,6 +397,10 @@
     "portal": {
       "name": "Rick and Morty",
       "description": "Portale, hapësirë dhe një disk fluturues"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Teh i kuq energjie dhe yje"
     }
   },
   "TechStack": {
@@ -501,6 +505,18 @@
       "next": "Niveli tjetër",
       "finish": "Shiko rezultatin",
       "canvasLabel": "Fusha e lojës me portale: portali i gjelbër i hyrjes, zona me vija dhe shenja."
+    },
+    "sith": {
+      "title": "Roja e kristalit",
+      "intro": "Mbroje kristalin në mes nga lazerët që vijnë nga çdo anë. Rrotullo tehun: lazeri që e godet kthehet mbrapsht. Sa më shumë radhazi, aq më shumë rritet shumëzuesi; pas tre goditjesh kristali çahet.",
+      "controls": "Rrotulloje tehun me mi ose me gisht; në tastierë ← → ose A / D.",
+      "start": "Fillo",
+      "score": "Pikë: {score}",
+      "combo": "×{n}",
+      "lives": "Të kanë mbetur {n} jetë",
+      "over": "Kristali u ça!",
+      "result": "{score} pikë · {n} të kthyera",
+      "canvasLabel": "Një kristal në mes, një teh rreth tij dhe lazerë që vijnë"
     }
   }
 }

@@ -11,6 +11,7 @@ import TeaCup from "@/components/Theme/TeaCup";
 import Flask from "@/components/Theme/Flask";
 import HazardStripe from "@/components/Theme/HazardStripe";
 import Saucer from "@/components/Theme/Saucer";
+import { SaberHilt } from "@/components/Theme/Saber";
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -45,6 +46,7 @@ export default function Footer() {
       <BloodDrip count={16} seed={61} maxLength={70} className="skin-blood absolute inset-x-0 top-0 h-20" />
       <HazardStripe className="skin-chem absolute inset-x-0 top-0 h-2 rounded-none" />
       <div aria-hidden="true" className="skin-portal portal-beam absolute inset-x-0 top-0 h-[2px]" />
+      <div aria-hidden="true" className="skin-sith saber-line absolute inset-x-0 top-0 h-[2px]" />
       <div className="footer-body max-w-5xl mx-auto px-6 pt-14 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
         {/* Brand + tagline */}
         <div className="col-span-2 md:col-span-6 flex flex-col gap-5">
@@ -55,6 +57,7 @@ export default function Footer() {
             <TeaCup className="skin-mentalist w-16 shrink-0 -mt-4 hidden sm:block" />
             <Flask className="skin-chem w-12 shrink-0 -mt-3 hidden sm:block" />
             <Saucer className="skin-portal w-20 shrink-0 -mt-2 hidden sm:block" />
+            <SaberHilt className="skin-sith w-20 h-auto shrink-0 mt-2 -rotate-[24deg] hidden sm:block" />
           </div>
 
           <div className="flex flex-wrap items-center gap-x-4 gap-y-3">

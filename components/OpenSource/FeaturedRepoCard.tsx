@@ -8,6 +8,7 @@ import type { Repo } from "@/lib/github";
 import BloodDrop from "@/components/Theme/BloodDrop";
 import SmileyMark from "@/components/Theme/SmileyMark";
 import PortalMark from "@/components/Theme/PortalMark";
+import SaberMark from "@/components/Theme/SaberMark";
 import ElementTile from "@/components/Theme/ElementTile";
 import RepoMeta from "./RepoMeta";
 import { ArchivedBadge } from "./RepoCard";
@@ -42,6 +43,7 @@ function RepoMark({ repo, index }: { repo: Repo; index: number }) {
         <BloodDrop className="skin-blood w-3.5 h-[18px]" />
         <SmileyMark className="skin-mentalist w-6 h-6" />
         <PortalMark className="skin-portal w-6 h-6" />
+        <SaberMark className="skin-sith w-6 h-6" />
       </span>
       <ElementTile
         symbol={elementSymbol(repo.language)}

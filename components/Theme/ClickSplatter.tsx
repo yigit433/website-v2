@@ -13,7 +13,7 @@ type Mark = {
   y: number;
   seed: number;
   rot: number;
-  kind: "splatter" | "smiley" | "bubbles" | "portal";
+  kind: "splatter" | "smiley" | "bubbles" | "portal" | "slash";
 };
 
 const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
@@ -21,6 +21,7 @@ const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
   mentalist: "smiley",
   chem: "bubbles",
   portal: "portal",
+  sith: "slash",
 };
 
 const LIFETIME_MS = 1100;
@@ -29,8 +30,8 @@ const MAX_MARKS = 6;
 /**
  * Leaves a short-lived mark wherever the visitor clicks, depending on the
  * active skin: a blood splatter (Dexter), a painted smiley (The Mentalist) or
- * a puff of bubbles drifting upwards (Breaking Bad) or a tiny portal that
- * opens and snaps shut (Rick and Morty).
+ * a puff of bubbles drifting upwards (Breaking Bad), a tiny portal that
+ * opens and snaps shut (Rick and Morty) or a blade slash (Star Wars).
  * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
@@ -52,7 +53,12 @@ export default function ClickSplatter() {
         x: e.clientX,
         y: e.clientY,
         seed: Math.floor(Math.random() * 1e9),
-        rot: kind === "splatter" ? Math.floor(Math.random() * 360) : Math.floor(Math.random() * 30) - 15,
+        rot:
+          kind === "splatter"
+            ? Math.floor(Math.random() * 360)
+            : kind === "slash"
+              ? (Math.random() < 0.5 ? -1 : 1) * (25 + Math.floor(Math.random() * 30))
+              : Math.floor(Math.random() * 30) - 15,
       };
       setMarks((prev) => [...prev.slice(-(MAX_MARKS - 1)), mark]);
       window.setTimeout(() => {
@@ -68,6 +74,10 @@ export default function ClickSplatter() {
     <>
       {marks.map((m) => {
         const style = { left: m.x, top: m.y, ["--rot" as string]: `${m.rot}deg` };
+
+        if (m.kind === "slash") {
+          return <div key={m.id} aria-hidden="true" className="click-slash" style={style} />;
+        }
 
         if (m.kind === "portal") {
           return (

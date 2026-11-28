@@ -17,6 +17,7 @@ const GAMES: Partial<Record<Skin, ComponentType>> = {
   mentalist: dynamic(() => import("./CardTrick"), { ssr: false, loading: Loading }),
   chem: dynamic(() => import("./SynthesisGame"), { ssr: false, loading: Loading }),
   portal: dynamic(() => import("./PortalShot"), { ssr: false, loading: Loading }),
+  sith: dynamic(() => import("./DeflectGame"), { ssr: false, loading: Loading }),
 };
 
 /** On the Classic skin there's no game: hint at the others instead. */

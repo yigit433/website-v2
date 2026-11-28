@@ -414,6 +414,82 @@
   --btn-primary-hover-bg: #5aa82e;
 }
 
+/* ── Skin: "Star Wars" ────────────────────────────────────────────────────
+   The dark side: a red energy blade against black, cold imperial grey by day. */
+:root[data-skin="sith"] {
+  --background: #eceef1;
+  --background-elevated: #fbfbfc;
+  --foreground: #111317;
+  --muted-foreground: #5b616b;
+
+  --saber: #d8202a;
+  --saber-glow: #ff5252;
+  --saber-core: #fff0f0;
+
+  --color-icewhite: #f7f7f8;
+  --color-babyblue: #f2b6b6;
+  --color-nightblue-light: #1b1d22;
+  --color-nightblue-dark: #0b0c0f;
+  --color-grey: #a6abb4;
+
+  --accent: #c1121f;
+  --accent-soft: rgba(193, 18, 31, 0.08);
+  --accent-ring: rgba(193, 18, 31, 0.35);
+
+  --card-bg: rgba(251, 251, 252, 0.82);
+  --card-border: rgba(17, 19, 23, 0.09);
+
+  --shadow-tint: 20 22 28;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfbfc;
+  --btn-text: #111317;
+  --btn-hover-bg: #1b1d22;
+  --btn-hover-text: #f7f7f8;
+  --btn-primary-hover-bg: #c1121f;
+}
+
+:root.dark[data-skin="sith"] {
+  --background: #060608;
+  --background-elevated: #0e0e12;
+  --foreground: #eceef2;
+  --muted-foreground: #9a9ea8;
+
+  --saber: #ff2a2a;
+  --saber-glow: #ff5a5a;
+  --saber-core: #fff4f4;
+
+  --color-icewhite: #fff4f4;
+  --color-babyblue: #ff8a8a;
+  --color-nightblue-light: #9e1018;
+  --color-nightblue-dark: #1a0507;
+  --color-grey: #5e626b;
+
+  --accent: #ff4b4b;
+  --accent-soft: rgba(255, 75, 75, 0.12);
+  --accent-ring: rgba(255, 75, 75, 0.42);
+
+  --card-bg: rgba(20, 20, 26, 0.7);
+  --card-border: rgba(236, 238, 242, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.4);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.45),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.6),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #141419;
+  --btn-text: #eceef2;
+  --btn-hover-bg: #9e1018;
+  --btn-hover-text: #fff4f4;
+  --btn-primary-hover-bg: #d81f2a;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -504,6 +580,20 @@ body::before {
     radial-gradient(900px 520px at -10% 108%, rgba(124, 77, 255, 0.13), transparent 58%),
     radial-gradient(700px 500px at 30% 45%, rgba(79, 214, 232, 0.04), transparent 70%),
     radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+/* Star Wars: red light off a blade up top, deep space below */
+:root[data-skin="sith"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(216, 32, 42, 0.12), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(17, 19, 23, 0.08), transparent 58%);
+}
+
+:root.dark[data-skin="sith"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(255, 42, 42, 0.16), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(120, 10, 20, 0.16), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.6) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -649,6 +739,14 @@ body::before {
   background-image: linear-gradient(100deg, #a8e063 0%, var(--portal-cyan) 50%, #a8e063 100%);
 }
 
+:root[data-skin="sith"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #c1121f 0%, #ff4d4d 50%, #c1121f 100%);
+}
+
+:root.dark[data-skin="sith"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff4b4b 0%, #ffd2d2 50%, #ff4b4b 100%);
+}
+
 /* ───────────────────────────────────────────────
    Surfaces
    ─────────────────────────────────────────────── */
@@ -761,10 +859,12 @@ body::before {
 :root:not([data-skin="mentalist"]) .skin-mentalist,
 :root:not([data-skin="chem"]) .skin-chem,
 :root:not([data-skin="portal"]) .skin-portal,
+:root:not([data-skin="sith"]) .skin-sith,
 :root[data-skin="blood"] .skin-default,
 :root[data-skin="mentalist"] .skin-default,
 :root[data-skin="chem"] .skin-default,
 :root[data-skin="portal"] .skin-default,
+:root[data-skin="sith"] .skin-default,
 :root[data-skin="blood"] .skin-not-blood,
 :root[data-skin="chem"] .skin-not-chem {
   display: none !important;
@@ -807,6 +907,16 @@ body::before {
 
 :root[data-skin="portal"] {
   scrollbar-color: var(--portal) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="sith"] ::selection {
+  background: var(--saber);
+  color: #fff4f4;
+}
+
+:root[data-skin="sith"] {
+  scrollbar-color: var(--saber) transparent;
   scrollbar-width: thin;
 }
 
@@ -1009,6 +1119,11 @@ body::before {
 :root[data-skin="portal"] .footer-wordmark {
   color: var(--portal);
   opacity: 0.14;
+}
+
+:root[data-skin="sith"] .footer-wordmark {
+  color: var(--saber);
+  opacity: 0.12;
 }
 
 /* ── Breaking Bad art ─────────────────────────────────────────────────── */
@@ -1237,15 +1352,24 @@ body::before {
   }
 }
 
-/* Starfield and ringed planet behind everything */
-.portal-stars {
+/* Starfield behind everything (Rick and Morty, Star Wars) */
+.starfield {
   color: var(--foreground);
   fill: currentColor;
   opacity: 0.12;
 }
 
-.dark .portal-stars {
+.dark .starfield {
   opacity: 0.6;
+}
+
+/* Star Wars: the planet in eclipse */
+.sith-planet {
+  opacity: 0.35;
+}
+
+.dark .sith-planet {
+  opacity: 0.7;
 }
 
 .star-twinkle {
@@ -1302,6 +1426,145 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .portal-wave-spark {
     display: none;
+  }
+}
+
+/* ── Star Wars art ────────────────────────────────────────────────────── */
+
+/* An energy blade: a white-hot core in a red glow. It ignites out of the
+   hilt (scaleX) whenever it appears, e.g. when the skin is switched on, and
+   then hums (opacity). Both run on the compositor. */
+.saber-beam {
+  border-radius: 999px;
+  background: var(--saber-core);
+  box-shadow:
+    0 0 2px var(--saber),
+    0 0 6px var(--saber),
+    0 0 14px var(--saber-glow),
+    0 0 26px color-mix(in srgb, var(--saber) 55%, transparent);
+  transform-origin: left center;
+  animation: saber-ignite 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes saber-ignite {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.saber-hum {
+  animation: saber-hum 2.4s ease-in-out 0.6s infinite;
+}
+
+@keyframes saber-hum {
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* A damaged blade (404): it sputters. */
+.saber-flicker {
+  animation: saber-flicker 3.2s steps(1, end) infinite;
+}
+
+@keyframes saber-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  8% {
+    opacity: 0.25;
+  }
+  10% {
+    opacity: 1;
+  }
+  52% {
+    opacity: 0.4;
+  }
+  54% {
+    opacity: 1;
+  }
+  56% {
+    opacity: 0.15;
+  }
+  60% {
+    opacity: 1;
+  }
+}
+
+/* Glowing red line across the top of the footer */
+.saber-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--saber) 18%,
+    var(--saber-core) 50%,
+    var(--saber) 82%,
+    transparent
+  );
+  box-shadow: 0 0 10px var(--saber), 0 0 2px var(--saber-glow);
+}
+
+/* Imperial-style designation tag on project images */
+.sith-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.65rem;
+  background: #0b0b0e;
+  color: #ff5a5a;
+  border: 1px solid rgba(255, 60, 60, 0.55);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 10px rgba(255, 42, 42, 0.25);
+  text-shadow: 0 0 6px rgba(255, 60, 60, 0.6);
+}
+
+.sith-tag::before {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  background: #ff3b3b;
+  box-shadow: 0 0 6px #ff3b3b;
+  transform: rotate(45deg);
+}
+
+/* The portrait in front of a crossed blade; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="sith"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Click slash: a blade stroke that flashes across and fades */
+.click-slash {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  width: 84px;
+  height: 3px;
+  margin: -1.5px 0 0 -42px;
+  rotate: var(--rot);
+  border-radius: 999px;
+  background: var(--saber-core);
+  box-shadow: 0 0 4px var(--saber), 0 0 12px var(--saber), 0 0 20px var(--saber-glow);
+  animation: click-slash 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes click-slash {
+  0% {
+    transform: scaleX(0);
+  }
+  30% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1.08);
+    opacity: 0;
   }
 }
 
@@ -1750,6 +2013,93 @@ body::before {
   }
 }
 
+/* Star Wars: blast doors slam shut from above and below, a red blade seals
+   the seam; on reveal the blade dies and the doors part. Each door is half
+   the viewport and only translates, so it stays on the compositor. */
+.rt-sith {
+  --rt-door: linear-gradient(180deg, #e6e8ec, #cfd3d9);
+  --rt-door-line: rgba(17, 19, 23, 0.08);
+  position: absolute;
+  inset: 0;
+}
+
+.dark .rt-sith {
+  --rt-door: linear-gradient(180deg, #17171c, #0b0b0e);
+  --rt-door-line: rgba(255, 255, 255, 0.05);
+}
+
+.rt-door {
+  position: absolute;
+  inset-inline: 0;
+  height: 50.5%;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 46px, var(--rt-door-line) 46px 48px),
+    var(--rt-door);
+  will-change: transform;
+}
+
+.rt-door-top {
+  top: 0;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  animation: rt-door-top 0.5s cubic-bezier(0.7, 0, 0.25, 1) both;
+}
+
+.rt-door-bottom {
+  bottom: 0;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.35);
+  animation: rt-door-bottom 0.5s cubic-bezier(0.7, 0, 0.25, 1) both;
+}
+
+/* A new animation name for the way out: re-using the closing keyframes in
+   reverse wouldn't restart them, the doors would just snap open. */
+.route-transition[data-phase="reveal"] .rt-door-top {
+  animation: rt-door-top-out 0.55s cubic-bezier(0.7, 0, 0.25, 1) 0.12s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-door-bottom {
+  animation: rt-door-bottom-out 0.55s cubic-bezier(0.7, 0, 0.25, 1) 0.12s both;
+}
+
+@keyframes rt-door-top {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes rt-door-bottom {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes rt-door-top-out {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes rt-door-bottom-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+.rt-seam {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+}
+
+.rt-seam .saber-beam {
+  height: 100%;
+  animation-delay: 0.42s;
+}
+
+.route-transition[data-phase="reveal"] .rt-seam {
+  animation: rt-fade-out 0.18s ease-in both;
+}
 /* ───────────────────────────────────────────────
    View Transitions API (progressive enhancement)
    ─────────────────────────────────────────────── */

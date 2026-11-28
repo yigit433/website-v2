@@ -155,6 +155,19 @@ function PortalArt({ vw, vh, x, y, seed }: ArtProps) {
   );
 }
 
+/** Star Wars: blast doors close from above and below; a red blade seals the seam. */
+function SithArt() {
+  return (
+    <div className="rt-sith">
+      <div className="rt-door rt-door-top" />
+      <div className="rt-door rt-door-bottom" />
+      <div className="rt-seam">
+        <div className="saber-beam" />
+      </div>
+    </div>
+  );
+}
+
 export default function TransitionArt({ skin, ...props }: ArtProps & { skin: Skin }) {
   switch (skin) {
     case "blood":
@@ -165,6 +178,8 @@ export default function TransitionArt({ skin, ...props }: ArtProps & { skin: Ski
       return <ChemArt {...props} />;
     case "portal":
       return <PortalArt {...props} />;
+    case "sith":
+      return <SithArt />;
     default:
       return <ClassicArt />;
   }

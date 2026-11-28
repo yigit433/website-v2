@@ -22,6 +22,7 @@ import {
 } from "@/lib/games/synthesis";
 import HazardStripe from "@/components/Theme/HazardStripe";
 import { useBestScore } from "./useBestScore";
+import { useFieldCanvas } from "./useFieldCanvas";
 
 type Phase = "ready" | "playing" | "over";
 type Float = { text: string; x: number; y: number; age: number; color: string };
@@ -114,8 +115,7 @@ export default function SynthesisGame() {
   const t = useTranslations("Games.chem");
   const tGames = useTranslations("Games");
   const { best, submit } = useBestScore("chem-synthesis");
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const wrapRef = useRef<HTMLDivElement>(null);
+  const { wrapRef, canvasRef, context, toField } = useFieldCanvas(FIELD);
   const gameRef = useRef<Game>(newGame());
   const input = useRef<Input>({ left: false, right: false, target: null });
   const fx = useRef<{ floats: Float[]; flash: { color: string; age: number } | null; time: number }>({
@@ -126,7 +126,6 @@ export default function SynthesisGame() {
   const colors = useRef<Colors | null>(null);
 
   const [phase, setPhase] = useState<Phase>("ready");
-  const [width, setWidth] = useState(0);
   // What the HUD shows; refreshed on game events, not every frame.
   const [hud, setHud] = useState(() => ({ made: 0, score: 0, lives: LIVES, filled: {} as Record<string, number> }));
   const syncHud = useCallback(() => {
@@ -134,32 +133,13 @@ export default function SynthesisGame() {
     setHud({ made: g.made, score: g.score, lives: g.lives, filled: { ...g.filled } });
   }, []);
 
-  useEffect(() => {
-    const wrap = wrapRef.current;
-    if (!wrap) return;
-    const observer = new ResizeObserver(([entry]) => setWidth(entry.contentRect.width));
-    observer.observe(wrap);
-    return () => observer.disconnect();
-  }, []);
-
   const draw = useCallback(() => {
-    const canvas = canvasRef.current;
-    if (!canvas || !width) return;
-    const dpr = window.devicePixelRatio || 1;
-    const w = Math.round(width * dpr);
-    const h = Math.round(((width * FIELD.height) / FIELD.width) * dpr);
-    if (canvas.width !== w || canvas.height !== h) {
-      canvas.width = w;
-      canvas.height = h;
-    }
-    const ctx = canvas.getContext("2d");
+    const ctx = context();
     if (!ctx) return;
     const c = (colors.current ??= readColors());
     const game = gameRef.current;
     const { floats, flash, time } = fx.current;
 
-    ctx.setTransform(w / FIELD.width, 0, 0, w / FIELD.width, 0, 0);
-    ctx.clearRect(0, 0, FIELD.width, FIELD.height);
     for (const atom of game.atoms) drawTile(ctx, c, atom.x, atom.y, atom.symbol, atom.bonus);
     drawFlask(ctx, c, game.flaskX, progress(game), flash ? flash.color : null, time);
 
@@ -171,7 +151,7 @@ export default function SynthesisGame() {
       ctx.fillText(f.text, f.x, f.y - f.age * 30);
     }
     ctx.globalAlpha = 1;
-  }, [width]);
+  }, [context]);
 
   // Still frames (before the start and after game over).
   useEffect(() => {
@@ -256,8 +236,7 @@ export default function SynthesisGame() {
   }, [phase]);
 
   const pointTo = (e: PointerEvent<HTMLCanvasElement>) => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    input.current.target = ((e.clientX - rect.left) / rect.width) * FIELD.width;
+    input.current.target = toField(e).x;
   };
 
   const start = () => {

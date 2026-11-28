@@ -397,6 +397,10 @@
     "portal": {
       "name": "Rick and Morty",
       "description": "Portale, Weltraum und eine fliegende Untertasse"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Rote Energieklinge und Sterne"
     }
   },
   "TechStack": {
@@ -501,6 +505,18 @@
       "next": "Nächstes Level",
       "finish": "Ergebnis ansehen",
       "canvasLabel": "Portal-Spielfeld: grünes Eingangsportal, gestrichelte Zone und das Ziel."
+    },
+    "sith": {
+      "title": "Kristallwache",
+      "intro": "Beschütze den Kristall in der Mitte vor Lasern aus allen Richtungen. Dreh deine Klinge: Ein Laser, der sie trifft, prallt zurück. Wehrst du mehrere in Folge ab, steigt der Multiplikator; nach drei Treffern zerspringt der Kristall.",
+      "controls": "Dreh die Klinge mit der Maus oder dem Finger; auf der Tastatur ← → oder A / D.",
+      "start": "Los",
+      "score": "Punkte: {score}",
+      "combo": "×{n}",
+      "lives": "Noch {n} Leben",
+      "over": "Der Kristall ist zersprungen!",
+      "result": "{score} Punkte · {n} abgewehrt",
+      "canvasLabel": "Ein Kristall in der Mitte, eine Klinge darum und anfliegende Laser"
     }
   }
 }

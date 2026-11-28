@@ -8,6 +8,7 @@ import { SKINS, useSkin, type Skin } from "./SkinProvider";
 import BloodDrop from "./BloodDrop";
 import SmileyMark from "./SmileyMark";
 import PortalMark from "./PortalMark";
+import SaberMark from "./SaberMark";
 
 /** Little preview tile in each skin's own colours. */
 function SkinSwatch({ skin, size = "w-9 h-9" }: { skin: Skin; size?: string }) {
@@ -17,6 +18,7 @@ function SkinSwatch({ skin, size = "w-9 h-9" }: { skin: Skin; size?: string }) {
     mentalist: "bg-[linear-gradient(135deg,#f4ede1_0%,#e7c98f_60%,#c8913a_100%)]",
     chem: "bg-[linear-gradient(135deg,#0a120c_0%,#2f7d32_60%,#e9c43b_100%)]",
     portal: "bg-[linear-gradient(135deg,#080b18_0%,#1d4f6b_55%,#97ce4c_100%)]",
+    sith: "bg-[linear-gradient(135deg,#050506_0%,#2a0609_55%,#d8202a_100%)]",
   };
   return (
     <span
@@ -27,6 +29,11 @@ function SkinSwatch({ skin, size = "w-9 h-9" }: { skin: Skin; size?: string }) {
       {skin === "blood" && <BloodDrop className="w-3.5 h-[18px]" />}
       {skin === "chem" && <FlaskConical className="w-4 h-4 text-[#d9ffd2]" strokeWidth={2} />}
       {skin === "portal" && <PortalMark color="#d4f77c" className="w-5 h-5" />}
+      {skin === "sith" && (
+        <span style={{ ["--saber" as string]: "#ff2a2a", ["--saber-core" as string]: "#fff4f4" }}>
+          <SaberMark className="w-5 h-5" />
+        </span>
+      )}
       {skin === "mentalist" && (
         <span style={{ ["--smiley" as string]: "#b3362b" }}>
           <SmileyMark className="w-5 h-5" />

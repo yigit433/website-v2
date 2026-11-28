@@ -397,6 +397,10 @@
     "portal": {
       "name": "Rick and Morty",
       "description": "Portals, outer space and a flying saucer"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "A red energy blade and the stars"
     }
   },
   "TechStack": {
@@ -501,6 +505,18 @@
       "next": "Next level",
       "finish": "See result",
       "canvasLabel": "Portal playing field: green entry portal, dashed placement zone and the target."
+    },
+    "sith": {
+      "title": "Crystal Guard",
+      "intro": "Guard the crystal in the middle from lasers coming in from every side. Turn your blade: a laser that hits it bounces back. Deflect several in a row and the multiplier grows; three hits and the crystal cracks.",
+      "controls": "Turn the blade with the mouse or your finger; on a keyboard, ← → or A / D.",
+      "start": "Start",
+      "score": "Score: {score}",
+      "combo": "×{n}",
+      "lives": "{n} lives left",
+      "over": "The crystal cracked!",
+      "result": "{score} points · {n} deflected",
+      "canvasLabel": "A crystal in the middle, a blade around it and lasers coming in"
     }
   }
 }

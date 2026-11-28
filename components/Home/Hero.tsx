@@ -17,6 +17,7 @@ import HazardStripe from "@/components/Theme/HazardStripe";
 import Portal from "@/components/Theme/Portal";
 import PortalWave from "@/components/Theme/PortalWave";
 import Saucer from "@/components/Theme/Saucer";
+import Saber from "@/components/Theme/Saber";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -59,6 +60,7 @@ export default function Hero() {
                     />
                     <HazardStripe className="skin-chem mt-4 h-2.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                     <PortalWave className="skin-portal mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
+                    <Saber className="skin-sith mt-4 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                 </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
@@ -78,8 +80,12 @@ export default function Hero() {
             </div>
             {/* Portrait, dressed per skin: evidence slides (Dexter), a painted
                 smiley on the wall and a cup of tea (The Mentalist), periodic tiles
-                (Breaking Bad) or stepping out of a portal (Rick and Morty). */}
+                (Breaking Bad), stepping out of a portal (Rick and Morty) or in
+                front of an ignited blade (Star Wars). */}
             <div className="hero-photo relative isolate">
+                <div className="skin-sith pointer-events-none absolute left-1/2 top-1/2 -z-10 w-[380px] sm:w-[440px] md:w-[520px] -translate-x-1/2 -translate-y-1/2 -rotate-[32deg]">
+                    <Saber className="h-5 w-full" />
+                </div>
                 <div className="skin-mentalist pointer-events-none absolute -top-16 -right-24 -z-10 w-60 md:w-72 rotate-[8deg] opacity-90">
                     <PaintedSmiley seed={9} className="w-full" />
                 </div>
@@ -117,6 +123,9 @@ export default function Hero() {
                 </div>
                 <span aria-hidden="true" className="skin-portal dimension-tag hand pointer-events-none absolute -bottom-5 -left-6 -rotate-6">
                     C-433
+                </span>
+                <span aria-hidden="true" className="skin-sith sith-tag pointer-events-none absolute -bottom-4 -left-6 -rotate-3">
+                    TK-433
                 </span>
             </div>
         </motion.section>
