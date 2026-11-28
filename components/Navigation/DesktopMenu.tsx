@@ -11,7 +11,8 @@ type Props = {
 };
 
 const DesktopMenu = ({ routes, currentPath, router }: Props) => (
-  <ul className="max-[940px]:hidden flex items-center gap-1">
+  // Six labels need ~950px on one line (Turkish and Albanian are the widest).
+  <ul className="max-[960px]:hidden flex items-center gap-1">
     {routes.map((route, i) => (
       <NavItem key={i} route={route} isActive={currentPath === route.to} router={router} />
     ))}

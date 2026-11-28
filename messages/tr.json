@@ -20,6 +20,10 @@
       "title": "Açık Kaynak – Yiğit Efe Avcı",
       "description": "Yiğit Efe Avcı'nın GitHub'daki açık kaynak kütüphaneleri, araçları ve uygulamaları — Go, Rust, TypeScript ve daha fazlası."
     },
+    "consulting": {
+      "title": "İstatistik Danışmanlığı – Yiğit Efe Avcı",
+      "description": "Tez ve akademik analiz, anket ve ölçek çalışmaları, şirket verisi raporlama ve tahmin modelleri için istatistik danışmanlığı — SPSS, R, Python ve Excel ile."
+    },
     "contact": {
       "title": "İletişim – Yiğit Efe Avcı",
       "description": "Birlikte bir şeyler inşa edelim. Mesaj gönder, e-posta adresimi kopyala veya sosyal medyada beni bul."
@@ -29,6 +33,7 @@
     "home": "Ana Sayfa",
     "projects": "Projeler",
     "openSource": "Açık Kaynak",
+    "consulting": "Danışmanlık",
     "aboutMe": "Hakkımda",
     "contact": "İletişim"
   },
@@ -253,6 +258,65 @@
     "loading": "Repolar yükleniyor…",
     "error": "GitHub verilerine şu an ulaşılamıyor.",
     "errorAction": "Repoları GitHub'da gör"
+  },
+  "Consulting": {
+    "title": "İstatistik Danışmanlığı",
+    "subtitle": "İstatistik eğitimimi ve yazılım deneyimimi; tezlerin, anketlerin ve iş verilerinin arkasındaki soruları netleştirip anlaşılır sonuçlara dönüştürmek için kullanıyorum.",
+    "ctaEmail": "E-postayla yaz",
+    "ctaContact": "İletişim sayfası",
+    "mailSubject": "İstatistik danışmanlığı hakkında",
+    "servicesTitle": "Neler yapıyorum",
+    "services": {
+      "academic": {
+        "title": "Tez & akademik analiz",
+        "description": "Yüksek lisans ve doktora tezleri ile makaleler için analiz planı, doğru testlerin seçimi, tabloların hazırlanması ve bulguların yorumlanması.",
+        "short": "Tezler ve makaleler için analiz planı ve yorum.",
+        "methods": "Hipotez testleri · Regresyon · ANOVA"
+      },
+      "survey": {
+        "title": "Anket & ölçek çalışması",
+        "description": "Anket tasarımı, örneklem büyüklüğü hesabı, geçerlik ve güvenirlik analizleri, açımlayıcı ve doğrulayıcı faktör analizi.",
+        "short": "Anket tasarımı, geçerlik-güvenirlik, faktör analizi.",
+        "methods": "Cronbach alfa · AFA / DFA · Örneklem hesabı"
+      },
+      "business": {
+        "title": "Şirket verisi & raporlama",
+        "description": "İşletme verisinin temizlenmesi ve analizi; karar almayı kolaylaştıran düzenli raporlar ve panolar.",
+        "short": "Veri temizleme, analiz, rapor ve panolar.",
+        "methods": "Veri temizleme · KPI analizi · Panolar"
+      },
+      "modelling": {
+        "title": "Tahmin & makine öğrenmesi",
+        "description": "Regresyon, zaman serisi ve sınıflandırma modelleriyle tahmin; modelin ne söylediğinin sade bir dille açıklanması.",
+        "short": "Regresyon, zaman serisi ve sınıflandırma modelleri.",
+        "methods": "Zaman serisi · Sınıflandırma · Model değerlendirme"
+      }
+    },
+    "toolsTitle": "Kullandığım araçlar",
+    "toolsDescription": "Çalışmanın ihtiyacına ve senin kullandığın ortama göre seçiyorum.",
+    "processTitle": "Nasıl çalışıyoruz",
+    "steps": {
+      "call": {
+        "title": "Tanışma",
+        "description": "Araştırma sorunu, verini ve zamanlamanı konuşuyoruz."
+      },
+      "plan": {
+        "title": "Analiz planı",
+        "description": "Uygun yöntemleri belirleyip kapsamı ve süreyi netleştiriyorum."
+      },
+      "analysis": {
+        "title": "Analiz",
+        "description": "Veriyi hazırlayıp analizleri yapıyor, tablo ve grafikleri oluşturuyorum."
+      },
+      "delivery": {
+        "title": "Teslim & açıklama",
+        "description": "Sonuçları raporla teslim ediyor, birlikte üzerinden geçip sorularını yanıtlıyorum."
+      }
+    },
+    "ctaTitle": "Bir veri setin ya da araştırma sorun mu var?",
+    "ctaDescription": "Ne üzerinde çalıştığını kısaca yaz; nasıl yardımcı olabileceğimi konuşalım.",
+    "homeDescription": "İstatistik eğitimimi tez, anket ve iş verisi analizlerinde de kullanıyorum: doğru yöntemi seçip sonuçları anlaşılır bir dille raporluyorum.",
+    "homeLink": "Danışmanlık hakkında"
   },
   "Contact": {
     "availability": "Yeni projelere açık",

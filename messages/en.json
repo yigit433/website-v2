@@ -20,6 +20,10 @@
       "title": "Open Source – Yiğit Efe Avcı",
       "description": "Open-source libraries, tools and apps by Yiğit Efe Avcı on GitHub — Go, Rust, TypeScript and more."
     },
+    "consulting": {
+      "title": "Statistics Consulting – Yiğit Efe Avcı",
+      "description": "Statistics consulting for theses and academic papers, surveys and scales, business data reporting and forecasting models — with SPSS, R, Python and Excel."
+    },
     "contact": {
       "title": "Contact – Yiğit Efe Avcı",
       "description": "Let's build something together. Send a message, copy my email, or find me on social."
@@ -29,6 +33,7 @@
     "home": "Home",
     "projects": "Projects",
     "openSource": "Open Source",
+    "consulting": "Consulting",
     "aboutMe": "About me",
     "contact": "Contact"
   },
@@ -253,6 +258,65 @@
     "loading": "Loading repositories…",
     "error": "GitHub can't be reached right now.",
     "errorAction": "See the repositories on GitHub"
+  },
+  "Consulting": {
+    "title": "Statistics Consulting",
+    "subtitle": "I use my statistics training and software experience to sharpen the questions behind theses, surveys and business data, and turn them into results that are easy to follow.",
+    "ctaEmail": "Email me",
+    "ctaContact": "Contact page",
+    "mailSubject": "About statistics consulting",
+    "servicesTitle": "What I do",
+    "services": {
+      "academic": {
+        "title": "Thesis & academic analysis",
+        "description": "Analysis plans for master's and PhD theses and papers, choosing the right tests, preparing tables and interpreting the findings.",
+        "short": "Analysis plans and interpretation for theses and papers.",
+        "methods": "Hypothesis tests · Regression · ANOVA"
+      },
+      "survey": {
+        "title": "Surveys & scales",
+        "description": "Questionnaire design, sample size calculation, validity and reliability analysis, exploratory and confirmatory factor analysis.",
+        "short": "Questionnaire design, validity and reliability, factor analysis.",
+        "methods": "Cronbach's alpha · EFA / CFA · Sample size"
+      },
+      "business": {
+        "title": "Business data & reporting",
+        "description": "Cleaning and analysing business data, with regular reports and dashboards that make decisions easier.",
+        "short": "Data cleaning, analysis, reports and dashboards.",
+        "methods": "Data cleaning · KPI analysis · Dashboards"
+      },
+      "modelling": {
+        "title": "Forecasting & machine learning",
+        "description": "Forecasts with regression, time series and classification models, and a plain-language account of what the model says.",
+        "short": "Regression, time series and classification models.",
+        "methods": "Time series · Classification · Model evaluation"
+      }
+    },
+    "toolsTitle": "Tools I use",
+    "toolsDescription": "I pick them to suit the work and the environment you already use.",
+    "processTitle": "How we work",
+    "steps": {
+      "call": {
+        "title": "Intro",
+        "description": "We talk through your research question, your data and your timeline."
+      },
+      "plan": {
+        "title": "Analysis plan",
+        "description": "I choose suitable methods and pin down the scope and timing."
+      },
+      "analysis": {
+        "title": "Analysis",
+        "description": "I prepare the data, run the analyses and build the tables and charts."
+      },
+      "delivery": {
+        "title": "Delivery & walkthrough",
+        "description": "I hand over the results in a report, go through them with you and answer your questions."
+      }
+    },
+    "ctaTitle": "Got a dataset or a research question?",
+    "ctaDescription": "Write a few lines about what you're working on and let's see how I can help.",
+    "homeDescription": "I also put my statistics training to work on thesis, survey and business data analysis: choosing the right method and reporting the results in plain language.",
+    "homeLink": "About consulting"
   },
   "Contact": {
     "availability": "Available for new projects",

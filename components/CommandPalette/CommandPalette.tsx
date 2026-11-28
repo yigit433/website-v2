@@ -12,6 +12,7 @@ import {
   User,
   FolderOpen,
   FolderGit2,
+  ChartLine,
   Mail,
   Sun,
   Moon,
@@ -115,6 +116,14 @@ export default function CommandPalette({
         keywords: "open source açık kaynak github repo repository burim i hapur",
         section: "navigation",
         action: () => router.push("/open-source"),
+      },
+      {
+        id: "nav-consulting",
+        icon: <ChartLine className="w-[18px] h-[18px]" />,
+        label: navT("consulting"),
+        keywords: "consulting danışmanlık istatistik statistics beratung statistik konsulencë statistikë spss tez thesis",
+        section: "navigation",
+        action: () => router.push("/consulting"),
       },
       {
         id: "nav-about",

@@ -20,6 +20,10 @@
       "title": "Open Source – Yiğit Efe Avcı",
       "description": "Open-Source-Bibliotheken, Tools und Apps von Yiğit Efe Avcı auf GitHub — Go, Rust, TypeScript und mehr."
     },
+    "consulting": {
+      "title": "Statistikberatung – Yiğit Efe Avcı",
+      "description": "Statistikberatung für Abschlussarbeiten und Fachartikel, Umfragen und Skalen, Reporting von Unternehmensdaten und Prognosemodelle — mit SPSS, R, Python und Excel."
+    },
     "contact": {
       "title": "Kontakt – Yiğit Efe Avcı",
       "description": "Lass uns gemeinsam etwas bauen. Schreib mir eine Nachricht, kopiere meine E-Mail oder finde mich in den sozialen Netzwerken."
@@ -29,6 +33,7 @@
     "home": "Startseite",
     "projects": "Projekte",
     "openSource": "Open Source",
+    "consulting": "Beratung",
     "aboutMe": "Über mich",
     "contact": "Kontakt"
   },
@@ -253,6 +258,65 @@
     "loading": "Repositories werden geladen…",
     "error": "GitHub ist gerade nicht erreichbar.",
     "errorAction": "Repositories auf GitHub ansehen"
+  },
+  "Consulting": {
+    "title": "Statistikberatung",
+    "subtitle": "Meine Statistikausbildung und Softwareerfahrung nutze ich, um die Fragen hinter Abschlussarbeiten, Umfragen und Unternehmensdaten zu schärfen und in verständliche Ergebnisse zu übersetzen.",
+    "ctaEmail": "E-Mail schreiben",
+    "ctaContact": "Kontaktseite",
+    "mailSubject": "Anfrage zur Statistikberatung",
+    "servicesTitle": "Was ich mache",
+    "services": {
+      "academic": {
+        "title": "Abschlussarbeiten & Forschung",
+        "description": "Analysepläne für Master- und Doktorarbeiten sowie Fachartikel, Auswahl der passenden Tests, Aufbereitung der Tabellen und Interpretation der Ergebnisse.",
+        "short": "Analysepläne und Interpretation für Arbeiten und Artikel.",
+        "methods": "Hypothesentests · Regression · ANOVA"
+      },
+      "survey": {
+        "title": "Umfragen & Skalen",
+        "description": "Fragebogendesign, Berechnung des Stichprobenumfangs, Validitäts- und Reliabilitätsanalysen, explorative und konfirmatorische Faktorenanalyse.",
+        "short": "Fragebogendesign, Validität und Reliabilität, Faktorenanalyse.",
+        "methods": "Cronbachs Alpha · EFA / CFA · Stichprobenumfang"
+      },
+      "business": {
+        "title": "Unternehmensdaten & Reporting",
+        "description": "Bereinigung und Analyse von Unternehmensdaten, mit regelmäßigen Berichten und Dashboards, die Entscheidungen erleichtern.",
+        "short": "Datenbereinigung, Analyse, Berichte und Dashboards.",
+        "methods": "Datenbereinigung · KPI-Analyse · Dashboards"
+      },
+      "modelling": {
+        "title": "Prognosen & maschinelles Lernen",
+        "description": "Prognosen mit Regressions-, Zeitreihen- und Klassifikationsmodellen und eine verständliche Erklärung dessen, was das Modell aussagt.",
+        "short": "Regressions-, Zeitreihen- und Klassifikationsmodelle.",
+        "methods": "Zeitreihen · Klassifikation · Modellbewertung"
+      }
+    },
+    "toolsTitle": "Meine Werkzeuge",
+    "toolsDescription": "Ich wähle sie passend zur Aufgabe und zu der Umgebung, die du bereits nutzt.",
+    "processTitle": "So arbeiten wir",
+    "steps": {
+      "call": {
+        "title": "Kennenlernen",
+        "description": "Wir sprechen über deine Forschungsfrage, deine Daten und deinen Zeitplan."
+      },
+      "plan": {
+        "title": "Analyseplan",
+        "description": "Ich wähle geeignete Methoden und kläre Umfang und Dauer."
+      },
+      "analysis": {
+        "title": "Analyse",
+        "description": "Ich bereite die Daten auf, führe die Analysen durch und erstelle Tabellen und Grafiken."
+      },
+      "delivery": {
+        "title": "Übergabe & Erklärung",
+        "description": "Ich übergebe die Ergebnisse als Bericht, gehe sie mit dir durch und beantworte deine Fragen."
+      }
+    },
+    "ctaTitle": "Hast du einen Datensatz oder eine Forschungsfrage?",
+    "ctaDescription": "Schreib kurz, woran du arbeitest, und wir besprechen, wie ich helfen kann.",
+    "homeDescription": "Meine Statistikausbildung setze ich auch für die Analyse von Abschlussarbeiten, Umfragen und Unternehmensdaten ein: passende Methode wählen, Ergebnisse verständlich berichten.",
+    "homeLink": "Mehr zur Beratung"
   },
   "Contact": {
     "availability": "Verfügbar für neue Projekte",

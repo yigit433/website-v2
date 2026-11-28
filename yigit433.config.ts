@@ -60,6 +60,7 @@ export default {
         { name: "Home", to: "/" },
         { name: "Projects", to: "/projects" },
         { name: "Open Source", to: "/open-source" },
+        { name: "Consulting", to: "/consulting" },
         { name: "About me", to: "/about-me" },
         { name: "Contact", to: "/contact" }
     ]

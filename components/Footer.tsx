@@ -30,6 +30,7 @@ export default function Footer() {
     { label: tNav("home"), to: "/" },
     { label: tNav("projects"), to: "/projects" },
     { label: tNav("openSource"), to: "/open-source" },
+    { label: tNav("consulting"), to: "/consulting" },
     { label: tNav("aboutMe"), to: "/about-me" },
     { label: tNav("contact"), to: "/contact" },
   ];
