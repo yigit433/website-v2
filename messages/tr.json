@@ -16,6 +16,14 @@
       "description": "Geliştirdiğim projelerden özenle seçilmiş bir koleksiyon — yayınlanan web uygulamaları, veri araçları ve full-stack ile makine öğrenmesi alanında deneyler.",
       "suffix": "Proje – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Açık Kaynak – Yiğit Efe Avcı",
+      "description": "Yiğit Efe Avcı'nın GitHub'daki açık kaynak kütüphaneleri, araçları ve uygulamaları — Go, Rust, TypeScript ve daha fazlası."
+    },
+    "consulting": {
+      "title": "İstatistik Danışmanlığı – Yiğit Efe Avcı",
+      "description": "Tez ve akademik analiz, anket ve ölçek çalışmaları, şirket verisi raporlama ve tahmin modelleri için istatistik danışmanlığı — SPSS, R, Python ve Excel ile."
+    },
     "contact": {
       "title": "İletişim – Yiğit Efe Avcı",
       "description": "Birlikte bir şeyler inşa edelim. Mesaj gönder, e-posta adresimi kopyala veya sosyal medyada beni bul."
@@ -24,6 +32,8 @@
   "Navigation": {
     "home": "Ana Sayfa",
     "projects": "Projeler",
+    "openSource": "Açık Kaynak",
+    "consulting": "Danışmanlık",
     "aboutMe": "Hakkımda",
     "contact": "İletişim"
   },
@@ -40,7 +50,7 @@
   },
   "Config": {
     "position": "Full-stack Geliştirici",
-    "description": "Merhaba 👋, Ben bir öğrenciyim. Şu an {age} yaşındayım ve bazı küçük projelerim var. Derslerden artan fazla zamanımı projelerime ve bisiklet sürmeye harcıyorum."
+    "description": "İstanbul Ticaret Üniversitesi'nde istatistik eğitimi alan bir full-stack geliştiriciyim. Next.js, Go ve Python ile ölçeklenebilir web uygulamaları geliştiriyor; istatistik ve veri analizi birikimimi veriye dayalı ürünler ortaya koymak için kullanıyorum."
   },
   "Education": {
     "title": "Eğitim Hayatı",
@@ -59,6 +69,73 @@
       }
     },
     "current": "Devam Ediyor"
+  },
+  "Experience": {
+    "title": "Çalışma Hayatı",
+    "present": "Devam Ediyor",
+    "showAll": "Tümünü göster ({count} daha)",
+    "showLess": "Daha az göster",
+    "types": {
+      "internship": "Staj",
+      "selfEmployed": "Serbest meslek",
+      "partTime": "Yarı zamanlı",
+      "fullTime": "Tam zamanlı",
+      "contract": "Sözleşmeli",
+      "freelance": "Serbest çalışan"
+    },
+    "modes": {
+      "onSite": "İş yerinde",
+      "hybrid": "Hibrit",
+      "remote": "Uzaktan"
+    },
+    "locations": {
+      "istanbul": "İstanbul, Türkiye",
+      "london": "Londra, Birleşik Krallık"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Uzun Dönem İstatistik Stajyeri",
+        "description": "İTOSAM (İstanbul Ticaret Odası Stratejik Araştırma Merkezi) İstatistik Birimi'nde uzun dönem istatistik stajyeri."
+      },
+      "itoSummer": {
+        "title": "İstatistik Yaz Stajyeri",
+        "description": "İTOSAM (İstanbul Ticaret Odası Stratejik Araştırma Merkezi) İstatistik Birimi'nde istatistik yaz stajyeri."
+      },
+      "meyaArchitect": {
+        "title": "Sistem Mimarı",
+        "description": "Meya Teknoloji'de ürünlerimizi çalıştıran temel altyapıyı, sunucu ortamlarını ve backend mimarisini tasarlıyor ve yönetiyorum."
+      },
+      "meyaCofounder": {
+        "title": "Kurucu Ortak",
+        "description": "Meya Teknoloji'nin genel teknoloji stratejisini, ürün vizyonunu ve operasyonel yürütmesini yönetiyorum."
+      },
+      "statsPresident": {
+        "title": "Başkan",
+        "description": "Topluluk stratejisini, kurumsal ilişkileri ve üyelere yönelik teknik etkinlikleri yönlendirmek için yönetim kurulunu ve operasyon ekiplerini yönetiyorum."
+      },
+      "statsDataHead": {
+        "title": "Veri ve Geliştirme Birimi Başkanı",
+        "description": "Topluluğun veri stratejisini, dijital altyapısını ve akademik dürüstlüğünü yönettim. İç sistemler geliştirdim, veri analizleri yaptım ve birimler arası koordinasyonu destekledim."
+      },
+      "statsItHead": {
+        "title": "Bilişim Komitesi Başkanı",
+        "description": "Topluluğun dijital araçlarını yönetmek, etkinliklerin teknik altyapısını desteklemek ve ekip iş akışlarını kolaylaştırmak için bilişim komitesini yönettim."
+      },
+      "archiveOfficer": {
+        "title": "Arşiv Görevlisi",
+        "description": "İstanbul Beyoğlu Hukuk Birimi"
+      },
+      "codeSharePartner": {
+        "title": "Yönetici Ortak"
+      },
+      "codeShareDev": {
+        "title": "Yazılım Geliştirici"
+      },
+      "kondaInterviewer": {
+        "title": "Saha Anketörü",
+        "description": "Ülke çapındaki anketler için yüz yüze görüşmeler ve veri toplama dahil saha çalışması yürüttüm. Metodolojik standartlara uyarak ve katılımcılarla doğrudan iletişim kurarak araştırma projelerine doğru ve güvenilir veri sağladım."
+      }
+    }
   },
   "AboutMe": {
     "title": "Hakkımda",
@@ -83,10 +160,16 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Odak Alanları",
       "focusAreasValue": "CI/CD, Veri Modelleme, İstatistiksel Hesaplama"
-    }
+    },
+    "headline": "Full-stack Geliştirici · İstatistik Öğrencisi",
+    "currentRolesTitle": "Şu Anki Rollerim",
+    "atAGlance": "Kısaca",
+    "connect": "Bağlantılar",
+    "resumeTitle": "Özgeçmiş"
   },
   "Projects": {
     "title": "Projeler",
+    "subtitle": "Fikirden yayına kadar geliştirdiğim web uygulamaları ve araçlardan bir seçki.",
     "visitSite": "Siteyi Ziyaret Et",
     "liveDemo": "Canlı Demo",
     "github": "Github",
@@ -94,13 +177,11 @@
     "aboutProject": "Bu Proje Hakkında",
     "descriptions": {
       "pickin": "Minimalist ve hızlı bir çekiliş sistemi. Gerçek zamanlı güncellemeler, güvenli bir katılım yapısı ve modern bir arayüz sunar.",
-      "doraai": "Sağlıkta yarınlara başlayan hayatlar için.",
       "ticaretIstatistik": "Bu proje, İstanbul Ticaret Üniversitesi İstatistik Programını, yapısının, kapsamının ve öğrenciler ile paydaşlar için fırsatların kısa bir özetini sunarak öne çıkarır.",
       "codeShare": "Kodunuzu paylaşabileceğiniz ve para kazanabileceğiniz bir platform."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co, backend tarafında Redis ve PostgreSQL, frontend tarafında Next.js ile desteklenen minimalist ve yüksek performanslı bir çekiliş sistemidir. Gerçek zamanlı çekiliş güncellemeleri, güvenli ve şeffaf bir katılım yapısı ile hız ve güvenilirlik için tasarlanmış şık bir modern arayüz sunar.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi), backend tarafında Python ve FastAPI, frontend tarafında Next.js ile geliştirilen yapay zeka destekli bir doğum risk analiz sistemidir. Makine öğrenimi modellerini kullanarak doğum sırasındaki sağlık risklerini tahmin eder ve değerlendirir, tıp profesyonellerinin daha güvenli doğumlar için veriye dayalı kararlar almasına yardımcı olur.",
       "ticaretIstatistikDetail": "Ticaret İstatistik, İstanbul Ticaret Üniversitesi İstatistik Programını tanıtan bir web projesidir. Next.js ve Tailwind CSS ile oluşturulmuş olup, programın müfredatını, öğretim kadrosunu, araştırma alanlarını ve kariyer fırsatlarını potansiyel öğrenciler ve paydaşlar için temiz, erişilebilir bir formatta sunar.",
       "codeShareDetail": "Code Share, React.js ve Tailwind CSS ile oluşturulmuş, geliştiricilerin kod parçacıklarını herkese açık olarak paylaşabildiği bir web platformudur. Çeşitli programlama dillerinde kod örneklerini yayınlamak, keşfetmek ve düzenlemek için basit, sezgisel bir arayüz sunar."
     },
@@ -113,14 +194,9 @@
     "caseStudies": {
       "pickinProblem": "Geleneksel çekiliş sistemleri şeffaf olmayan çekilişler, gecikmeli katılımcı güncellemeleri ve daha ilk ödül bile duyurulmadan güveni sarsan bütünlük soruları ile boğuşuyordu.",
       "pickinApproach": "Redis saniye altı çekiliş yayını yaparken PostgreSQL katılımcıların otoriter defterini tutuyor. Next.js frontend güncellemeleri canlı olarak akıtıyor ve kazanan seçimi tek atomik işlemle kaydediliyor — böylece UI ile veritabanı asla birbirinden ayrışamıyor.",
-      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü.",
-      "doraaiProblem": "Birçok klinikte doğum riski değerlendirmesi hâlâ sezgiye ve dağınık kayıtlara dayanıyor, ölçülebilir risk sinyalleri kullanılmıyor ve uzmanlar arası devir teslimler tutarsız kalıyordu.",
-      "doraaiApproach": "Anonimleştirilmiş geçmiş doğum verileri üzerinde eğitilmiş makine öğrenmesi modelleri FastAPI çıkarım servisinden sunuluyor, Next.js klinik panosu her tahminin arkasındaki en etkili risk faktörlerini görünür kılıyor — öneri hiçbir zaman kara kutu değil.",
-      "doraaiOutcome": "Gerçek zamanlı ve açıklanabilir tahminler sunan çalışan bir prototip teslim edildi. Klinisyenlerin geri bildirimlerde ısrarla öne çıkardığı özellik, ham olasılık skoru değil, tahmin bazlı risk faktörü dökümüydü."
+      "pickinOutcome": "Her çekilişin defterden tekrar oynatılabildiği doğrulanabilir bir katılım akışı yayınlandı. Şeffaf mekanik, erken iş ortağı görüşmelerindeki en büyük satış argümanına dönüştü."
     },
     "featured": "Öne Çıkan",
-    "all": "Tümü",
-    "searchInAll": "Tüm projelerde ara",
     "searchPlaceholder": "Proje ara...",
     "noProjectsFound": "Filtrelerinize uygun proje bulunamadı.",
     "showingCount": "{total} projeden {count} tanesi gösteriliyor",
@@ -138,14 +214,109 @@
       "pickinMilestone1": "Backend altyapısı ve veritabanı tasarımı",
       "pickinMilestone2": "Gerçek zamanlı çekiliş sistemi uygulandı",
       "pickinMilestone3": "Halka açık beta sürümü",
-      "doraaiMilestone1": "Araştırma aşaması ve veri toplama",
-      "doraaiMilestone2": "ML model eğitimi ve doğrulama",
-      "doraaiMilestone3": "Frontend entegrasyonu ve klinik testler",
       "ticaretMilestone1": "Proje başlangıcı ve içerik planlaması",
       "ticaretMilestone2": "Web sitesi lansmanı",
       "codeshareMilestone1": "Platform geliştirme başladı",
       "codeshareMilestone2": "Kod paylaşım özellikleriyle halka açık sürüm"
-    }
+    },
+    "viewDetails": "Detayları gör"
+  },
+  "OpenSource": {
+    "title": "Açık Kaynak",
+    "subtitle": "GitHub'da herkese açık geliştirdiğim kütüphaneler, araçlar ve uygulamalar. Yıldızlar ve güncellemeler doğrudan GitHub'dan geliyor.",
+    "githubProfile": "GitHub profilim",
+    "stats": {
+      "repos": "Açık repo",
+      "stars": "Toplam yıldız",
+      "languages": "Kullanılan dil",
+      "since": "İlk repo"
+    },
+    "featuredTitle": "Öne çıkanlar",
+    "featuredDescription": "En çok emek verdiğim ve geliştirmeye devam ettiğim projeler.",
+    "languagesTitle": "Diller",
+    "languagesDescription": "Birincil dile göre repo sayısı. Filtrelemek için bir dile tıkla.",
+    "languageShare": "{count} repo · %{share}",
+    "allLanguages": "Tümü",
+    "allTitle": "Tüm repolar",
+    "count": "{count} repo",
+    "countWithLanguage": "{count} {language} reposu",
+    "sort": {
+      "label": "Sırala",
+      "recent": "Güncel",
+      "stars": "Yıldız",
+      "name": "İsim"
+    },
+    "archived": "Arşiv",
+    "updated": "Güncelleme: {date}",
+    "starsLabel": "{count} yıldız",
+    "forksLabel": "{count} fork",
+    "topics": "Konular",
+    "noDescription": "Açıklama eklenmemiş.",
+    "viewOnGithub": "GitHub",
+    "docs": "Dokümantasyon",
+    "visitSite": "Siteyi ziyaret et",
+    "loading": "Repolar yükleniyor…",
+    "error": "GitHub verilerine şu an ulaşılamıyor.",
+    "errorAction": "Repoları GitHub'da gör"
+  },
+  "Consulting": {
+    "title": "İstatistik Danışmanlığı",
+    "subtitle": "İstatistik eğitimimi ve yazılım deneyimimi; tezlerin, anketlerin ve iş verilerinin arkasındaki soruları netleştirip anlaşılır sonuçlara dönüştürmek için kullanıyorum.",
+    "ctaEmail": "E-postayla yaz",
+    "ctaContact": "İletişim sayfası",
+    "mailSubject": "İstatistik danışmanlığı hakkında",
+    "servicesTitle": "Neler yapıyorum",
+    "services": {
+      "academic": {
+        "title": "Tez & akademik analiz",
+        "description": "Yüksek lisans ve doktora tezleri ile makaleler için analiz planı, doğru testlerin seçimi, tabloların hazırlanması ve bulguların yorumlanması.",
+        "short": "Tezler ve makaleler için analiz planı ve yorum.",
+        "methods": "Hipotez testleri · Regresyon · ANOVA"
+      },
+      "survey": {
+        "title": "Anket & ölçek çalışması",
+        "description": "Anket tasarımı, örneklem büyüklüğü hesabı, geçerlik ve güvenirlik analizleri, açımlayıcı ve doğrulayıcı faktör analizi.",
+        "short": "Anket tasarımı, geçerlik-güvenirlik, faktör analizi.",
+        "methods": "Cronbach alfa · AFA / DFA · Örneklem hesabı"
+      },
+      "business": {
+        "title": "Şirket verisi & raporlama",
+        "description": "İşletme verisinin temizlenmesi ve analizi; karar almayı kolaylaştıran düzenli raporlar ve panolar.",
+        "short": "Veri temizleme, analiz, rapor ve panolar.",
+        "methods": "Veri temizleme · KPI analizi · Panolar"
+      },
+      "modelling": {
+        "title": "Tahmin & makine öğrenmesi",
+        "description": "Regresyon, zaman serisi ve sınıflandırma modelleriyle tahmin; modelin ne söylediğinin sade bir dille açıklanması.",
+        "short": "Regresyon, zaman serisi ve sınıflandırma modelleri.",
+        "methods": "Zaman serisi · Sınıflandırma · Model değerlendirme"
+      }
+    },
+    "toolsTitle": "Kullandığım araçlar",
+    "toolsDescription": "Çalışmanın ihtiyacına ve senin kullandığın ortama göre seçiyorum.",
+    "processTitle": "Nasıl çalışıyoruz",
+    "steps": {
+      "call": {
+        "title": "Tanışma",
+        "description": "Araştırma sorunu, verini ve zamanlamanı konuşuyoruz."
+      },
+      "plan": {
+        "title": "Analiz planı",
+        "description": "Uygun yöntemleri belirleyip kapsamı ve süreyi netleştiriyorum."
+      },
+      "analysis": {
+        "title": "Analiz",
+        "description": "Veriyi hazırlayıp analizleri yapıyor, tablo ve grafikleri oluşturuyorum."
+      },
+      "delivery": {
+        "title": "Teslim & açıklama",
+        "description": "Sonuçları raporla teslim ediyor, birlikte üzerinden geçip sorularını yanıtlıyorum."
+      }
+    },
+    "ctaTitle": "Bir veri setin ya da araştırma sorun mu var?",
+    "ctaDescription": "Ne üzerinde çalıştığını kısaca yaz; nasıl yardımcı olabileceğimi konuşalım.",
+    "homeDescription": "İstatistik eğitimimi tez, anket ve iş verisi analizlerinde de kullanıyorum: doğru yöntemi seçip sonuçları anlaşılır bir dille raporluyorum.",
+    "homeLink": "Danışmanlık hakkında"
   },
   "Contact": {
     "availability": "Yeni projelere açık",
@@ -173,7 +344,7 @@
     "mailSubject": "{name} portfolyo üzerinden yeni bir mesaj gönderdi",
     "copyEmail": "E-postayı panoya kopyala",
     "copied": "Panoya kopyalandı",
-    "downloadResume": "CV'yi indir",
+    "downloadResume": "CV'yi görüntüle",
     "socialTitle": "Veya beni şuralarda bul"
   },
   "NotFound": {
@@ -190,7 +361,8 @@
     "toggleLight": "Aydınlık Moda Geç",
     "switchLocale": "Dil Değiştir",
     "navigate": "Gezin",
-    "select": "Seç"
+    "select": "Seç",
+    "secret": "Bir sır buldun…"
   },
   "Footer": {
     "tagline": "Full-stack mühendislik ve veri alanında ihtiyaca özel ürünler geliştiriyorum.",
@@ -203,6 +375,37 @@
   },
   "ThemeToggle": {
     "label": "Tema değiştir"
+  },
+  "Skins": {
+    "picker": "Tema seç",
+    "default": {
+      "name": "Klasik",
+      "description": "Sade, varsayılan görünüm"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Kan camları ve damlayan kan"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Kırmızı gülen yüz ve bir fincan çay"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periyodik tablo ve kimya laboratuvarı"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portallar, uzay ve uçan daire"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Kırmızı ışın kılıcı ve yıldızlar"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Ağlar, şehir ve çizgi roman"
+    }
   },
   "TechStack": {
     "framerMotion": "React için güçlü animasyon kütüphanesi.",
@@ -230,5 +433,105 @@
     "pytorch": "Derin öğrenme framework'ü.",
     "scikitlearn": "Python'da makine öğrenimi.",
     "r": "İstatistiksel hesaplama ve grafik dili."
+  },
+  "Games": {
+    "found": "Bir sır buldun",
+    "close": "Kapat",
+    "best": "En iyi: {score}",
+    "playAgain": "Tekrar oyna",
+    "default": {
+      "title": "Burada saklı bir şey yok…",
+      "text": "…ama diğer temalarda var. Birini seç, sır orada seni bekliyor."
+    },
+    "blood": {
+      "title": "Kan İzi Analizi",
+      "intro": "Her leke, kanın uçtuğu yönde uzar; kuyruğu kaynağın tersini gösterir. Kanın çıktığı noktayı tahmin et ve duvara tıkla.",
+      "keyboard": "Klavye: oklarla nişan al, Enter ile işaretle.",
+      "round": "Tur {n}/{total}",
+      "done": "Analiz tamamlandı",
+      "total": "Toplam: {score}/{max}",
+      "error": "Hata: {cm} cm",
+      "points": "+{points} puan",
+      "next": "Sonraki tur",
+      "finish": "Sonucu gör",
+      "stats": "Ortalama hata {mean} cm · standart sapma {sd} cm",
+      "wallLabel": "Kan lekeli duvar. Kanın çıktığı noktayı işaretle."
+    },
+    "mentalist": {
+      "title": "Aklındaki Kart",
+      "pick": "Aklından bir kart tut, bana söyleme. Kartın hangi sütunda?",
+      "again": "Güzel. Şimdi hangi sütunda?",
+      "last": "Son kez: hangi sütunda?",
+      "thinking": "Düşünüyorum…",
+      "column": "{n}. sütun",
+      "columnLabel": "Kartım {n}. sütunda",
+      "reveal": "Kartın {card}.",
+      "how": "Nasıl yaptın?",
+      "explain": "Her seferinde seçtiğin sütunu ortaya koyup kartları yeniden dağıttım. Üç turdan sonra kartın hep 21 kartın tam ortasına, 11. sıraya düşer. Akıl okuma değil, matematik."
+    },
+    "chem": {
+      "title": "Sentez",
+      "intro": "Tarifteki atomları şişeyle yakala ve molekülü tamamla. Tarifte olmayan ya da fazladan gelen bir atom şişeyi kirletir; 3 hakkın var. Her molekülde atomlar hızlanır. Altın Ld'yi kaçırma!",
+      "controls": "Şişeyi fareyle ya da parmağınla sürükle; klavyede ← → ya da A / D.",
+      "start": "Başla",
+      "target": "Hedef #{n}",
+      "score": "Skor: {score}",
+      "lives": "{n} hak kaldı",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Şişe kirlendi!",
+      "result": "{score} puan · {n} molekül",
+      "canvasLabel": "Laboratuvar: yukarıdan düşen element karoları ve alttaki şişe",
+      "molecules": {
+        "water": "su",
+        "salt": "sofra tuzu",
+        "carbonDioxide": "karbondioksit",
+        "ammonia": "amonyak",
+        "methane": "metan",
+        "limestone": "kireç taşı",
+        "bakingSoda": "karbonat",
+        "sulfuricAcid": "sülfürik asit"
+      }
+    },
+    "portal": {
+      "title": "Portal Atışı",
+      "intro": "Top yeşil portala düşer, senin portalından aynı hızla çıkar. Çıkış portalını kesikli alana koy, sürükleyerek nişan al ve topu hedefe ulaştır.",
+      "keyboard": "Klavye: oklarla taşı, A/D ile döndür, Boşluk ile fırlat.",
+      "level": "Bölüm {n}/{total}",
+      "done": "Bütün bölümler bitti",
+      "total": "Toplam: {score}/{max}",
+      "launch": "Fırlat",
+      "success": "İsabet! +{points}",
+      "crash": "Kayaya çarptı.",
+      "fell": "Boşluğa düştü.",
+      "lost": "Top kayboldu.",
+      "retry": "Tekrar dene",
+      "next": "Sonraki bölüm",
+      "finish": "Sonucu gör",
+      "canvasLabel": "Portal oyun alanı: yeşil giriş portalı, kesikli yerleştirme alanı ve hedef."
+    },
+    "sith": {
+      "title": "Kristal Muhafızı",
+      "intro": "Ortadaki kristali her yönden gelen lazerlere karşı koru. Kılıcını çevir; lazer kılıca çarpınca geri seker. Art arda yansıttıkça çarpan büyür, 3 isabette kristal çatlar.",
+      "controls": "Kılıcı fareyle ya da parmağınla çevir; klavyede ← → ya da A / D.",
+      "start": "Başla",
+      "score": "Skor: {score}",
+      "combo": "×{n}",
+      "lives": "{n} can kaldı",
+      "over": "Kristal çatladı!",
+      "result": "{score} puan · {n} yansıtma",
+      "canvasLabel": "Ortada bir kristal, çevresinde kılıç ve dışarıdan gelen lazerler"
+    },
+    "spider": {
+      "title": "Ağ Salıncağı",
+      "intro": "Küçük örümceği şehrin üstünde kancadan kancaya salla. Basılı tutunca öndeki kancaya ağ atar ve salınırsın; tuttukça ip kısalır, hızlanırsın. Bırakınca uçarsın. Sokağa düşmeden ne kadar uzağa gidebilirsin?",
+      "controls": "Fareyle ya da parmağınla basılı tut; klavyede Boşluk ya da ↑.",
+      "start": "Başla",
+      "hint": "Basılı tut",
+      "distance": "{m} m",
+      "over": "Sokağa düştün!",
+      "result": "{m} metre · {n} salınım",
+      "canvasLabel": "Şehrin üstünde kancalar ve ağına asılı küçük bir örümcek"
+    }
   }
 }

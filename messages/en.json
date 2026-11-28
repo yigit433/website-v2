@@ -16,6 +16,14 @@
       "description": "A curated selection of projects I've built — shipped web apps, data tools, and experiments across full-stack and machine learning.",
       "suffix": "Project – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Open Source – Yiğit Efe Avcı",
+      "description": "Open-source libraries, tools and apps by Yiğit Efe Avcı on GitHub — Go, Rust, TypeScript and more."
+    },
+    "consulting": {
+      "title": "Statistics Consulting – Yiğit Efe Avcı",
+      "description": "Statistics consulting for theses and academic papers, surveys and scales, business data reporting and forecasting models — with SPSS, R, Python and Excel."
+    },
     "contact": {
       "title": "Contact – Yiğit Efe Avcı",
       "description": "Let's build something together. Send a message, copy my email, or find me on social."
@@ -24,6 +32,8 @@
   "Navigation": {
     "home": "Home",
     "projects": "Projects",
+    "openSource": "Open Source",
+    "consulting": "Consulting",
     "aboutMe": "About me",
     "contact": "Contact"
   },
@@ -40,7 +50,7 @@
   },
   "Config": {
     "position": "Full-stack Developer",
-    "description": "Hello 👋, I'm a student. I'm {age} years old now and I have some small projects. I spend more time from classes on my projects and cycling."
+    "description": "I'm a full-stack developer studying statistics at Istanbul Ticaret University. I build scalable web applications with Next.js, Go and Python, and draw on my background in statistics and data analysis to ship data-driven products."
   },
   "Education": {
     "title": "Education Life",
@@ -59,6 +69,73 @@
       }
     },
     "current": "Nowadays"
+  },
+  "Experience": {
+    "title": "Work Experience",
+    "present": "Present",
+    "showAll": "Show all ({count} more)",
+    "showLess": "Show less",
+    "types": {
+      "internship": "Internship",
+      "selfEmployed": "Self-employed",
+      "partTime": "Part-time",
+      "fullTime": "Full-time",
+      "contract": "Contract",
+      "freelance": "Freelance"
+    },
+    "modes": {
+      "onSite": "On-site",
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    },
+    "locations": {
+      "istanbul": "Istanbul, Türkiye",
+      "london": "London Area, United Kingdom"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Long-Term Statistics Intern",
+        "description": "Statistics Long-Term Intern at the Statistics Unit of ITOSAM (Istanbul Chamber of Commerce Strategic Research Center)."
+      },
+      "itoSummer": {
+        "title": "Statistics Summer Intern",
+        "description": "Statistics Summer Intern at the Statistics Unit of ITOSAM (Istanbul Chamber of Commerce Strategic Research Center)."
+      },
+      "meyaArchitect": {
+        "title": "System Architect",
+        "description": "As Systems Architect at Meya Teknoloji, I design and oversee the core infrastructure, server environments, and backend architecture powering our products."
+      },
+      "meyaCofounder": {
+        "title": "Co-Founder",
+        "description": "As Co-Founder at Meya Teknoloji, I drive the overall technology strategy, product vision, and operational execution."
+      },
+      "statsPresident": {
+        "title": "President",
+        "description": "Leading the executive board and operational teams to steer community strategy, institutional relations, and member-focused technical events."
+      },
+      "statsDataHead": {
+        "title": "Head of Data and Development Unit",
+        "description": "Led the society's data strategy, digital infrastructure, and academic integrity. Developed internal systems, conducted data analysis, and supported cross-unit coordination."
+      },
+      "statsItHead": {
+        "title": "Head of IT Committee",
+        "description": "Directed the IT committee to manage the society's digital tools, support event tech, and streamline team workflows."
+      },
+      "archiveOfficer": {
+        "title": "Archive Officer",
+        "description": "Istanbul Beyoğlu Law Unit"
+      },
+      "codeSharePartner": {
+        "title": "Managing Partner"
+      },
+      "codeShareDev": {
+        "title": "Software Developer"
+      },
+      "kondaInterviewer": {
+        "title": "Field Interviewer",
+        "description": "Conducted fieldwork for nationwide surveys, including face-to-face interviews and data collection. Ensured accurate and reliable input for research projects by following methodological standards and engaging directly with participants."
+      }
+    }
   },
   "AboutMe": {
     "title": "About Me",
@@ -83,10 +160,16 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Focus Areas",
       "focusAreasValue": "CI/CD, Data Modeling, Statistical Computing"
-    }
+    },
+    "headline": "Full-stack Developer · Statistics Student",
+    "currentRolesTitle": "Current Roles",
+    "atAGlance": "At a Glance",
+    "connect": "Connect",
+    "resumeTitle": "Resume"
   },
   "Projects": {
     "title": "Projects",
+    "subtitle": "A selection of web apps and tools I've taken from idea to launch.",
     "visitSite": "Visit Site",
     "liveDemo": "Live Demo",
     "github": "Github",
@@ -94,13 +177,11 @@
     "aboutProject": "About This Project",
     "descriptions": {
       "pickin": "A minimalist and fast lottery system. It offers real-time updates, a secure participation structure, and a modern interface.",
-      "doraai": "For lives that start tomorrows in health.",
       "ticaretIstatistik": "This project highlights the Istanbul Commerce University Statistics Program, offering a concise overview of its structure, scope, and opportunities for students and stakeholders.",
       "codeShare": "A platform where you can share your code and earn money."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co is a minimalist and high-performance lottery system powered by Redis and PostgreSQL on the backend with a Next.js frontend. It provides real-time draw updates, a secure and transparent participation structure, and a sleek modern interface designed for speed and reliability.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi) is an AI-powered birth risk analysis system built with Python and FastAPI on the backend and Next.js on the frontend. It uses machine learning models to predict and assess health risks during childbirth, helping medical professionals make data-driven decisions for safer deliveries.",
       "ticaretIstatistikDetail": "Ticaret İstatistik is a web project showcasing the Istanbul Commerce University Statistics Program. Built with Next.js and Tailwind CSS, it presents the program's curriculum, faculty, research areas, and career opportunities in a clean, accessible format for prospective students and stakeholders.",
       "codeShareDetail": "Code Share is a web platform built with React.js and Tailwind CSS where developers can share their code snippets publicly. It provides a simple, intuitive interface for publishing, discovering, and organizing code examples across various programming languages."
     },
@@ -113,14 +194,9 @@
     "caseStudies": {
       "pickinProblem": "Traditional lottery systems suffered from opaque draws, laggy participant updates, and integrity questions that eroded trust before a single prize was even announced.",
       "pickinApproach": "Redis handles sub-second draw broadcasting while PostgreSQL is the authoritative participant ledger. A Next.js frontend streams updates live, and winner selection commits in a single atomic transaction so the UI and the database can never disagree.",
-      "pickinOutcome": "Ships a verifiable participation flow where every draw can be replayed from the ledger. The transparent mechanics became the main selling point in early partner conversations.",
-      "doraaiProblem": "Birth risk assessment in many clinics still leans on intuition and scattered records, leaving measurable risk signals unused and making cross-specialist handoffs inconsistent.",
-      "doraaiApproach": "Machine learning models trained on anonymized historical birth data, served through a FastAPI inference endpoint, with a Next.js clinical dashboard that surfaces the top contributing risk factors behind every prediction — so the recommendation is never a black box.",
-      "doraaiOutcome": "Delivered a working prototype serving explainable predictions in real time. The per-prediction risk-factor breakdown — not the raw probability score — was the feature clinicians consistently highlighted in feedback."
+      "pickinOutcome": "Ships a verifiable participation flow where every draw can be replayed from the ledger. The transparent mechanics became the main selling point in early partner conversations."
     },
     "featured": "Featured",
-    "all": "All",
-    "searchInAll": "Search in all projects",
     "searchPlaceholder": "Search projects...",
     "noProjectsFound": "No projects match your filters.",
     "showingCount": "Showing {count} of {total} projects",
@@ -138,14 +214,109 @@
       "pickinMilestone1": "Backend infrastructure and database design",
       "pickinMilestone2": "Real-time draw system implemented",
       "pickinMilestone3": "Public beta release",
-      "doraaiMilestone1": "Research phase and data collection",
-      "doraaiMilestone2": "ML model training and validation",
-      "doraaiMilestone3": "Frontend integration and clinical testing",
       "ticaretMilestone1": "Project kickoff and content planning",
       "ticaretMilestone2": "Website launch",
       "codeshareMilestone1": "Platform development started",
       "codeshareMilestone2": "Public release with code sharing features"
-    }
+    },
+    "viewDetails": "View details"
+  },
+  "OpenSource": {
+    "title": "Open Source",
+    "subtitle": "Libraries, tools and apps I build in the open on GitHub. Stars and updates come straight from GitHub.",
+    "githubProfile": "My GitHub",
+    "stats": {
+      "repos": "Public repos",
+      "stars": "Total stars",
+      "languages": "Languages",
+      "since": "First repo"
+    },
+    "featuredTitle": "Featured",
+    "featuredDescription": "The projects I've put the most into and keep working on.",
+    "languagesTitle": "Languages",
+    "languagesDescription": "Repositories by primary language. Click one to filter.",
+    "languageShare": "{count, plural, one {# repo} other {# repos}} · {share}%",
+    "allLanguages": "All",
+    "allTitle": "All repositories",
+    "count": "{count, plural, one {# repository} other {# repositories}}",
+    "countWithLanguage": "{count, plural, one {# {language} repository} other {# {language} repositories}}",
+    "sort": {
+      "label": "Sort",
+      "recent": "Recent",
+      "stars": "Stars",
+      "name": "Name"
+    },
+    "archived": "Archived",
+    "updated": "Updated {date}",
+    "starsLabel": "{count, plural, one {# star} other {# stars}}",
+    "forksLabel": "{count, plural, one {# fork} other {# forks}}",
+    "topics": "Topics",
+    "noDescription": "No description yet.",
+    "viewOnGithub": "GitHub",
+    "docs": "Docs",
+    "visitSite": "Visit site",
+    "loading": "Loading repositories…",
+    "error": "GitHub can't be reached right now.",
+    "errorAction": "See the repositories on GitHub"
+  },
+  "Consulting": {
+    "title": "Statistics Consulting",
+    "subtitle": "I use my statistics training and software experience to sharpen the questions behind theses, surveys and business data, and turn them into results that are easy to follow.",
+    "ctaEmail": "Email me",
+    "ctaContact": "Contact page",
+    "mailSubject": "About statistics consulting",
+    "servicesTitle": "What I do",
+    "services": {
+      "academic": {
+        "title": "Thesis & academic analysis",
+        "description": "Analysis plans for master's and PhD theses and papers, choosing the right tests, preparing tables and interpreting the findings.",
+        "short": "Analysis plans and interpretation for theses and papers.",
+        "methods": "Hypothesis tests · Regression · ANOVA"
+      },
+      "survey": {
+        "title": "Surveys & scales",
+        "description": "Questionnaire design, sample size calculation, validity and reliability analysis, exploratory and confirmatory factor analysis.",
+        "short": "Questionnaire design, validity and reliability, factor analysis.",
+        "methods": "Cronbach's alpha · EFA / CFA · Sample size"
+      },
+      "business": {
+        "title": "Business data & reporting",
+        "description": "Cleaning and analysing business data, with regular reports and dashboards that make decisions easier.",
+        "short": "Data cleaning, analysis, reports and dashboards.",
+        "methods": "Data cleaning · KPI analysis · Dashboards"
+      },
+      "modelling": {
+        "title": "Forecasting & machine learning",
+        "description": "Forecasts with regression, time series and classification models, and a plain-language account of what the model says.",
+        "short": "Regression, time series and classification models.",
+        "methods": "Time series · Classification · Model evaluation"
+      }
+    },
+    "toolsTitle": "Tools I use",
+    "toolsDescription": "I pick them to suit the work and the environment you already use.",
+    "processTitle": "How we work",
+    "steps": {
+      "call": {
+        "title": "Intro",
+        "description": "We talk through your research question, your data and your timeline."
+      },
+      "plan": {
+        "title": "Analysis plan",
+        "description": "I choose suitable methods and pin down the scope and timing."
+      },
+      "analysis": {
+        "title": "Analysis",
+        "description": "I prepare the data, run the analyses and build the tables and charts."
+      },
+      "delivery": {
+        "title": "Delivery & walkthrough",
+        "description": "I hand over the results in a report, go through them with you and answer your questions."
+      }
+    },
+    "ctaTitle": "Got a dataset or a research question?",
+    "ctaDescription": "Write a few lines about what you're working on and let's see how I can help.",
+    "homeDescription": "I also put my statistics training to work on thesis, survey and business data analysis: choosing the right method and reporting the results in plain language.",
+    "homeLink": "About consulting"
   },
   "Contact": {
     "availability": "Available for new projects",
@@ -173,7 +344,7 @@
     "mailSubject": "New message from {name} via portfolio",
     "copyEmail": "Copy email to clipboard",
     "copied": "Copied to clipboard",
-    "downloadResume": "Download resume",
+    "downloadResume": "View resume",
     "socialTitle": "Or find me on"
   },
   "NotFound": {
@@ -190,7 +361,8 @@
     "toggleLight": "Switch to Light Mode",
     "switchLocale": "Switch Language",
     "navigate": "Navigate",
-    "select": "Select"
+    "select": "Select",
+    "secret": "You found a secret…"
   },
   "Footer": {
     "tagline": "Building tailor-made products at the intersection of full-stack engineering and data.",
@@ -203,6 +375,37 @@
   },
   "ThemeToggle": {
     "label": "Toggle theme"
+  },
+  "Skins": {
+    "picker": "Choose theme",
+    "default": {
+      "name": "Classic",
+      "description": "The clean default look"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Blood slides and drips"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "A red smiley and a cup of tea"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periodic tiles and a chemistry lab"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portals, outer space and a flying saucer"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "A red energy blade and the stars"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Webs, the city and comic panels"
+    }
   },
   "TechStack": {
     "framerMotion": "Powerful animation library for React and modern UIs.",
@@ -230,5 +433,105 @@
     "pytorch": "Deep learning framework.",
     "scikitlearn": "Machine learning in Python.",
     "r": "Statistical computing and graphics language."
+  },
+  "Games": {
+    "found": "You found a secret",
+    "close": "Close",
+    "best": "Best: {score}",
+    "playAgain": "Play again",
+    "default": {
+      "title": "Nothing hidden here…",
+      "text": "…but the other themes have something. Pick one and the secret is waiting."
+    },
+    "blood": {
+      "title": "Bloodstain Analysis",
+      "intro": "Each stain stretches the way the blood flew, and its tail points away from the source. Guess where the blood came from and click the wall.",
+      "keyboard": "Keyboard: aim with the arrows, mark with Enter.",
+      "round": "Round {n}/{total}",
+      "done": "Analysis complete",
+      "total": "Total: {score}/{max}",
+      "error": "Off by {cm} cm",
+      "points": "+{points} points",
+      "next": "Next round",
+      "finish": "See result",
+      "stats": "Mean error {mean} cm · standard deviation {sd} cm",
+      "wallLabel": "A bloodstained wall. Mark where the blood came from."
+    },
+    "mentalist": {
+      "title": "The Card You're Thinking Of",
+      "pick": "Think of a card and don't tell me. Which column is it in?",
+      "again": "Good. Which column now?",
+      "last": "Last time: which column?",
+      "thinking": "Thinking…",
+      "column": "Column {n}",
+      "columnLabel": "My card is in column {n}",
+      "reveal": "Your card is {card}.",
+      "how": "How did you do that?",
+      "explain": "Each time, I put the column you picked in the middle and dealt the cards again. After three rounds your card always lands in the very middle of the 21, as the 11th card. Not mind reading, just maths."
+    },
+    "chem": {
+      "title": "Synthesis",
+      "intro": "Catch the recipe's atoms in your flask to complete the molecule. An atom that isn't in the recipe, or one too many, contaminates the flask; you have 3 lives. Atoms speed up with every molecule. Don't miss the golden Ld!",
+      "controls": "Drag the flask with the mouse or your finger; on a keyboard, ← → or A / D.",
+      "start": "Start",
+      "target": "Target #{n}",
+      "score": "Score: {score}",
+      "lives": "{n} lives left",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Flask contaminated!",
+      "result": "{score} points · {n} molecules",
+      "canvasLabel": "Lab: element tiles falling from above and the flask below",
+      "molecules": {
+        "water": "water",
+        "salt": "table salt",
+        "carbonDioxide": "carbon dioxide",
+        "ammonia": "ammonia",
+        "methane": "methane",
+        "limestone": "limestone",
+        "bakingSoda": "baking soda",
+        "sulfuricAcid": "sulfuric acid"
+      }
+    },
+    "portal": {
+      "title": "Portal Shot",
+      "intro": "The ball drops into the green portal and comes out of yours at the same speed. Put your exit portal in the dashed zone, drag to aim and get the ball to the target.",
+      "keyboard": "Keyboard: move with the arrows, turn with A/D, launch with Space.",
+      "level": "Level {n}/{total}",
+      "done": "All levels cleared",
+      "total": "Total: {score}/{max}",
+      "launch": "Launch",
+      "success": "Hit! +{points}",
+      "crash": "It hit a rock.",
+      "fell": "It fell into the void.",
+      "lost": "The ball got lost.",
+      "retry": "Try again",
+      "next": "Next level",
+      "finish": "See result",
+      "canvasLabel": "Portal playing field: green entry portal, dashed placement zone and the target."
+    },
+    "sith": {
+      "title": "Crystal Guard",
+      "intro": "Guard the crystal in the middle from lasers coming in from every side. Turn your blade: a laser that hits it bounces back. Deflect several in a row and the multiplier grows; three hits and the crystal cracks.",
+      "controls": "Turn the blade with the mouse or your finger; on a keyboard, ← → or A / D.",
+      "start": "Start",
+      "score": "Score: {score}",
+      "combo": "×{n}",
+      "lives": "{n} lives left",
+      "over": "The crystal cracked!",
+      "result": "{score} points · {n} deflected",
+      "canvasLabel": "A crystal in the middle, a blade around it and lasers coming in"
+    },
+    "spider": {
+      "title": "Web Swing",
+      "intro": "Swing the little spider across the city from hook to hook. Hold to shoot a web at the hook ahead and swing; the longer you hold, the more the strand reels in and the faster you go. Let go to fly. How far can you get before you hit the street?",
+      "controls": "Hold the mouse button or your finger down; on a keyboard, Space or ↑.",
+      "start": "Start",
+      "hint": "Hold",
+      "distance": "{m} m",
+      "over": "You hit the street!",
+      "result": "{m} metres · {n} swings",
+      "canvasLabel": "Hooks above the city and a little spider hanging from its web"
+    }
   }
 }

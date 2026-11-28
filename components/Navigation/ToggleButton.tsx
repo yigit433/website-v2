@@ -12,7 +12,7 @@ const ToggleButton = ({ open, toggle }: Props) => (
     whileTap={{ scale: 0.92 }}
     aria-label={open ? "Close menu" : "Open menu"}
     aria-expanded={open}
-    className="min-[940px]:hidden w-9 h-9 flex items-center justify-center rounded-lg border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)] hover:bg-[color:var(--accent-soft)] transition-colors"
+    className="min-[960px]:hidden w-9 h-9 flex items-center justify-center rounded-lg border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)] hover:bg-[color:var(--accent-soft)] transition-colors"
   >
     <AnimatePresence mode="wait" initial={false}>
       <motion.span

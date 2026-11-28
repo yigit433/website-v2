@@ -45,37 +45,12 @@ export const projects: Project[] = [
     },
   },
   {
-    title: "DORA AI",
-    slug: "dora-ai",
-    descriptionKey: "doraai",
-    detailDescriptionKey: "doraaiDetail",
-    technologies: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Tailwind CSS"],
-    image: "/DoraAI-Banner.png",
-    buttons: [
-      { nameKey: "github", to: "https://github.com/Dogumda-Risk-Analizi" },
-      { nameKey: "liveDemo", to: "#" },
-    ],
-    screenshots: ["/DoraAI-Banner.png", "/DoraAI-Banner.png", "/DoraAI-Banner.png"],
-    startDate: "2024-01",
-    milestones: [
-      { date: "2024-01", labelKey: "doraaiMilestone1" },
-      { date: "2024-04", labelKey: "doraaiMilestone2" },
-      { date: "2024-09", labelKey: "doraaiMilestone3" },
-    ],
-    featured: true,
-    caseStudy: {
-      problemKey: "doraaiProblem",
-      approachKey: "doraaiApproach",
-      outcomeKey: "doraaiOutcome",
-    },
-  },
-  {
     title: "Ticaret İstatistik",
     slug: "ticaret-istatistik",
     descriptionKey: "ticaretIstatistik",
     detailDescriptionKey: "ticaretIstatistikDetail",
     technologies: ["Next.js", "Tailwind CSS"],
-    image: "/Ticaret-Istatistik.jpg",
+    image: "/projects/ticaret-istatistik/home.jpg",
     buttons: [
       {
         nameKey: "github",
@@ -83,7 +58,13 @@ export const projects: Project[] = [
       },
       { nameKey: "visitSite", to: "https://ticaretistatistik.github.io/" },
     ],
-    screenshots: ["/Ticaret-Istatistik.jpg", "/Ticaret-Istatistik.jpg", "/Ticaret-Istatistik.jpg"],
+    screenshots: [
+      "/projects/ticaret-istatistik/home.jpg",
+      "/projects/ticaret-istatistik/sozluk.jpg",
+      "/projects/ticaret-istatistik/araclar.jpg",
+      "/projects/ticaret-istatistik/blog.jpg",
+      "/projects/ticaret-istatistik/docs.jpg",
+    ],
     startDate: "2023-10",
     milestones: [
       { date: "2023-10", labelKey: "ticaretMilestone1" },
@@ -95,7 +76,7 @@ export const projects: Project[] = [
     slug: "code-share",
     descriptionKey: "codeShare",
     detailDescriptionKey: "codeShareDetail",
-    technologies: ["react.js", "Tailwind CSS"],
+    technologies: ["React", "Tailwind CSS"],
     image: "/codeshareme.gif",
     buttons: [{ nameKey: "visitSite", to: "https://codeshare.me/" }],
     screenshots: ["/codeshareme.gif", "/codeshareme.gif", "/codeshareme.gif"],

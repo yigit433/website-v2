@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import { getFeaturedProjects } from "@/data/projects";
+import SectionUnderline from "@/components/Theme/SectionUnderline";
 
 export default function FeaturedProjects() {
   const tHome = useTranslations("Home");
@@ -28,6 +29,7 @@ export default function FeaturedProjects() {
           <h2 className="display text-3xl md:text-4xl text-balance">
             {tHome("featuredProjectsTitle")}
           </h2>
+          <SectionUnderline seed={31} />
           <p className="text-[color:var(--muted-foreground)] text-sm md:text-base text-pretty">
             {tHome("featuredProjectsDescription")}
           </p>
@@ -64,7 +66,25 @@ export default function FeaturedProjects() {
               href={`/projects/${project.slug}`}
               className="group block h-full"
             >
-              <div className="overflow-hidden aspect-[16/9]">
+              <div className="relative overflow-hidden aspect-[16/9]">
+                <span aria-hidden="true" className="skin-blood evidence-tag hand absolute right-3 top-3 z-10 rotate-3">
+                  № {String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-mentalist case-tag hand absolute right-3 top-0 z-10">
+                  № {String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-chem lab-tag hand absolute right-3 top-3 z-10 -rotate-2">
+                  № {String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-sith sith-tag absolute right-3 top-3 z-10">
+                  TK-{String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-spider comic-tag absolute right-3 top-3 z-10">
+                  #{String(i + 1).padStart(2, "0")}
+                </span>
+                <span aria-hidden="true" className="skin-portal dimension-tag hand absolute right-3 top-3 z-10 rotate-2">
+                  C-{String(i + 1).padStart(2, "0")}
+                </span>
                 <Image
                   src={project.image}
                   alt=""

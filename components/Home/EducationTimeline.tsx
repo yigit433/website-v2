@@ -3,7 +3,15 @@
 import { useTranslations } from "next-intl";
 import { motion } from "framer-motion";
 
-export default function EducationTimeline() {
+import BloodDrop from "@/components/Theme/BloodDrop";
+import SmileyMark from "@/components/Theme/SmileyMark";
+import HexMark from "@/components/Theme/HexMark";
+import PortalMark from "@/components/Theme/PortalMark";
+import KyberMark from "@/components/Theme/KyberMark";
+import WebMark from "@/components/Theme/WebMark";
+import SectionUnderline from "@/components/Theme/SectionUnderline";
+
+export default function EducationTimeline({ className = "" }: { className?: string }) {
   const t = useTranslations("Education");
 
   const education = [
@@ -22,16 +30,19 @@ export default function EducationTimeline() {
   ];
 
   return (
-    <section className="py-24 px-6 max-w-3xl mx-auto w-full">
+    <section className={`w-full ${className}`}>
       <motion.h2
         initial={{ opacity: 0, y: -10 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
         viewport={{ once: true }}
-        className="display text-3xl md:text-4xl mb-10 text-balance"
+        className="display text-3xl md:text-4xl mb-2 text-balance"
       >
         {t("title")}
       </motion.h2>
+      <div className="mb-6 h-6">
+        <SectionUnderline seed={41} />
+      </div>
       <div className="relative border-l border-[color:var(--card-border)] pl-8 space-y-10">
         {education.map((item, index) => {
           const isCurrent = item.date.includes(t("current"));
@@ -45,14 +56,37 @@ export default function EducationTimeline() {
               className="relative"
             >
               {isCurrent && (
-                <span className="absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-3" />
+                <>
+                  <span className="skin-blood absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-[15px]" />
+                  <span className="skin-not-blood absolute w-3 h-3 rounded-full bg-[color:var(--accent)] opacity-60 animate-ping left-[-34px] top-3" />
+                </>
               )}
+              {/* Timeline marker per skin: dot (Classic), blood drop (Dexter), smiley (The Mentalist) */}
               <div
-                className={`absolute w-3 h-3 rounded-full left-[-34px] top-3 ring-4 ring-[color:var(--background)] ${
-                  isCurrent
-                    ? "bg-[color:var(--accent)]"
-                    : "bg-[color:var(--color-grey)]"
+                className={`skin-default absolute w-3 h-3 rounded-full left-[-34px] top-3 ring-4 ring-[color:var(--background)] ${
+                  isCurrent ? "bg-[color:var(--accent)]" : "bg-[color:var(--color-grey)]"
                 }`}
+              />
+              <BloodDrop muted={!isCurrent} className="skin-blood absolute left-[-35px] top-[9px] w-3.5 h-[19px]" />
+              <SmileyMark
+                muted={!isCurrent}
+                className="skin-mentalist absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
+              />
+              <HexMark
+                muted={!isCurrent}
+                className="skin-chem absolute left-[-37px] top-[9px] w-[18px] h-[18px] bg-[color:var(--background)]"
+              />
+              <PortalMark
+                muted={!isCurrent}
+                className="skin-portal absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
+              />
+              <KyberMark
+                muted={!isCurrent}
+                className="skin-sith absolute left-[-37px] top-[9px] w-[18px] h-[18px] bg-[color:var(--background)]"
+              />
+              <WebMark
+                muted={!isCurrent}
+                className="skin-spider absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
               />
 
               <div className="card card-hover p-6 md:p-7">

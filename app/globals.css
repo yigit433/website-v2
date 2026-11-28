@@ -3,6 +3,9 @@
 /* ───────────────────────────────────────────────
    Design tokens
    ─────────────────────────────────────────────── */
+/* ── Skin: "Classic" (default) ───────────────────────────────────────────
+   The original design. Show skins below override these tokens via the
+   data-skin attribute on <html>. */
 :root {
   /* Surface */
   --background: #f6f8fb;
@@ -46,6 +49,13 @@
   /* Fonts */
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-hand: var(--font-caveat), "Bradley Hand", cursive;
+
+  /* Theme-art colours (only visible in the show skins) */
+  --blood: #a3111f;
+  --blood-bright: #d01c2c;
+  --blood-dark: #5e0711;
+  --smiley: #b3362b;
 }
 
 .dark {
@@ -86,6 +96,477 @@
   --btn-primary-hover-bg: #6b7ca1;
 }
 
+/* ── Skin: "Dexter" (blood slides) ─────────────────────────────────────
+   Forensic-lab blacks, bone whites and one blood red. Legacy token names
+   (icewhite / babyblue / nightblue) are remapped so existing components
+   pick up the palette without changes. */
+:root[data-skin="blood"] {
+  /* Surface — bone-white lab bench */
+  --background: #f3f0ec;
+  --background-elevated: #ffffff;
+  --foreground: #1c1416;
+  --muted-foreground: #6e6264;
+
+  /* Blood */
+  --blood: #a3111f;
+  --blood-bright: #d01c2c;
+  --blood-dark: #5e0711;
+  --blood-glow: rgba(163, 17, 31, 0.35);
+
+  /* Legacy palette, remapped */
+  --color-icewhite: #fff6f6;
+  --color-babyblue: #f2b8bd;
+  --color-nightblue-light: #a3111f;
+  --color-nightblue-dark: #5e0711;
+  --color-grey: #b3a8a8;
+
+  /* Accent */
+  --accent: #a3111f;
+  --accent-soft: rgba(163, 17, 31, 0.08);
+  --accent-ring: rgba(163, 17, 31, 0.35);
+
+  /* Cards + borders */
+  --card-bg: rgba(255, 255, 255, 0.78);
+  --card-border: rgba(28, 20, 22, 0.09);
+
+  /* Shadows — warm, never pure black */
+  --shadow-tint: 40 12 16;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.07);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.09),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.14),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  /* Buttons */
+  --btn-bg: #fbf7f5;
+  --btn-text: #1c1416;
+  --btn-hover-bg: #a3111f;
+  --btn-hover-text: #fff6f6;
+  --btn-primary-hover-bg: #5e0711;
+}
+
+:root.dark[data-skin="blood"] {
+  /* Surface — the lab at night */
+  --background: #0c0909;
+  --background-elevated: #161011;
+  --foreground: #f1ebe8;
+  --muted-foreground: #a59a98;
+
+  --blood: #b3121f;
+  --blood-bright: #ec2f40;
+  --blood-dark: #4a050c;
+  --blood-glow: rgba(236, 47, 64, 0.35);
+
+  --color-icewhite: #fff6f6;
+  --color-babyblue: #ff8a95;
+  --color-nightblue-light: #b3121f;
+  --color-nightblue-dark: #2a0a0e;
+  --color-grey: #6f6263;
+
+  --accent: #ef4a5a;
+  --accent-soft: rgba(239, 74, 90, 0.12);
+  --accent-ring: rgba(239, 74, 90, 0.42);
+
+  --card-bg: rgba(30, 20, 22, 0.62);
+  --card-border: rgba(241, 235, 232, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #1d1416;
+  --btn-text: #f1ebe8;
+  --btn-hover-bg: #b3121f;
+  --btn-hover-text: #ffffff;
+  --btn-primary-hover-bg: #e0283a;
+}
+
+
+/* ── Skin: "The Mentalist" ────────────────────────────────────────────────
+   Warm Sacramento sunlight, honey and cream paper, dark leather, and one
+   painted red. */
+:root[data-skin="mentalist"] {
+  --background: #f4ede1;
+  --background-elevated: #fffaf2;
+  --foreground: #2b231d;
+  --muted-foreground: #6f6257;
+
+  --smiley: #b3362b;
+  --honey: #c8913a;
+
+  --color-icewhite: #fff8ee;
+  --color-babyblue: #e7c98f;
+  --color-nightblue-light: #3a2d24;
+  --color-nightblue-dark: #241b15;
+  --color-grey: #b8aa99;
+
+  --accent: #b3362b;
+  --accent-soft: rgba(179, 54, 43, 0.09);
+  --accent-ring: rgba(179, 54, 43, 0.35);
+
+  --card-bg: rgba(255, 250, 242, 0.82);
+  --card-border: rgba(43, 35, 29, 0.1);
+
+  --shadow-tint: 58 40 24;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fffaf2;
+  --btn-text: #2b231d;
+  --btn-hover-bg: #3a2d24;
+  --btn-hover-text: #fff8ee;
+  --btn-primary-hover-bg: #b3362b;
+}
+
+:root.dark[data-skin="mentalist"] {
+  --background: #15110e;
+  --background-elevated: #1e1814;
+  --foreground: #f1e7d8;
+  --muted-foreground: #a89a8a;
+
+  --smiley: #d64a3d;
+  --honey: #e2c07f;
+
+  --color-icewhite: #fff8ee;
+  --color-babyblue: #e2c07f;
+  --color-nightblue-light: #b3362b;
+  --color-nightblue-dark: #2a1d16;
+  --color-grey: #75695d;
+
+  --accent: #e0675a;
+  --accent-soft: rgba(224, 103, 90, 0.12);
+  --accent-ring: rgba(224, 103, 90, 0.4);
+
+  --card-bg: rgba(38, 30, 24, 0.66);
+  --card-border: rgba(241, 231, 216, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #241c17;
+  --btn-text: #f1e7d8;
+  --btn-hover-bg: #b3362b;
+  --btn-hover-text: #fff8ee;
+  --btn-primary-hover-bg: #d64a3d;
+}
+
+/* ── Skin: "Breaking Bad" ─────────────────────────────────────────────────
+   Chemistry-lab greens, hazmat yellow and crystal blue. */
+:root[data-skin="chem"] {
+  --background: #eef2e8;
+  --background-elevated: #fbfdf8;
+  --foreground: #172116;
+  --muted-foreground: #5f6d5c;
+
+  --chem-green: #2f7d32;
+  --chem-dark: #123d18;
+  --hazmat: #e9c43b;
+  --crystal: #46b9e6;
+
+  --color-icewhite: #f4fbef;
+  --color-babyblue: #a8d5a0;
+  --color-nightblue-light: #2f6b33;
+  --color-nightblue-dark: #123d18;
+  --color-grey: #a9b4a5;
+
+  --accent: #2e7a33;
+  --accent-soft: rgba(46, 122, 51, 0.09);
+  --accent-ring: rgba(46, 122, 51, 0.35);
+
+  --card-bg: rgba(251, 253, 248, 0.8);
+  --card-border: rgba(23, 33, 22, 0.1);
+
+  --shadow-tint: 20 40 22;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfdf8;
+  --btn-text: #172116;
+  --btn-hover-bg: #2f6b33;
+  --btn-hover-text: #f4fbef;
+  --btn-primary-hover-bg: #123d18;
+}
+
+:root.dark[data-skin="chem"] {
+  --background: #0a120c;
+  --background-elevated: #101b13;
+  --foreground: #e4eee0;
+  --muted-foreground: #93a58f;
+
+  --chem-green: #5bc463;
+  --chem-dark: #0f3315;
+  --hazmat: #f2cf4a;
+  --crystal: #5fd3ff;
+
+  --color-icewhite: #f4fbef;
+  --color-babyblue: #8fd796;
+  --color-nightblue-light: #2f7d32;
+  --color-nightblue-dark: #0f3315;
+  --color-grey: #5f6f5c;
+
+  --accent: #6fd877;
+  --accent-soft: rgba(111, 216, 119, 0.12);
+  --accent-ring: rgba(111, 216, 119, 0.4);
+
+  --card-bg: rgba(20, 34, 24, 0.66);
+  --card-border: rgba(228, 238, 224, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #142218;
+  --btn-text: #e4eee0;
+  --btn-hover-bg: #2f7d32;
+  --btn-hover-text: #f4fbef;
+  --btn-primary-hover-bg: #3f9a44;
+}
+
+/* ── Skin: "Rick and Morty" ──────────────────────────────────────────────
+   Portal-fluid green, sci-fi cyan and deep-space navy. */
+:root[data-skin="portal"] {
+  --background: #eef5f4;
+  --background-elevated: #fbfefd;
+  --foreground: #131a2c;
+  --muted-foreground: #5a6679;
+
+  --portal: #4f9f24;
+  --portal-bright: #97ce4c;
+  --portal-cyan: #2aa7c0;
+
+  --color-icewhite: #f3fbec;
+  --color-babyblue: #b9e48a;
+  --color-nightblue-light: #1d2a4a;
+  --color-nightblue-dark: #0e1428;
+  --color-grey: #a3adb9;
+
+  --accent: #3d8a1c;
+  --accent-soft: rgba(61, 138, 28, 0.1);
+  --accent-ring: rgba(61, 138, 28, 0.35);
+
+  --card-bg: rgba(251, 254, 253, 0.8);
+  --card-border: rgba(19, 26, 44, 0.09);
+
+  --shadow-tint: 18 30 48;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfefd;
+  --btn-text: #131a2c;
+  --btn-hover-bg: #1d2a4a;
+  --btn-hover-text: #f3fbec;
+  --btn-primary-hover-bg: #3d8a1c;
+}
+
+:root.dark[data-skin="portal"] {
+  --background: #080b18;
+  --background-elevated: #0e1224;
+  --foreground: #e7edf6;
+  --muted-foreground: #96a1b9;
+
+  --portal: #97ce4c;
+  --portal-bright: #c6f26e;
+  --portal-cyan: #4fd6e8;
+
+  --color-icewhite: #f3fbec;
+  --color-babyblue: #a8e063;
+  --color-nightblue-light: #3f8f1f;
+  --color-nightblue-dark: #0c1a12;
+  --color-grey: #5f6a80;
+
+  --accent: #a8e063;
+  --accent-soft: rgba(168, 224, 99, 0.12);
+  --accent-ring: rgba(168, 224, 99, 0.4);
+
+  --card-bg: rgba(18, 23, 44, 0.66);
+  --card-border: rgba(231, 237, 246, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.35);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.4),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.55),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #121831;
+  --btn-text: #e7edf6;
+  --btn-hover-bg: #3f8f1f;
+  --btn-hover-text: #f3fbec;
+  --btn-primary-hover-bg: #5aa82e;
+}
+
+/* ── Skin: "Star Wars" ────────────────────────────────────────────────────
+   The dark side: a red energy blade against black, cold imperial grey by day. */
+:root[data-skin="sith"] {
+  --background: #eceef1;
+  --background-elevated: #fbfbfc;
+  --foreground: #111317;
+  --muted-foreground: #5b616b;
+
+  --saber: #d8202a;
+  --saber-glow: #ff5252;
+  --saber-core: #fff0f0;
+
+  --color-icewhite: #f7f7f8;
+  --color-babyblue: #f2b6b6;
+  --color-nightblue-light: #1b1d22;
+  --color-nightblue-dark: #0b0c0f;
+  --color-grey: #a6abb4;
+
+  --accent: #c1121f;
+  --accent-soft: rgba(193, 18, 31, 0.08);
+  --accent-ring: rgba(193, 18, 31, 0.35);
+
+  --card-bg: rgba(251, 251, 252, 0.82);
+  --card-border: rgba(17, 19, 23, 0.09);
+
+  --shadow-tint: 20 22 28;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fbfbfc;
+  --btn-text: #111317;
+  --btn-hover-bg: #1b1d22;
+  --btn-hover-text: #f7f7f8;
+  --btn-primary-hover-bg: #c1121f;
+}
+
+:root.dark[data-skin="sith"] {
+  --background: #060608;
+  --background-elevated: #0e0e12;
+  --foreground: #eceef2;
+  --muted-foreground: #9a9ea8;
+
+  --saber: #ff2a2a;
+  --saber-glow: #ff5a5a;
+  --saber-core: #fff4f4;
+
+  --color-icewhite: #fff4f4;
+  --color-babyblue: #ff8a8a;
+  --color-nightblue-light: #9e1018;
+  --color-nightblue-dark: #1a0507;
+  --color-grey: #5e626b;
+
+  --accent: #ff4b4b;
+  --accent-soft: rgba(255, 75, 75, 0.12);
+  --accent-ring: rgba(255, 75, 75, 0.42);
+
+  --card-bg: rgba(20, 20, 26, 0.7);
+  --card-border: rgba(236, 238, 242, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.4);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.45),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.6),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #141419;
+  --btn-text: #eceef2;
+  --btn-hover-bg: #9e1018;
+  --btn-hover-text: #fff4f4;
+  --btn-primary-hover-bg: #d81f2a;
+}
+
+/* ── Skin: "Spider-Man" ───────────────────────────────────────────────────
+   Comic-book red and blue: newsprint by day, the city at night. */
+:root[data-skin="spider"] {
+  --background: #f5f2ea;
+  --background-elevated: #fffdf8;
+  --foreground: #14161f;
+  --muted-foreground: #5a5f6e;
+
+  --spider-red: #d7232f;
+  --spider-blue: #1f4aa8;
+  --web: #2a3042;
+  --comic-ink: #0b0d14;
+
+  --color-icewhite: #fffdf8;
+  --color-babyblue: #b9c9ee;
+  --color-nightblue-light: #1f4aa8;
+  --color-nightblue-dark: #0e1a3a;
+  --color-grey: #a7abb7;
+
+  --accent: #c8102e;
+  --accent-soft: rgba(200, 16, 46, 0.08);
+  --accent-ring: rgba(200, 16, 46, 0.35);
+
+  --card-bg: rgba(255, 253, 248, 0.82);
+  --card-border: rgba(20, 22, 31, 0.1);
+
+  --shadow-tint: 20 24 40;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fffdf8;
+  --btn-text: #14161f;
+  --btn-hover-bg: #1f4aa8;
+  --btn-hover-text: #fffdf8;
+  --btn-primary-hover-bg: #c8102e;
+}
+
+:root.dark[data-skin="spider"] {
+  --background: #070b19;
+  --background-elevated: #0d1328;
+  --foreground: #e9edf7;
+  --muted-foreground: #97a0b8;
+
+  --spider-red: #ff3b47;
+  --spider-blue: #4f7dff;
+  --web: #dfe6f5;
+
+  --color-icewhite: #f4f6fc;
+  --color-babyblue: #9db7ff;
+  --color-nightblue-light: #2a56c4;
+  --color-nightblue-dark: #0b1430;
+  --color-grey: #5c6479;
+
+  --accent: #ff4655;
+  --accent-soft: rgba(255, 70, 85, 0.12);
+  --accent-ring: rgba(255, 70, 85, 0.42);
+
+  --card-bg: rgba(16, 22, 44, 0.68);
+  --card-border: rgba(233, 237, 247, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.4);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.45),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.6),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #111830;
+  --btn-text: #e9edf7;
+  --btn-hover-bg: #2a56c4;
+  --btn-hover-text: #f4f6fc;
+  --btn-primary-hover-bg: #e8323f;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -119,6 +600,91 @@ body::before {
   background:
     radial-gradient(1200px 600px at 85% -10%, rgba(126, 194, 230, 0.08), transparent 60%),
     radial-gradient(900px 500px at -10% 100%, rgba(57, 72, 103, 0.25), transparent 55%);
+}
+
+/* Dexter: blood-red vignette */
+:root[data-skin="blood"] body::before {
+  background:
+    radial-gradient(1100px 560px at 90% -12%, rgba(163, 17, 31, 0.10), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(94, 7, 17, 0.08), transparent 58%);
+}
+
+:root.dark[data-skin="blood"] body::before {
+  background:
+    radial-gradient(1100px 560px at 90% -12%, rgba(179, 18, 31, 0.20), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(120, 8, 20, 0.18), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+/* The Mentalist: low afternoon sun */
+:root[data-skin="mentalist"] body::before {
+  background:
+    radial-gradient(1200px 640px at 88% -14%, rgba(232, 184, 101, 0.32), transparent 62%),
+    radial-gradient(900px 520px at -10% 108%, rgba(179, 54, 43, 0.07), transparent 58%);
+}
+
+:root.dark[data-skin="mentalist"] body::before {
+  background:
+    radial-gradient(1200px 640px at 88% -14%, rgba(226, 192, 127, 0.12), transparent 62%),
+    radial-gradient(900px 520px at -10% 108%, rgba(214, 74, 61, 0.1), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 60%, rgba(0, 0, 0, 0.45) 100%);
+}
+
+/* Breaking Bad: desert light over a green lab haze */
+:root[data-skin="chem"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(233, 196, 59, 0.22), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(47, 125, 50, 0.12), transparent 58%);
+}
+
+:root.dark[data-skin="chem"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(91, 196, 99, 0.14), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(95, 211, 255, 0.07), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+/* Rick and Morty: portal glow up top, a cyan/violet nebula below */
+:root[data-skin="portal"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(151, 206, 76, 0.26), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(42, 167, 192, 0.14), transparent 58%);
+}
+
+:root.dark[data-skin="portal"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(151, 206, 76, 0.15), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(124, 77, 255, 0.13), transparent 58%),
+    radial-gradient(700px 500px at 30% 45%, rgba(79, 214, 232, 0.04), transparent 70%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
+}
+
+/* Star Wars: red light off a blade up top, deep space below */
+:root[data-skin="sith"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(216, 32, 42, 0.12), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(17, 19, 23, 0.08), transparent 58%);
+}
+
+:root.dark[data-skin="sith"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(255, 42, 42, 0.16), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(120, 10, 20, 0.16), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+/* Spider-Man: red up top, blue city glow below */
+:root[data-skin="spider"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(215, 35, 47, 0.12), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(31, 74, 168, 0.12), transparent 58%);
+}
+
+:root.dark[data-skin="spider"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(255, 59, 71, 0.13), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(79, 125, 255, 0.18), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -232,6 +798,54 @@ body::before {
   );
 }
 
+:root[data-skin="blood"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--blood-dark) 0%, var(--blood-bright) 50%, var(--blood-dark) 100%);
+}
+
+:root.dark[data-skin="blood"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff6b78 0%, var(--blood) 50%, #ff6b78 100%);
+}
+
+:root[data-skin="mentalist"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--smiley) 0%, var(--honey) 50%, var(--smiley) 100%);
+}
+
+:root.dark[data-skin="mentalist"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, var(--honey) 0%, #f08a7c 50%, var(--honey) 100%);
+}
+
+:root[data-skin="chem"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #1f6e2a 0%, #b8901c 50%, #1f6e2a 100%);
+}
+
+:root.dark[data-skin="chem"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #6fd877 0%, var(--hazmat) 50%, #6fd877 100%);
+}
+
+:root[data-skin="portal"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #3d8a1c 0%, #1f93ad 50%, #3d8a1c 100%);
+}
+
+:root.dark[data-skin="portal"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #a8e063 0%, var(--portal-cyan) 50%, #a8e063 100%);
+}
+
+:root[data-skin="sith"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #c1121f 0%, #ff4d4d 50%, #c1121f 100%);
+}
+
+:root.dark[data-skin="sith"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff4b4b 0%, #ffd2d2 50%, #ff4b4b 100%);
+}
+
+:root[data-skin="spider"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #c8102e 0%, #1f4aa8 50%, #c8102e 100%);
+}
+
+:root.dark[data-skin="spider"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff4655 0%, #8fadff 50%, #ff4655 100%);
+}
+
 /* ───────────────────────────────────────────────
    Surfaces
    ─────────────────────────────────────────────── */
@@ -313,26 +927,1527 @@ body::before {
 /* ───────────────────────────────────────────────
    Command Palette — macOS Spotlight (kept, polished)
    ─────────────────────────────────────────────── */
+/* Surface, border and shadow follow the active skin's tokens. */
 .command-palette {
-  background: rgba(255, 255, 255, 0.82);
+  background: color-mix(in srgb, var(--background-elevated) 86%, transparent);
   backdrop-filter: blur(40px) saturate(180%);
   -webkit-backdrop-filter: blur(40px) saturate(180%);
-  border: 1px solid rgba(33, 42, 62, 0.08);
+  border: 1px solid var(--card-border);
   box-shadow:
-    0 0 0 0.5px rgba(33, 42, 62, 0.06),
-    0 24px 80px rgba(33, 42, 62, 0.18),
-    0 8px 24px rgba(33, 42, 62, 0.1);
+    0 0 0 0.5px var(--card-border),
+    0 24px 80px rgba(var(--shadow-tint) / 0.2),
+    0 8px 24px rgba(var(--shadow-tint) / 0.1);
 }
 
 .dark .command-palette {
-  background: rgba(19, 26, 41, 0.88);
-  border: 1px solid rgba(237, 241, 247, 0.08);
+  background: color-mix(in srgb, var(--background-elevated) 92%, transparent);
   box-shadow:
     0 0 0 0.5px rgba(255, 255, 255, 0.05),
     0 24px 80px rgba(0, 0, 0, 0.55),
     0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
+/* ───────────────────────────────────────────────
+   Blood-slide theme
+   ─────────────────────────────────────────────── */
+/* Show-only decorations: each element carries the skin(s) it belongs to.
+   Hidden with display:none so the element's own display (flex, block…)
+   applies untouched when its skin is active. `skin-not-<name>` does the
+   reverse: shown everywhere except under that one skin. */
+:root:not([data-skin="blood"]) .skin-blood,
+:root:not([data-skin="mentalist"]) .skin-mentalist,
+:root:not([data-skin="chem"]) .skin-chem,
+:root:not([data-skin="portal"]) .skin-portal,
+:root:not([data-skin="sith"]) .skin-sith,
+:root:not([data-skin="spider"]) .skin-spider,
+:root[data-skin="blood"] .skin-default,
+:root[data-skin="mentalist"] .skin-default,
+:root[data-skin="chem"] .skin-default,
+:root[data-skin="portal"] .skin-default,
+:root[data-skin="sith"] .skin-default,
+:root[data-skin="spider"] .skin-default,
+:root[data-skin="blood"] .skin-not-blood,
+:root[data-skin="chem"] .skin-not-chem {
+  display: none !important;
+}
+
+:root[data-skin="blood"] ::selection {
+  background: var(--blood);
+  color: #fff6f6;
+}
+
+:root[data-skin="mentalist"] ::selection {
+  background: var(--smiley);
+  color: #fff8ee;
+}
+
+:root[data-skin="blood"] {
+  scrollbar-color: var(--blood) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="mentalist"] {
+  scrollbar-color: var(--honey) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="chem"] ::selection {
+  background: var(--chem-green);
+  color: #f4fbef;
+}
+
+:root[data-skin="chem"] {
+  scrollbar-color: var(--chem-green) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="portal"] ::selection {
+  background: var(--portal-bright);
+  color: #0e1428;
+}
+
+:root[data-skin="portal"] {
+  scrollbar-color: var(--portal) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="sith"] ::selection {
+  background: var(--saber);
+  color: #fff4f4;
+}
+
+:root[data-skin="sith"] {
+  scrollbar-color: var(--saber) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="spider"] ::selection {
+  background: var(--spider-red);
+  color: #fffdf8;
+}
+
+:root[data-skin="spider"] {
+  scrollbar-color: var(--spider-red) transparent;
+  scrollbar-width: thin;
+}
+
+/* Handwritten marker text for slide labels and evidence tags */
+.hand {
+  font-family: var(--font-hand);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+}
+
+/* Clear plastic sheeting: faint diagonal sheen over the whole page */
+.plastic-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.5;
+  background:
+    linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.05) 42%, transparent 47%),
+    linear-gradient(115deg, transparent 0 63%, rgba(255, 255, 255, 0.035) 66%, transparent 70%),
+    repeating-linear-gradient(97deg, transparent 0 180px, rgba(255, 255, 255, 0.012) 180px 182px);
+}
+
+:root:not(.dark) .plastic-overlay {
+  opacity: 0.9;
+  background:
+    linear-gradient(115deg, transparent 0 38%, rgba(255, 255, 255, 0.5) 42%, transparent 47%),
+    linear-gradient(115deg, transparent 0 63%, rgba(255, 255, 255, 0.35) 66%, transparent 70%);
+}
+
+/* Drips grow down from their anchor, then a drop occasionally falls */
+.blood-drip {
+  transform-origin: top;
+  animation: drip-grow 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes drip-grow {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.blood-drop-fall {
+  animation: drop-fall 5.5s cubic-bezier(0.55, 0, 1, 0.45) infinite;
+}
+
+@keyframes drop-fall {
+  0%,
+  55% {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  62% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(70px) scale(1);
+    opacity: 0;
+  }
+}
+
+/* Click splatter */
+.click-splatter {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: splatter 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes splatter {
+  0% {
+    transform: translate(-50%, -50%) scale(0.3) rotate(var(--rot, 0deg));
+    opacity: 0.95;
+  }
+  18% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot, 0deg));
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.04) rotate(var(--rot, 0deg));
+    opacity: 0;
+  }
+}
+
+/* Background spatter: present but never competing with content */
+.blood-spatter {
+  opacity: 0.07;
+}
+
+.dark .blood-spatter {
+  opacity: 0.16;
+}
+
+/* Dexter slides overlap the portrait; give them room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="blood"] .hero-photo {
+    margin-bottom: 4rem;
+  }
+}
+
+/* ── The Mentalist art ─────────────────────────────────────────────────── */
+
+/* Venetian-blind light falling across the page */
+.blinds-light {
+  position: fixed;
+  inset: -10% -10% auto auto;
+  width: 70vw;
+  height: 90vh;
+  z-index: -1;
+  pointer-events: none;
+  transform: rotate(-18deg);
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(255, 214, 140, 0.16) 0 22px,
+    transparent 22px 46px
+  );
+  mask-image: radial-gradient(ellipse at 70% 30%, black 10%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 70% 30%, black 10%, transparent 70%);
+}
+
+.dark .blinds-light {
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(226, 192, 127, 0.06) 0 22px,
+    transparent 22px 46px
+  );
+}
+
+.smiley-watermark {
+  opacity: 0.06;
+}
+
+.dark .smiley-watermark {
+  opacity: 0.09;
+}
+
+/* Rising tea steam */
+.tea-steam {
+  animation: steam 3.2s ease-in-out infinite;
+}
+
+@keyframes steam {
+  0% {
+    transform: translateY(4px) scaleY(0.9);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-12px) scaleY(1.1);
+    opacity: 0;
+  }
+}
+
+/* Manila case-file tab stuck on project images */
+.case-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem 0.25rem;
+  background: #e8d3a1;
+  color: #3a2d24;
+  border-radius: 4px 4px 2px 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+  font-size: 1.05rem;
+}
+
+/* Footer: room for the drip band, and a wordmark tinted per skin */
+:root[data-skin="blood"] .footer-body {
+  padding-top: 6rem;
+}
+
+.footer-wordmark {
+  color: var(--foreground);
+  opacity: 0.07;
+}
+
+:root[data-skin="blood"] .footer-wordmark {
+  color: var(--blood);
+  opacity: 0.16;
+}
+
+:root[data-skin="mentalist"] .footer-wordmark {
+  color: var(--smiley);
+  opacity: 0.12;
+}
+
+:root[data-skin="chem"] .footer-wordmark {
+  color: var(--chem-green);
+  opacity: 0.14;
+}
+
+:root[data-skin="portal"] .footer-wordmark {
+  color: var(--portal);
+  opacity: 0.14;
+}
+
+:root[data-skin="sith"] .footer-wordmark {
+  color: var(--saber);
+  opacity: 0.12;
+}
+
+:root[data-skin="spider"] .footer-wordmark {
+  color: var(--spider-red);
+  opacity: 0.12;
+}
+
+/* ── Breaking Bad art ─────────────────────────────────────────────────── */
+
+/* Periodic-table tile: green square, atomic number, symbol, name */
+.element-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  color: #f2fbe9;
+  background: linear-gradient(145deg, #4a9c49 0%, #23662a 50%, #123d18 100%);
+  border: 1.5px solid rgba(214, 255, 204, 0.55);
+  box-shadow:
+    inset 0 0 0 3px rgba(0, 0, 0, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 12px 26px rgba(0, 0, 0, 0.3);
+  line-height: 1;
+}
+
+/* Hazmat warning tape */
+.hazard-stripe {
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--hazmat, #e9c43b) 0 8px,
+    #151a14 8px 16px
+  );
+}
+
+/* Yellow lab label stuck on project images */
+.lab-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem 0.25rem 0.75rem;
+  background: var(--hazmat, #e9c43b);
+  color: #151a14;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25), inset 4px 0 0 #151a14;
+  font-size: 1.05rem;
+}
+
+/* Slow drifting lab smoke */
+.chem-smoke {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 999px;
+  filter: blur(60px);
+  opacity: 0.35;
+  animation: smoke-drift 26s ease-in-out infinite alternate;
+}
+
+.dark .chem-smoke {
+  opacity: 0.22;
+}
+
+@keyframes smoke-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-6vw, 4vh, 0) scale(1.15);
+  }
+}
+
+.molecule-watermark {
+  opacity: 0.09;
+}
+
+.dark .molecule-watermark {
+  opacity: 0.12;
+}
+
+/* Bubbles rising in the flask */
+.flask-bubble {
+  animation: bubble-rise 2.6s ease-in infinite;
+}
+
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-22px);
+    opacity: 0;
+  }
+}
+
+/* Click bubbles: pop in, then drift up and fade */
+.click-bubbles {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: bubbles-up 1.1s ease-out forwards;
+}
+
+@keyframes bubbles-up {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 0;
+  }
+  20% {
+    transform: translate(-50%, -55%) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -110%) scale(1.08);
+    opacity: 0;
+  }
+}
+
+/* ── Rick and Morty art ───────────────────────────────────────────────── */
+
+/* Portal: arms swirl fast, the rims drift slowly the other way. Each spins
+   the HTML wrapper of a whole stacked <svg> (see Portal.tsx), so the
+   compositor rotates it without repainting. Keep these on HTML elements:
+   Chrome runs transform animations of <svg> elements on the main thread. */
+.portal-swirl {
+  animation: portal-spin 9s linear infinite;
+}
+
+.portal-wobble {
+  animation: portal-spin 40s linear infinite reverse;
+}
+
+.portal-wobble-reverse {
+  animation: portal-spin 22s linear infinite;
+}
+
+.portal-mark-spin {
+  animation: portal-spin 6s linear infinite;
+}
+
+@keyframes portal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* The portrait steps out of a portal; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="portal"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Glowing energy wave under headings */
+.portal-wave {
+  overflow: visible;
+  filter: drop-shadow(0 0 4px rgba(151, 206, 76, 0.55));
+}
+
+/* Glowing green line across the top of the footer */
+.portal-beam {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--portal) 20%,
+    var(--portal-cyan) 50%,
+    var(--portal) 80%,
+    transparent
+  );
+  box-shadow: 0 0 12px var(--portal), 0 0 2px var(--portal-bright);
+}
+
+/* Glowing dimension label stuck on project images */
+.dimension-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem 0.25rem 0.6rem;
+  background: #0d1426;
+  color: #c6f26e;
+  border: 1px solid rgba(151, 206, 76, 0.55);
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 12px rgba(151, 206, 76, 0.3);
+  text-shadow: 0 0 6px rgba(198, 242, 110, 0.55);
+  font-size: 1.05rem;
+}
+
+.dimension-tag::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: #c6f26e;
+  box-shadow: 0 0 6px #c6f26e;
+}
+
+/* Flying saucer: gentle bob and blinking lights */
+.saucer {
+  animation: saucer-bob 4s ease-in-out infinite;
+}
+
+@keyframes saucer-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.saucer-light {
+  animation: saucer-blink 1.25s ease-in-out infinite;
+}
+
+@keyframes saucer-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Starfield behind everything (Rick and Morty, Star Wars) */
+.starfield {
+  color: var(--foreground);
+  fill: currentColor;
+  opacity: 0.12;
+}
+
+.dark .starfield {
+  opacity: 0.6;
+}
+
+/* Star Wars: the planet in eclipse */
+.sith-planet {
+  opacity: 0.35;
+}
+
+.dark .sith-planet {
+  opacity: 0.7;
+}
+
+.star-twinkle {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.planet-watermark {
+  opacity: 0.1;
+}
+
+.dark .planet-watermark {
+  opacity: 0.14;
+}
+
+/* Click portal: snaps open, spins, then closes */
+.click-portal {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: portal-pop 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes portal-pop {
+  0% {
+    transform: translate(-50%, -50%) scale(0) rotate(-120deg);
+    opacity: 0;
+  }
+  22% {
+    transform: translate(-50%, -50%) scale(1.05) rotate(0deg);
+    opacity: 1;
+  }
+  70% {
+    transform: translate(-50%, -50%) scale(1) rotate(40deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(0) rotate(160deg);
+    opacity: 0;
+  }
+}
+
+/* The wave's travelling spark is SMIL, which reduced-motion CSS can't pause */
+@media (prefers-reduced-motion: reduce) {
+  .portal-wave-spark {
+    display: none;
+  }
+}
+
+/* ── Star Wars art ────────────────────────────────────────────────────── */
+
+/* An energy blade: a white-hot core in a red glow. It ignites out of the
+   hilt (scaleX) whenever it appears, e.g. when the skin is switched on, and
+   then hums (opacity). Both run on the compositor. */
+.saber-beam {
+  border-radius: 999px;
+  background: var(--saber-core);
+  box-shadow:
+    0 0 2px var(--saber),
+    0 0 6px var(--saber),
+    0 0 14px var(--saber-glow),
+    0 0 26px color-mix(in srgb, var(--saber) 55%, transparent);
+  transform-origin: left center;
+  animation: saber-ignite 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes saber-ignite {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.saber-hum {
+  animation: saber-hum 2.4s ease-in-out 0.6s infinite;
+}
+
+@keyframes saber-hum {
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* A damaged blade (404): it sputters. */
+.saber-flicker {
+  animation: saber-flicker 3.2s steps(1, end) infinite;
+}
+
+@keyframes saber-flicker {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  8% {
+    opacity: 0.25;
+  }
+  10% {
+    opacity: 1;
+  }
+  52% {
+    opacity: 0.4;
+  }
+  54% {
+    opacity: 1;
+  }
+  56% {
+    opacity: 0.15;
+  }
+  60% {
+    opacity: 1;
+  }
+}
+
+/* Glowing red line across the top of the footer */
+.saber-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--saber) 18%,
+    var(--saber-core) 50%,
+    var(--saber) 82%,
+    transparent
+  );
+  box-shadow: 0 0 10px var(--saber), 0 0 2px var(--saber-glow);
+}
+
+/* Imperial-style designation tag on project images */
+.sith-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.65rem;
+  background: #0b0b0e;
+  color: #ff5a5a;
+  border: 1px solid rgba(255, 60, 60, 0.55);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 10px rgba(255, 42, 42, 0.25);
+  text-shadow: 0 0 6px rgba(255, 60, 60, 0.6);
+}
+
+.sith-tag::before {
+  content: "";
+  width: 0.4rem;
+  height: 0.4rem;
+  background: #ff3b3b;
+  box-shadow: 0 0 6px #ff3b3b;
+  transform: rotate(45deg);
+}
+
+/* The portrait in front of a crossed blade; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="sith"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Click slash: a blade stroke that flashes across and fades */
+.click-slash {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  width: 84px;
+  height: 3px;
+  margin: -1.5px 0 0 -42px;
+  rotate: var(--rot);
+  border-radius: 999px;
+  background: var(--saber-core);
+  box-shadow: 0 0 4px var(--saber), 0 0 12px var(--saber), 0 0 20px var(--saber-glow);
+  animation: click-slash 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes click-slash {
+  0% {
+    transform: scaleX(0);
+  }
+  30% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1.08);
+    opacity: 0;
+  }
+}
+
+/* ── Spider-Man art ───────────────────────────────────────────────────── */
+
+/* Spider webs (backdrop, hero, click marks) are drawn in the web colour. */
+.spider-web {
+  color: var(--web);
+}
+
+/* A strand of silk under headings: it shoots out from the left when it
+   appears (scaleX, on the compositor). */
+.web-strand {
+  transform-origin: left center;
+  animation: web-shoot 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes web-shoot {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* A spider letting itself down on a thread, gently bobbing. The thread runs
+   up past the top of its box so the bob never shows its end. */
+.spider-dangle {
+  animation: spider-dangle 3.8s ease-in-out infinite alternate;
+}
+
+@keyframes spider-dangle {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
+
+/* Backdrop: halftone dots in the top corner, a web, the skyline below */
+.halftone-corner {
+  background-image: radial-gradient(var(--spider-red) 1.3px, transparent 1.7px);
+  background-size: 11px 11px;
+  -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%);
+  mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%);
+  opacity: 0.14;
+}
+
+.dark .halftone-corner {
+  opacity: 0.16;
+}
+
+.backdrop-web {
+  opacity: 0.12;
+}
+
+.dark .backdrop-web {
+  opacity: 0.1;
+}
+
+.skyline {
+  color: var(--foreground);
+  opacity: 0.06;
+}
+
+.skyline-windows {
+  display: none;
+}
+
+.dark .skyline {
+  color: #121b40;
+  opacity: 0.75;
+}
+
+.dark .skyline-windows {
+  display: inline;
+  fill: #ffd66b;
+  opacity: 0.4;
+}
+
+/* Comic issue number stuck on project images */
+.comic-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  background: var(--spider-red);
+  color: #fffdf8;
+  border: 2px solid var(--comic-ink, #0b0d14);
+  border-radius: 3px;
+  box-shadow: 3px 3px 0 #0b0d14;
+  font-size: 0.8rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  transform: skewX(-8deg);
+}
+
+/* Comic sound-effect burst */
+.comic-burst {
+  filter: drop-shadow(3px 3px 0 #0b0d14);
+}
+
+/* The portrait in front of a web; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="spider"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Click web: a little web splats open where you click, then fades */
+.click-web {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: web-pop 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes web-pop {
+  0% {
+    transform: translate(-50%, -50%) scale(0) rotate(var(--rot));
+    opacity: 1;
+  }
+  30% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot));
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot));
+    opacity: 0;
+  }
+}
+
+/* Paper evidence tag stuck on images */
+.evidence-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem 0.25rem;
+  background: #f7f3e9;
+  color: #1c1416;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  font-size: 1.05rem;
+}
+
+.evidence-tag::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--blood);
+}
+
+/* ───────────────────────────────────────────────
+   Route transitions — one per skin
+   Mount animations cover the page and hold it; [data-phase="reveal"] swaps in the
+   uncover animations. Durations stay within COVER_MS / REVEAL_MS in
+   components/Theme/RouteTransition.tsx.
+   ─────────────────────────────────────────────── */
+.route-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.rt-layer {
+  position: absolute;
+  inset: 0;
+}
+
+/* Loader content appears once the page is covered, leaves first on reveal */
+.rt-hold {
+  animation: rt-fade-in 0.25s ease-out 0.45s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-hold {
+  animation: rt-fade-out 0.15s ease-in both;
+}
+
+@keyframes rt-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rt-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* Classic: accent sheet, then the panel, slide up; both continue up on reveal */
+.rt-classic-accent {
+  background: var(--color-nightblue-light);
+  animation: rt-up-in 0.5s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+
+.rt-classic-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(900px 500px at 50% 40%, var(--accent-soft), transparent 70%),
+    var(--background-elevated);
+  animation: rt-up-in 0.5s cubic-bezier(0.7, 0, 0.3, 1) 0.08s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-classic-panel {
+  animation: rt-up-out 0.55s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+
+.route-transition[data-phase="reveal"] .rt-classic-accent {
+  animation: rt-up-out 0.55s cubic-bezier(0.7, 0, 0.3, 1) 0.1s both;
+}
+
+@keyframes rt-up-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rt-up-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+/* Indeterminate loading bar */
+.rt-bar {
+  position: relative;
+  width: 132px;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--card-border);
+}
+
+.rt-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40%;
+  border-radius: inherit;
+  background: var(--accent);
+  animation: rt-bar 0.9s ease-in-out infinite;
+}
+
+@keyframes rt-bar {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+/* Dexter: blood pours down with drips leading, then drains off the bottom */
+.rt-blood {
+  position: absolute;
+  inset: 0;
+  animation: rt-blood-in 0.58s cubic-bezier(0.55, 0, 0.35, 1) both;
+}
+
+.rt-blood-body {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(700px 420px at 30% 20%, rgba(255, 255, 255, 0.08), transparent 60%),
+    linear-gradient(180deg, var(--blood-dark) 0%, var(--blood) 60%);
+}
+
+.rt-blood-drips {
+  position: absolute;
+  inset: 100% 0 auto 0;
+}
+
+.route-transition[data-phase="reveal"] .rt-blood {
+  animation: rt-blood-out 0.62s cubic-bezier(0.55, 0, 0.35, 1) both;
+}
+
+@keyframes rt-blood-in {
+  from {
+    transform: translateY(calc(-100% - 30vh));
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes rt-blood-out {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100%);
+  }
+}
+
+/* The Mentalist: cream paper fades in, a red smiley is painted stroke by stroke */
+.rt-mentalist {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(800px 520px at 70% 25%, rgba(255, 214, 140, 0.22), transparent 65%),
+    var(--background);
+  animation: rt-fade-in 0.3s ease-out both;
+}
+
+.route-transition[data-phase="reveal"] .rt-mentalist {
+  animation: rt-fade-out 0.5s ease-in 0.15s both;
+}
+
+/* The gap is longer than the path: with "1" alone a zero-length dash sits at
+   the path's end and its round cap paints a stray dot before the stroke draws. */
+.rt-paint {
+  stroke-dasharray: 1 2;
+  stroke-dashoffset: 1;
+  animation: rt-paint 0.42s cubic-bezier(0.6, 0, 0.4, 1) both;
+}
+
+.rt-paint-ring {
+  animation-duration: 0.5s;
+  animation-delay: 0.12s;
+}
+
+.rt-paint-eye {
+  animation-duration: 0.14s;
+  animation-delay: 0.56s;
+}
+
+.rt-paint-eye-r {
+  animation-delay: 0.66s;
+}
+
+.rt-paint-mouth {
+  animation-duration: 0.32s;
+  animation-delay: 0.78s;
+}
+
+.rt-paint-drip {
+  animation-duration: 0.7s;
+  animation-delay: 1s;
+  animation-timing-function: ease-in;
+}
+
+.rt-paint-drip-2 {
+  animation-delay: 1.2s;
+}
+
+@keyframes rt-paint {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.route-transition[data-phase="reveal"] .rt-smiley {
+  animation: rt-smiley-out 0.5s ease-in both;
+}
+
+@keyframes rt-smiley-out {
+  to {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+/* Breaking Bad: a wall of element tiles flips in along a diagonal wave */
+.rt-chem {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  gap: 4px;
+  padding: 4px;
+  animation: rt-chem-bg 0.2s ease-out 0.4s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-chem {
+  animation: rt-chem-bg-out 0.12s ease-out both;
+}
+
+@keyframes rt-chem-bg {
+  from {
+    background-color: transparent;
+  }
+  to {
+    background-color: #0a120c;
+  }
+}
+
+@keyframes rt-chem-bg-out {
+  from {
+    background-color: #0a120c;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+.rt-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #f2fbe9;
+  line-height: 1;
+  background: linear-gradient(145deg, #4a9c49 0%, #23662a 50%, #123d18 100%);
+  border: 1.5px solid rgba(214, 255, 204, 0.45);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12);
+  animation: rt-tile-in 0.3s cubic-bezier(0.2, 0.8, 0.3, 1) var(--d, 0ms) both;
+}
+
+.route-transition[data-phase="reveal"] .rt-tile {
+  animation: rt-tile-out 0.28s ease-in var(--d, 0ms) both;
+}
+
+.rt-tile-n {
+  position: absolute;
+  top: 8%;
+  left: 10%;
+  font-size: 0.34em;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.rt-tile-name {
+  margin-top: 0.2em;
+  font-size: 0.26em;
+  font-weight: 600;
+}
+
+.rt-tile-hot {
+  color: #151a14;
+  background: linear-gradient(145deg, #f6e08a 0%, var(--hazmat, #e9c43b) 60%, #b8901c 100%);
+  border-color: rgba(255, 246, 200, 0.8);
+}
+
+.route-transition[data-phase="hold"] .rt-tile-hot {
+  animation: rt-tile-glow 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes rt-tile-in {
+  from {
+    transform: perspective(700px) rotateY(-90deg) scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes rt-tile-out {
+  from {
+    transform: none;
+    opacity: 1;
+  }
+  to {
+    transform: perspective(700px) rotateY(90deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes rt-tile-glow {
+  from {
+    box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12), 0 0 0 rgba(233, 196, 59, 0);
+  }
+  to {
+    box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.12), 0 0 34px rgba(233, 196, 59, 0.75);
+  }
+}
+
+/* Rick and Morty: a portal snaps open at the click, then grows and drifts to
+   the middle until it fills the screen while its light floods in behind; on
+   reveal the light fades and the portal collapses. Only opacity and transform
+   animate, and even spinning the portal's box stays within 1.1× the
+   viewport's longer side: beyond 1.125×, Firefox and Zen move the animation
+   off the compositor and it stutters (sizes are worked out in TransitionArt). */
+.rt-portal-flood {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at var(--rt-x) var(--rt-y),
+    #f6ffdc 0,
+    #d4f77c 9vmax,
+    #8fd44a 24vmax,
+    #3f9e35 50vmax,
+    #123f1d 100vmax
+  );
+  /* Fade only: scaling this full-screen layer from the click showed its
+     rectangular edges mid-animation. */
+  will-change: opacity;
+  animation: rt-fade-in 0.42s cubic-bezier(0.4, 0, 0.2, 1) 0.16s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-portal-flood {
+  animation: rt-fade-out 0.45s ease-in both;
+}
+
+/* One element carries every transform: the static grow scale, the opening
+   (transform + translate) and the endless spin (rotate). */
+.rt-portal {
+  --rt-centre: calc(-50% + var(--rt-dx, 0px)) calc(-50% + var(--rt-dy, 0px));
+  position: absolute;
+  translate: -50% -50%;
+  /* The keyframes below scale from 0 to 1 on top of this grow scale. */
+  scale: var(--rt-grow, 1);
+  will-change: transform;
+  animation:
+    rt-portal-in 0.6s both,
+    rt-portal-turn 4s linear infinite;
+}
+
+/* Same spin animation name, so the turning carries on instead of restarting. */
+.route-transition[data-phase="reveal"] .rt-portal {
+  animation:
+    rt-portal-out 0.6s cubic-bezier(0.6, 0, 0.2, 1) both,
+    rt-portal-turn 4s linear infinite;
+}
+
+@keyframes rt-portal-turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+/* Two beats: the portal snaps open at the click at about its normal size,
+   then grows and drifts to the middle of the screen. */
+@keyframes rt-portal-in {
+  0% {
+    transform: scale(0) rotate(-200deg);
+    translate: -50% -50%;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  45% {
+    transform: scale(0.42) rotate(-70deg);
+    translate: -50% -50%;
+    animation-timing-function: cubic-bezier(0.55, 0, 0.3, 1);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    translate: var(--rt-centre);
+  }
+}
+
+@keyframes rt-portal-out {
+  from {
+    transform: scale(1) rotate(0deg);
+    translate: var(--rt-centre);
+  }
+  to {
+    transform: scale(0) rotate(220deg);
+    translate: var(--rt-centre);
+  }
+}
+
+/* Star Wars: blast doors slam shut from above and below, a red blade seals
+   the seam; on reveal the blade dies and the doors part. Each door is half
+   the viewport and only translates, so it stays on the compositor. */
+.rt-sith {
+  --rt-door: linear-gradient(180deg, #e6e8ec, #cfd3d9);
+  --rt-door-line: rgba(17, 19, 23, 0.08);
+  position: absolute;
+  inset: 0;
+}
+
+.dark .rt-sith {
+  --rt-door: linear-gradient(180deg, #17171c, #0b0b0e);
+  --rt-door-line: rgba(255, 255, 255, 0.05);
+}
+
+.rt-door {
+  position: absolute;
+  inset-inline: 0;
+  height: 50.5%;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 46px, var(--rt-door-line) 46px 48px),
+    var(--rt-door);
+  will-change: transform;
+}
+
+.rt-door-top {
+  top: 0;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  animation: rt-door-top 0.5s cubic-bezier(0.7, 0, 0.25, 1) both;
+}
+
+.rt-door-bottom {
+  bottom: 0;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.35);
+  animation: rt-door-bottom 0.5s cubic-bezier(0.7, 0, 0.25, 1) both;
+}
+
+/* A new animation name for the way out: re-using the closing keyframes in
+   reverse wouldn't restart them, the doors would just snap open. */
+.route-transition[data-phase="reveal"] .rt-door-top {
+  animation: rt-door-top-out 0.55s cubic-bezier(0.7, 0, 0.25, 1) 0.12s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-door-bottom {
+  animation: rt-door-bottom-out 0.55s cubic-bezier(0.7, 0, 0.25, 1) 0.12s both;
+}
+
+@keyframes rt-door-top {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes rt-door-bottom {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes rt-door-top-out {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes rt-door-bottom-out {
+  to {
+    transform: translateY(100%);
+  }
+}
+
+.rt-seam {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+}
+
+.rt-seam .saber-beam {
+  height: 100%;
+  animation-delay: 0.42s;
+}
+
+.route-transition[data-phase="reveal"] .rt-seam {
+  animation: rt-fade-out 0.18s ease-in both;
+}
+
+/* Spider-Man: three comic panels slam in from alternate sides, gutters and
+   all, and a "THWIP!" burst pops up; on reveal they slide on out. Each panel
+   is one viewport-sized layer that only translates. */
+.rt-spider {
+  --rt-paper: #fffdf6;
+  --rt-ink: #0b0d14;
+  position: absolute;
+  inset: 0;
+}
+
+.dark .rt-spider {
+  --rt-paper: #111a3a;
+}
+
+.rt-panel {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+  animation: rt-panel-from-left 0.42s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+
+.rt-panel svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rt-panel-1 {
+  animation-name: rt-panel-from-right;
+  animation-delay: 0.07s;
+}
+
+.rt-panel-2 {
+  animation-delay: 0.14s;
+}
+
+/* New names for the way out, so the animations restart (see .rt-door). */
+.route-transition[data-phase="reveal"] .rt-panel {
+  animation: rt-panel-to-right 0.4s cubic-bezier(0.7, 0, 0.25, 1) 0.1s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-panel-1 {
+  animation-name: rt-panel-to-left;
+  animation-delay: 0.17s;
+}
+
+.route-transition[data-phase="reveal"] .rt-panel-2 {
+  animation-delay: 0.24s;
+}
+
+@keyframes rt-panel-from-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes rt-panel-from-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes rt-panel-to-right {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes rt-panel-to-left {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.rt-burst {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(62vmin, 340px);
+  translate: -50% -50%;
+  animation: rt-burst-in 0.32s cubic-bezier(0.3, 1.5, 0.5, 1) 0.3s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-burst {
+  animation: rt-burst-out 0.16s ease-in both;
+}
+
+@keyframes rt-burst-in {
+  from {
+    transform: scale(0) rotate(-14deg);
+  }
+}
+
+@keyframes rt-burst-out {
+  to {
+    transform: scale(0.4) rotate(8deg);
+    opacity: 0;
+  }
+}
 /* ───────────────────────────────────────────────
    View Transitions API (progressive enhancement)
    ─────────────────────────────────────────────── */

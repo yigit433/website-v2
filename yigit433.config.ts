@@ -4,15 +4,19 @@ export default {
         src: "https://api.github.com/users/yigit433",
         field: "avatar_url"
     },
-    // Set to a path under /public (e.g. "/yigit-efe-avci-cv.pdf") to expose a
-    // resume download button on the contact and about-me pages. Leave as null
-    // to hide the CTA entirely.
-    resumePath: null as string | null,
+    // Resume links per language (a /public path or an external URL). The
+    // contact and about-me pages show the one matching the site language,
+    // falling back to English. Remove an entry (or the whole object) to hide it.
+    resume: {
+        tr: "https://github.com/yigit433/yigit433/blob/master/cv/resume_stats_tr.pdf",
+        en: "https://github.com/yigit433/yigit433/blob/master/cv/resume_stats_en.pdf",
+    } as Partial<Record<string, string>>,
     personal: {
         name: "Yiğit",
+        fullName: "Yiğit Efe Avcı",
         position: "Full-stack Developer",
-        email: "yigitefeavc@gmail.com",
-        description: "Hello 👋, I'm a student. I'm {age} years old now and I have some small projects. I spend more time from classes on my projects and cycling.",
+        email: "yigitefeavci@outlook.com.tr",
+        description: "I'm a full-stack developer studying statistics at Istanbul Ticaret University. I build scalable web applications with Next.js, Go and Python, and draw on my background in statistics and data analysis to ship data-driven products.",
         birthday: {
             day: process.env.NEXT_PUBLIC_BIRTHDAY,
             month: process.env.NEXT_PUBLIC_BIRTHMONTH,
@@ -55,6 +59,8 @@ export default {
     routes: [
         { name: "Home", to: "/" },
         { name: "Projects", to: "/projects" },
+        { name: "Open Source", to: "/open-source" },
+        { name: "Consulting", to: "/consulting" },
         { name: "About me", to: "/about-me" },
         { name: "Contact", to: "/contact" }
     ]

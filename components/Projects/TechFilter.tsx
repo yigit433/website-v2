@@ -24,8 +24,8 @@ export default function TechFilter({
   const hasActiveFilters = searchQuery.length > 0 || selectedTechs.length > 0;
 
   return (
-    <div className="mb-10 space-y-5">
-      <div className="relative">
+    <div className="card p-3 md:p-4 flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-5">
+      <div className="relative lg:w-72 shrink-0">
         <Search
           className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[color:var(--muted-foreground)]"
           strokeWidth={1.75}
@@ -35,7 +35,8 @@ export default function TechFilter({
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={t("searchPlaceholder")}
-          className="w-full pl-10 pr-4 py-2.5 rounded-lg text-sm outline-none border border-[color:var(--card-border)] bg-[color:var(--card-bg)] text-[color:var(--foreground)] placeholder:text-[color:var(--muted-foreground)] transition-colors focus:border-[color:var(--accent-ring)] focus:bg-[color:var(--background-elevated)]"
+          aria-label={t("searchPlaceholder")}
+          className="w-full h-10 pl-10 pr-4 rounded-lg text-sm outline-none border border-[color:var(--card-border)] bg-[color:var(--background-elevated)] text-[color:var(--foreground)] placeholder:text-[color:var(--muted-foreground)] transition-colors focus:border-[color:var(--accent-ring)]"
         />
       </div>
 
@@ -48,7 +49,9 @@ export default function TechFilter({
           return (
             <button
               key={tech}
+              type="button"
               onClick={() => onToggleTech(tech)}
+              aria-pressed={isSelected}
               className={`px-2.5 py-1 text-xs font-medium rounded-md border transition-colors ${
                 isSelected
                   ? "border-[color:var(--accent-ring)] bg-[color:var(--accent-soft)] text-[color:var(--foreground)]"
@@ -62,6 +65,7 @@ export default function TechFilter({
 
         {hasActiveFilters && (
           <button
+            type="button"
             onClick={onClearFilters}
             className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium rounded-md text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] transition-colors"
           >

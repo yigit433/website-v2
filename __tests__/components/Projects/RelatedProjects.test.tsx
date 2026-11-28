@@ -9,21 +9,21 @@ describe("RelatedProjects", () => {
   });
 
   it("renders related project cards", () => {
-    render(<RelatedProjects currentSlug="dora-ai" />);
-    // DORA AI shares technologies with multiple projects
+    render(<RelatedProjects currentSlug="ticaret-istatistik" />);
+    // Ticaret İstatistik shares technologies with multiple projects
     const links = screen.getAllByRole("link");
     expect(links.length).toBeGreaterThan(0);
   });
 
   it("does not render the current project", () => {
-    render(<RelatedProjects currentSlug="dora-ai" />);
+    render(<RelatedProjects currentSlug="ticaret-istatistik" />);
     const links = screen.getAllByRole("link");
     const hrefs = links.map((l) => l.getAttribute("href"));
-    expect(hrefs).not.toContain("/projects/dora-ai");
+    expect(hrefs).not.toContain("/projects/ticaret-istatistik");
   });
 
   it("renders technology badges on related cards", () => {
-    render(<RelatedProjects currentSlug="dora-ai" />);
+    render(<RelatedProjects currentSlug="ticaret-istatistik" />);
     // Pickin should show up as related - check for its tech
     expect(screen.getByText("Pickin.co")).toBeInTheDocument();
   });

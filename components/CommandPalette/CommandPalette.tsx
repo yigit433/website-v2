@@ -11,13 +11,19 @@ import {
   Home,
   User,
   FolderOpen,
+  FolderGit2,
+  ChartLine,
   Mail,
   Sun,
   Moon,
   Languages,
+  Palette,
   Search,
+  Sparkles,
 } from "lucide-react";
+import { PALETTE_SECRETS, openEasterEgg } from "@/lib/easter-egg";
 import { useLocale } from "next-intl";
+import { SKINS, useSkin } from "@/components/Theme/SkinProvider";
 
 interface Command {
   id: string;
@@ -26,6 +32,8 @@ interface Command {
   keywords: string;
   section: "navigation" | "actions";
   action: () => void;
+  /** Hidden unless the query is exactly one of these words. */
+  secret?: string[];
 }
 
 function CommandItem({
@@ -51,7 +59,7 @@ function CommandItem({
         transition-colors duration-75 select-none
         ${
           isSelected
-            ? "bg-[#007AFF] text-white"
+            ? "bg-[color:var(--color-nightblue-light)] text-[color:var(--color-icewhite)]"
             : "text-[color:var(--foreground)] hover:bg-[var(--card-bg)]"
         }
       `}
@@ -75,7 +83,9 @@ export default function CommandPalette({
 }) {
   const t = useTranslations("CommandPalette");
   const navT = useTranslations("Navigation");
+  const skinT = useTranslations("Skins");
   const { theme, setTheme } = useTheme();
+  const { skin, setSkin } = useSkin();
   const router = useRouter();
   const pathname = usePathname();
   const locale = useLocale();
@@ -102,6 +112,22 @@ export default function CommandPalette({
         keywords: "projects projeler projekte projektet",
         section: "navigation",
         action: () => router.push("/projects"),
+      },
+      {
+        id: "nav-open-source",
+        icon: <FolderGit2 className="w-[18px] h-[18px]" />,
+        label: navT("openSource"),
+        keywords: "open source açık kaynak github repo repository burim i hapur",
+        section: "navigation",
+        action: () => router.push("/open-source"),
+      },
+      {
+        id: "nav-consulting",
+        icon: <ChartLine className="w-[18px] h-[18px]" />,
+        label: navT("consulting"),
+        keywords: "consulting danışmanlık istatistik statistics beratung statistik konsulencë statistikë spss tez thesis",
+        section: "navigation",
+        action: () => router.push("/consulting"),
       },
       {
         id: "nav-about",
@@ -146,18 +172,35 @@ export default function CommandPalette({
           section: "actions" as const,
           action: () => router.push(pathname, { locale: loc }),
         })),
+      ...SKINS.filter((s) => s !== skin).map((s) => ({
+        id: `skin-${s}`,
+        icon: <Palette className="w-[18px] h-[18px]" />,
+        label: `${skinT("picker")} — ${skinT(`${s}.name`)}`,
+        keywords: `theme tema design skin dizi series show ${s} ${skinT(`${s}.name`)}`,
+        section: "actions" as const,
+        action: () => setSkin(s),
+      })),
+      {
+        id: "secret-game",
+        icon: <Sparkles className="w-[18px] h-[18px]" />,
+        label: t("secret"),
+        keywords: "",
+        section: "actions",
+        action: openEasterEgg,
+        secret: PALETTE_SECRETS,
+      },
     ];
 
     return [...nav, ...actions];
-  }, [navT, t, theme, locale, pathname, router, setTheme]);
+  }, [navT, t, skinT, theme, locale, pathname, router, setTheme, skin, setSkin]);
 
   const filtered = useMemo(() => {
-    if (!query.trim()) return commands;
-    const q = query.toLowerCase();
-    return commands.filter(
-      (cmd) =>
-        cmd.label.toLowerCase().includes(q) ||
-        cmd.keywords.toLowerCase().includes(q)
+    const q = query.trim().toLowerCase();
+    if (!q) return commands.filter((cmd) => !cmd.secret);
+    return commands.filter((cmd) =>
+      cmd.secret
+        ? cmd.secret.includes(q)
+        : cmd.label.toLowerCase().includes(q) || cmd.keywords.toLowerCase().includes(q)
     );
   }, [query, commands]);
 

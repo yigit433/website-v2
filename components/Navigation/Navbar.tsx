@@ -9,6 +9,13 @@ import Config from "../../yigit433.config";
 import DesktopMenu from "./DesktopMenu";
 import MobileMenu from "./MobileMenu";
 import ToggleButton from "./ToggleButton";
+import BloodDrop from "@/components/Theme/BloodDrop";
+import SmileyMark from "@/components/Theme/SmileyMark";
+import PortalMark from "@/components/Theme/PortalMark";
+import SecretMark from "@/components/Games/SecretMark";
+import SaberMark from "@/components/Theme/SaberMark";
+import SpiderMark from "@/components/Theme/SpiderMark";
+import { FlaskConical } from "lucide-react";
 
 const Navbar = () => {
   const [mobNavOpen, setMobNavOpen] = useState(false);
@@ -20,6 +27,8 @@ const Navbar = () => {
   const routes = [
     { name: t("home"), to: "/" },
     { name: t("projects"), to: "/projects" },
+    { name: t("openSource"), to: "/open-source" },
+    { name: t("consulting"), to: "/consulting" },
     { name: t("aboutMe"), to: "/about-me" },
     { name: t("contact"), to: "/contact" },
   ];
@@ -47,9 +56,30 @@ const Navbar = () => {
           }}
         >
           <h1
-            className="display text-lg md:text-xl tracking-tight"
+            className="display text-lg md:text-xl tracking-tight inline-flex items-center gap-2"
             style={{ color: "var(--foreground)" }}
           >
+            {/* Each mark hides the mini game (click it quickly a few times). */}
+            <SecretMark className="skin-blood">
+              <BloodDrop className="w-3 h-4" />
+            </SecretMark>
+            <SecretMark className="skin-mentalist">
+              <SmileyMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-chem">
+              <FlaskConical className="w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={2} />
+            </SecretMark>
+            {/* Spun on the wrapper: Chrome only runs transform animations of
+                HTML elements, not <svg>, on the compositor. */}
+            <SecretMark className="skin-portal portal-mark-spin">
+              <PortalMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-sith">
+              <SaberMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-spider">
+              <SpiderMark className="w-5 h-5" />
+            </SecretMark>
             {Config.siteName}
           </h1>
 

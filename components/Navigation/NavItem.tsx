@@ -22,7 +22,7 @@ const NavItem = ({ route, isActive, onClick, router, isMobile = false }: Props) 
       whileTap={{ scale: 0.97 }}
       className={`
         relative rounded-lg font-medium transition-colors duration-200
-        ${isMobile ? "w-full text-left px-4 py-3" : "px-4 py-2 text-sm"}
+        ${isMobile ? "w-full text-left px-4 py-3" : "px-4 py-2 text-sm whitespace-nowrap"}
         ${
           isActive
             ? "text-[color:var(--foreground)]"

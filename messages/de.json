@@ -16,6 +16,14 @@
       "description": "Eine kuratierte Auswahl von Projekten, die ich erstellt habe — veröffentlichte Webanwendungen, Datenwerkzeuge und Experimente aus Full-Stack und maschinellem Lernen.",
       "suffix": "Projekt – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Open Source – Yiğit Efe Avcı",
+      "description": "Open-Source-Bibliotheken, Tools und Apps von Yiğit Efe Avcı auf GitHub — Go, Rust, TypeScript und mehr."
+    },
+    "consulting": {
+      "title": "Statistikberatung – Yiğit Efe Avcı",
+      "description": "Statistikberatung für Abschlussarbeiten und Fachartikel, Umfragen und Skalen, Reporting von Unternehmensdaten und Prognosemodelle — mit SPSS, R, Python und Excel."
+    },
     "contact": {
       "title": "Kontakt – Yiğit Efe Avcı",
       "description": "Lass uns gemeinsam etwas bauen. Schreib mir eine Nachricht, kopiere meine E-Mail oder finde mich in den sozialen Netzwerken."
@@ -24,6 +32,8 @@
   "Navigation": {
     "home": "Startseite",
     "projects": "Projekte",
+    "openSource": "Open Source",
+    "consulting": "Beratung",
     "aboutMe": "Über mich",
     "contact": "Kontakt"
   },
@@ -40,7 +50,7 @@
   },
   "Config": {
     "position": "Full-Stack-Entwickler",
-    "description": "Hallo 👋, ich bin Student. Ich bin jetzt {age} Jahre alt und habe einige kleine Projekte. Ich verbringe mehr Zeit mit meinen Projekten und Radfahren als mit Vorlesungen."
+    "description": "Ich bin Full-Stack-Entwickler und studiere Statistik an der Istanbul Ticaret Universität. Ich entwickle skalierbare Webanwendungen mit Next.js, Go und Python und nutze mein Wissen in Statistik und Datenanalyse, um datengetriebene Produkte zu entwickeln."
   },
   "Education": {
     "title": "Bildungsweg",
@@ -59,6 +69,73 @@
       }
     },
     "current": "Heute"
+  },
+  "Experience": {
+    "title": "Berufserfahrung",
+    "present": "Heute",
+    "showAll": "Alle anzeigen ({count} weitere)",
+    "showLess": "Weniger anzeigen",
+    "types": {
+      "internship": "Praktikum",
+      "selfEmployed": "Selbstständig",
+      "partTime": "Teilzeit",
+      "fullTime": "Vollzeit",
+      "contract": "Auftragsbasis",
+      "freelance": "Freiberuflich"
+    },
+    "modes": {
+      "onSite": "Vor Ort",
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    },
+    "locations": {
+      "istanbul": "Istanbul, Türkei",
+      "london": "Großraum London, Vereinigtes Königreich"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Langzeitpraktikant Statistik",
+        "description": "Langzeitpraktikum in der Statistikabteilung des ITOSAM (Strategisches Forschungszentrum der Istanbuler Handelskammer)."
+      },
+      "itoSummer": {
+        "title": "Sommerpraktikant Statistik",
+        "description": "Sommerpraktikum in der Statistikabteilung des ITOSAM (Strategisches Forschungszentrum der Istanbuler Handelskammer)."
+      },
+      "meyaArchitect": {
+        "title": "Systemarchitekt",
+        "description": "Als Systemarchitekt bei Meya Teknoloji entwerfe und betreue ich die Kerninfrastruktur, Serverumgebungen und Backend-Architektur, auf denen unsere Produkte laufen."
+      },
+      "meyaCofounder": {
+        "title": "Mitgründer",
+        "description": "Als Mitgründer von Meya Teknoloji verantworte ich die gesamte Technologiestrategie, die Produktvision und die operative Umsetzung."
+      },
+      "statsPresident": {
+        "title": "Präsident",
+        "description": "Leitung des Vorstands und der operativen Teams, um Community-Strategie, institutionelle Beziehungen und technische Events für Mitglieder zu steuern."
+      },
+      "statsDataHead": {
+        "title": "Leiter der Abteilung Daten & Entwicklung",
+        "description": "Verantwortlich für Datenstrategie, digitale Infrastruktur und akademische Integrität der Gemeinschaft. Interne Systeme entwickelt, Datenanalysen durchgeführt und die abteilungsübergreifende Koordination unterstützt."
+      },
+      "statsItHead": {
+        "title": "Leiter des IT-Komitees",
+        "description": "Leitung des IT-Komitees: Verwaltung der digitalen Tools der Gemeinschaft, technische Unterstützung bei Events und Optimierung der Team-Workflows."
+      },
+      "archiveOfficer": {
+        "title": "Archivmitarbeiter",
+        "description": "Rechtsabteilung Istanbul-Beyoğlu"
+      },
+      "codeSharePartner": {
+        "title": "Geschäftsführender Partner"
+      },
+      "codeShareDev": {
+        "title": "Softwareentwickler"
+      },
+      "kondaInterviewer": {
+        "title": "Feldinterviewer",
+        "description": "Feldarbeit für landesweite Umfragen, einschließlich persönlicher Interviews und Datenerhebung. Durch Einhaltung methodischer Standards und direkten Kontakt mit den Teilnehmenden für genaue und verlässliche Daten gesorgt."
+      }
+    }
   },
   "AboutMe": {
     "title": "Über mich",
@@ -83,10 +160,16 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Schwerpunkte",
       "focusAreasValue": "CI/CD, Datenmodellierung, Statistische Berechnung"
-    }
+    },
+    "headline": "Full-Stack-Entwickler · Statistikstudent",
+    "currentRolesTitle": "Aktuelle Rollen",
+    "atAGlance": "Auf einen Blick",
+    "connect": "Vernetzen",
+    "resumeTitle": "Lebenslauf"
   },
   "Projects": {
     "title": "Projekte",
+    "subtitle": "Eine Auswahl von Web-Apps und Tools, die ich von der Idee bis zum Launch entwickelt habe.",
     "visitSite": "Website besuchen",
     "liveDemo": "Live-Demo",
     "github": "Github",
@@ -94,13 +177,11 @@
     "aboutProject": "Über dieses Projekt",
     "descriptions": {
       "pickin": "Ein minimalistisches und schnelles Lotteriesystem. Es bietet Echtzeit-Updates, eine sichere Teilnahmestruktur und eine moderne Benutzeroberfläche.",
-      "doraai": "Für ein Leben, das morgen gesund beginnt.",
       "ticaretIstatistik": "Dieses Projekt hebt das Statistik-Programm der Istanbul Commerce University hervor und bietet einen prägnanten Überblick über Struktur, Umfang und Möglichkeiten für Studierende und Interessengruppen.",
       "codeShare": "Eine Plattform, auf der Sie Ihren Code teilen und Geld verdienen können."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co ist ein minimalistisches und leistungsstarkes Lotteriesystem, das im Backend auf Redis und PostgreSQL und im Frontend auf Next.js setzt. Es bietet Echtzeit-Ziehungsupdates, eine sichere und transparente Teilnahmestruktur sowie eine elegante moderne Oberfläche, die auf Geschwindigkeit und Zuverlässigkeit ausgelegt ist.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi) ist ein KI-gestütztes Geburtsrisikoanalysesystem, das im Backend mit Python und FastAPI und im Frontend mit Next.js entwickelt wurde. Es nutzt maschinelle Lernmodelle, um Gesundheitsrisiken während der Geburt vorherzusagen und zu bewerten, und hilft medizinischen Fachkräften, datengestützte Entscheidungen für sicherere Entbindungen zu treffen.",
       "ticaretIstatistikDetail": "Ticaret İstatistik ist ein Webprojekt, das das Statistik-Programm der Istanbul Commerce University präsentiert. Es wurde mit Next.js und Tailwind CSS erstellt und stellt den Lehrplan, das Lehrpersonal, die Forschungsbereiche und Karrieremöglichkeiten in einem übersichtlichen, zugänglichen Format für Studieninteressierte und Stakeholder dar.",
       "codeShareDetail": "Code Share ist eine mit React.js und Tailwind CSS entwickelte Webplattform, auf der Entwickler ihre Code-Snippets öffentlich teilen können. Sie bietet eine einfache, intuitive Oberfläche zum Veröffentlichen, Entdecken und Organisieren von Codebeispielen in verschiedenen Programmiersprachen."
     },
@@ -113,14 +194,9 @@
     "caseStudies": {
       "pickinProblem": "Traditionelle Lotteriesysteme kämpften mit intransparenten Ziehungen, verzögerten Teilnehmer-Updates und Integritätsfragen, die das Vertrauen bereits vor der ersten Preisverleihung untergruben.",
       "pickinApproach": "Redis übernimmt die Echtzeit-Ziehungsübertragung im Sekundenbruchteil, während PostgreSQL das maßgebliche Teilnehmerverzeichnis führt. Ein Next.js-Frontend streamt Live-Updates, und die Gewinnerauswahl erfolgt in einer einzigen atomaren Transaktion — so können UI und Datenbank niemals auseinanderlaufen.",
-      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen.",
-      "doraaiProblem": "Die Geburtsrisikobewertung stützt sich in vielen Kliniken noch immer auf Intuition und verstreute Aufzeichnungen, sodass messbare Risikosignale ungenutzt bleiben und Übergaben zwischen Fachleuten inkonsistent verlaufen.",
-      "doraaiApproach": "Auf anonymisierten historischen Geburtsdaten trainierte Machine-Learning-Modelle werden über einen FastAPI-Inferenzendpunkt bereitgestellt, mit einem Next.js-Klinik-Dashboard, das die wichtigsten beitragenden Risikofaktoren hinter jeder Vorhersage sichtbar macht — die Empfehlung ist nie eine Black Box.",
-      "doraaiOutcome": "Lieferte einen funktionierenden Prototyp, der erklärbare Vorhersagen in Echtzeit ausgibt. Die Aufschlüsselung der Risikofaktoren pro Vorhersage — nicht der reine Wahrscheinlichkeitswert — war die Funktion, die Kliniker in Feedback-Runden konsequent hervorhoben."
+      "pickinOutcome": "Liefert einen überprüfbaren Teilnahmefluss, bei dem jede Ziehung aus dem Ledger wiederholt werden kann. Die transparente Mechanik wurde zum wichtigsten Verkaufsargument in frühen Partnergesprächen."
     },
     "featured": "Ausgewählt",
-    "all": "Alle",
-    "searchInAll": "In allen Projekten suchen",
     "searchPlaceholder": "Projekte suchen...",
     "noProjectsFound": "Keine Projekte entsprechen Ihren Filtern.",
     "showingCount": "{count} von {total} Projekten werden angezeigt",
@@ -138,14 +214,109 @@
       "pickinMilestone1": "Backend-Infrastruktur und Datenbankdesign",
       "pickinMilestone2": "Echtzeit-Ziehungssystem implementiert",
       "pickinMilestone3": "Öffentliche Beta-Version",
-      "doraaiMilestone1": "Forschungsphase und Datenerhebung",
-      "doraaiMilestone2": "ML-Modelltraining und Validierung",
-      "doraaiMilestone3": "Frontend-Integration und klinische Tests",
       "ticaretMilestone1": "Projektstart und Inhaltsplanung",
       "ticaretMilestone2": "Website-Start",
       "codeshareMilestone1": "Plattformentwicklung gestartet",
       "codeshareMilestone2": "Öffentliche Veröffentlichung mit Code-Sharing-Funktionen"
-    }
+    },
+    "viewDetails": "Details ansehen"
+  },
+  "OpenSource": {
+    "title": "Open Source",
+    "subtitle": "Bibliotheken, Tools und Apps, die ich offen auf GitHub entwickle. Sterne und Updates kommen direkt von GitHub.",
+    "githubProfile": "Mein GitHub",
+    "stats": {
+      "repos": "Öffentliche Repos",
+      "stars": "Sterne gesamt",
+      "languages": "Sprachen",
+      "since": "Erstes Repo"
+    },
+    "featuredTitle": "Highlights",
+    "featuredDescription": "Die Projekte, in die ich am meisten investiert habe und an denen ich weiterarbeite.",
+    "languagesTitle": "Sprachen",
+    "languagesDescription": "Repositories nach Hauptsprache. Zum Filtern auf eine Sprache klicken.",
+    "languageShare": "{count, plural, one {# Repo} other {# Repos}} · {share} %",
+    "allLanguages": "Alle",
+    "allTitle": "Alle Repositories",
+    "count": "{count, plural, one {# Repository} other {# Repositories}}",
+    "countWithLanguage": "{count, plural, one {# {language}-Repository} other {# {language}-Repositories}}",
+    "sort": {
+      "label": "Sortieren",
+      "recent": "Neueste",
+      "stars": "Sterne",
+      "name": "Name"
+    },
+    "archived": "Archiviert",
+    "updated": "Aktualisiert {date}",
+    "starsLabel": "{count, plural, one {# Stern} other {# Sterne}}",
+    "forksLabel": "{count, plural, one {# Fork} other {# Forks}}",
+    "topics": "Themen",
+    "noDescription": "Noch keine Beschreibung.",
+    "viewOnGithub": "GitHub",
+    "docs": "Doku",
+    "visitSite": "Website besuchen",
+    "loading": "Repositories werden geladen…",
+    "error": "GitHub ist gerade nicht erreichbar.",
+    "errorAction": "Repositories auf GitHub ansehen"
+  },
+  "Consulting": {
+    "title": "Statistikberatung",
+    "subtitle": "Meine Statistikausbildung und Softwareerfahrung nutze ich, um die Fragen hinter Abschlussarbeiten, Umfragen und Unternehmensdaten zu schärfen und in verständliche Ergebnisse zu übersetzen.",
+    "ctaEmail": "E-Mail schreiben",
+    "ctaContact": "Kontaktseite",
+    "mailSubject": "Anfrage zur Statistikberatung",
+    "servicesTitle": "Was ich mache",
+    "services": {
+      "academic": {
+        "title": "Abschlussarbeiten & Forschung",
+        "description": "Analysepläne für Master- und Doktorarbeiten sowie Fachartikel, Auswahl der passenden Tests, Aufbereitung der Tabellen und Interpretation der Ergebnisse.",
+        "short": "Analysepläne und Interpretation für Arbeiten und Artikel.",
+        "methods": "Hypothesentests · Regression · ANOVA"
+      },
+      "survey": {
+        "title": "Umfragen & Skalen",
+        "description": "Fragebogendesign, Berechnung des Stichprobenumfangs, Validitäts- und Reliabilitätsanalysen, explorative und konfirmatorische Faktorenanalyse.",
+        "short": "Fragebogendesign, Validität und Reliabilität, Faktorenanalyse.",
+        "methods": "Cronbachs Alpha · EFA / CFA · Stichprobenumfang"
+      },
+      "business": {
+        "title": "Unternehmensdaten & Reporting",
+        "description": "Bereinigung und Analyse von Unternehmensdaten, mit regelmäßigen Berichten und Dashboards, die Entscheidungen erleichtern.",
+        "short": "Datenbereinigung, Analyse, Berichte und Dashboards.",
+        "methods": "Datenbereinigung · KPI-Analyse · Dashboards"
+      },
+      "modelling": {
+        "title": "Prognosen & maschinelles Lernen",
+        "description": "Prognosen mit Regressions-, Zeitreihen- und Klassifikationsmodellen und eine verständliche Erklärung dessen, was das Modell aussagt.",
+        "short": "Regressions-, Zeitreihen- und Klassifikationsmodelle.",
+        "methods": "Zeitreihen · Klassifikation · Modellbewertung"
+      }
+    },
+    "toolsTitle": "Meine Werkzeuge",
+    "toolsDescription": "Ich wähle sie passend zur Aufgabe und zu der Umgebung, die du bereits nutzt.",
+    "processTitle": "So arbeiten wir",
+    "steps": {
+      "call": {
+        "title": "Kennenlernen",
+        "description": "Wir sprechen über deine Forschungsfrage, deine Daten und deinen Zeitplan."
+      },
+      "plan": {
+        "title": "Analyseplan",
+        "description": "Ich wähle geeignete Methoden und kläre Umfang und Dauer."
+      },
+      "analysis": {
+        "title": "Analyse",
+        "description": "Ich bereite die Daten auf, führe die Analysen durch und erstelle Tabellen und Grafiken."
+      },
+      "delivery": {
+        "title": "Übergabe & Erklärung",
+        "description": "Ich übergebe die Ergebnisse als Bericht, gehe sie mit dir durch und beantworte deine Fragen."
+      }
+    },
+    "ctaTitle": "Hast du einen Datensatz oder eine Forschungsfrage?",
+    "ctaDescription": "Schreib kurz, woran du arbeitest, und wir besprechen, wie ich helfen kann.",
+    "homeDescription": "Meine Statistikausbildung setze ich auch für die Analyse von Abschlussarbeiten, Umfragen und Unternehmensdaten ein: passende Methode wählen, Ergebnisse verständlich berichten.",
+    "homeLink": "Mehr zur Beratung"
   },
   "Contact": {
     "availability": "Verfügbar für neue Projekte",
@@ -173,7 +344,7 @@
     "mailSubject": "Neue Nachricht von {name} über das Portfolio",
     "copyEmail": "E-Mail in die Zwischenablage kopieren",
     "copied": "In die Zwischenablage kopiert",
-    "downloadResume": "Lebenslauf herunterladen",
+    "downloadResume": "Lebenslauf ansehen",
     "socialTitle": "Oder finde mich auf"
   },
   "NotFound": {
@@ -190,7 +361,8 @@
     "toggleLight": "Hellmodus aktivieren",
     "switchLocale": "Sprache wechseln",
     "navigate": "Navigieren",
-    "select": "Auswählen"
+    "select": "Auswählen",
+    "secret": "Du hast ein Geheimnis gefunden…"
   },
   "Footer": {
     "tagline": "Maßgeschneiderte Produkte an der Schnittstelle von Full-Stack-Engineering und Daten entwickeln.",
@@ -203,6 +375,37 @@
   },
   "ThemeToggle": {
     "label": "Thema wechseln"
+  },
+  "Skins": {
+    "picker": "Design wählen",
+    "default": {
+      "name": "Klassisch",
+      "description": "Das schlichte Standarddesign"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Blutobjektträger und Tropfen"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Ein rotes Smiley und eine Tasse Tee"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Periodensystem und Chemielabor"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portale, Weltraum und eine fliegende Untertasse"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Rote Energieklinge und Sterne"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Netze, die Stadt und Comic-Panels"
+    }
   },
   "TechStack": {
     "framerMotion": "Leistungsstarke Animationsbibliothek für React und moderne UIs.",
@@ -230,5 +433,105 @@
     "pytorch": "Deep-Learning-Framework.",
     "scikitlearn": "Maschinelles Lernen in Python.",
     "r": "Sprache für statistische Berechnung und Grafiken."
+  },
+  "Games": {
+    "found": "Du hast ein Geheimnis gefunden",
+    "close": "Schließen",
+    "best": "Bestwert: {score}",
+    "playAgain": "Nochmal spielen",
+    "default": {
+      "title": "Hier ist nichts versteckt…",
+      "text": "…aber in den anderen Themes schon. Wähle eins, dort wartet das Geheimnis."
+    },
+    "blood": {
+      "title": "Blutspurenanalyse",
+      "intro": "Jeder Fleck ist in Flugrichtung gestreckt, sein Schweif zeigt von der Quelle weg. Schätze, wo das Blut herkam, und klicke auf die Wand.",
+      "keyboard": "Tastatur: mit den Pfeiltasten zielen, mit Enter markieren.",
+      "round": "Runde {n}/{total}",
+      "done": "Analyse abgeschlossen",
+      "total": "Gesamt: {score}/{max}",
+      "error": "Abweichung: {cm} cm",
+      "points": "+{points} Punkte",
+      "next": "Nächste Runde",
+      "finish": "Ergebnis ansehen",
+      "stats": "Mittlere Abweichung {mean} cm · Standardabweichung {sd} cm",
+      "wallLabel": "Eine blutbefleckte Wand. Markiere, wo das Blut herkam."
+    },
+    "mentalist": {
+      "title": "Deine Karte",
+      "pick": "Denk an eine Karte und verrate sie mir nicht. In welcher Spalte liegt sie?",
+      "again": "Gut. In welcher Spalte jetzt?",
+      "last": "Ein letztes Mal: welche Spalte?",
+      "thinking": "Ich denke nach…",
+      "column": "Spalte {n}",
+      "columnLabel": "Meine Karte ist in Spalte {n}",
+      "reveal": "Deine Karte ist {card}.",
+      "how": "Wie hast du das gemacht?",
+      "explain": "Jedes Mal habe ich deine Spalte in die Mitte gelegt und neu ausgeteilt. Nach drei Runden landet deine Karte immer genau in der Mitte der 21, als elfte Karte. Kein Gedankenlesen, nur Mathematik."
+    },
+    "chem": {
+      "title": "Synthese",
+      "intro": "Fang die Atome des Rezepts mit deinem Kolben und vervollständige das Molekül. Ein Atom, das nicht im Rezept steht oder eins zu viel ist, verunreinigt den Kolben; du hast 3 Leben. Mit jedem Molekül fallen die Atome schneller. Verpass das goldene Ld nicht!",
+      "controls": "Zieh den Kolben mit der Maus oder dem Finger; auf der Tastatur ← → oder A / D.",
+      "start": "Los",
+      "target": "Ziel #{n}",
+      "score": "Punkte: {score}",
+      "lives": "Noch {n} Leben",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Kolben verunreinigt!",
+      "result": "{score} Punkte · {n} Moleküle",
+      "canvasLabel": "Labor: fallende Elementkacheln und der Kolben unten",
+      "molecules": {
+        "water": "Wasser",
+        "salt": "Kochsalz",
+        "carbonDioxide": "Kohlendioxid",
+        "ammonia": "Ammoniak",
+        "methane": "Methan",
+        "limestone": "Kalkstein",
+        "bakingSoda": "Natron",
+        "sulfuricAcid": "Schwefelsäure"
+      }
+    },
+    "portal": {
+      "title": "Portalschuss",
+      "intro": "Der Ball fällt in das grüne Portal und kommt mit gleicher Geschwindigkeit aus deinem heraus. Setze dein Ausgangsportal in die gestrichelte Zone, ziele durch Ziehen und bring den Ball ins Ziel.",
+      "keyboard": "Tastatur: Pfeiltasten verschieben, A/D drehen, Leertaste schießt.",
+      "level": "Level {n}/{total}",
+      "done": "Alle Level geschafft",
+      "total": "Gesamt: {score}/{max}",
+      "launch": "Abschießen",
+      "success": "Treffer! +{points}",
+      "crash": "Er ist gegen einen Felsen geprallt.",
+      "fell": "Er ist ins Nichts gefallen.",
+      "lost": "Der Ball ist verschwunden.",
+      "retry": "Nochmal versuchen",
+      "next": "Nächstes Level",
+      "finish": "Ergebnis ansehen",
+      "canvasLabel": "Portal-Spielfeld: grünes Eingangsportal, gestrichelte Zone und das Ziel."
+    },
+    "sith": {
+      "title": "Kristallwache",
+      "intro": "Beschütze den Kristall in der Mitte vor Lasern aus allen Richtungen. Dreh deine Klinge: Ein Laser, der sie trifft, prallt zurück. Wehrst du mehrere in Folge ab, steigt der Multiplikator; nach drei Treffern zerspringt der Kristall.",
+      "controls": "Dreh die Klinge mit der Maus oder dem Finger; auf der Tastatur ← → oder A / D.",
+      "start": "Los",
+      "score": "Punkte: {score}",
+      "combo": "×{n}",
+      "lives": "Noch {n} Leben",
+      "over": "Der Kristall ist zersprungen!",
+      "result": "{score} Punkte · {n} abgewehrt",
+      "canvasLabel": "Ein Kristall in der Mitte, eine Klinge darum und anfliegende Laser"
+    },
+    "spider": {
+      "title": "Netzschwung",
+      "intro": "Schwing die kleine Spinne von Haken zu Haken über die Stadt. Halte gedrückt, um ein Netz zum nächsten Haken zu schießen und zu schwingen; je länger du hältst, desto kürzer wird der Faden und desto schneller wirst du. Lass los, um zu fliegen. Wie weit kommst du, bevor du auf der Straße landest?",
+      "controls": "Maustaste oder Finger gedrückt halten; auf der Tastatur Leertaste oder ↑.",
+      "start": "Los",
+      "hint": "Gedrückt halten",
+      "distance": "{m} m",
+      "over": "Auf der Straße gelandet!",
+      "result": "{m} Meter · {n} Schwünge",
+      "canvasLabel": "Haken über der Stadt und eine kleine Spinne an ihrem Netz"
+    }
   }
 }

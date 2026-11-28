@@ -16,6 +16,14 @@
       "description": "Një përzgjedhje e kujdesshme e projekteve që kam ndërtuar — aplikacione ueb të publikuara, mjete të dhënash dhe eksperimente në full-stack dhe mësim të makinës.",
       "suffix": "Projekt – Yiğit Efe Avcı"
     },
+    "openSource": {
+      "title": "Burim i hapur – Yiğit Efe Avcı",
+      "description": "Librari, mjete dhe aplikacione me burim të hapur nga Yiğit Efe Avcı në GitHub — Go, Rust, TypeScript e më shumë."
+    },
+    "consulting": {
+      "title": "Konsulencë statistikore – Yiğit Efe Avcı",
+      "description": "Konsulencë statistikore për tema diplome dhe artikuj akademikë, anketa dhe shkallë matëse, raportim të të dhënave të biznesit dhe modele parashikimi — me SPSS, R, Python dhe Excel."
+    },
     "contact": {
       "title": "Kontakt – Yiğit Efe Avcı",
       "description": "Le të ndërtojmë diçka së bashku. Dërgo një mesazh, kopjo emailin tim ose më gjej në rrjetet sociale."
@@ -24,6 +32,8 @@
   "Navigation": {
     "home": "Ballina",
     "projects": "Projektet",
+    "openSource": "Burim i hapur",
+    "consulting": "Konsulencë",
     "aboutMe": "Rreth Meje",
     "contact": "Kontakti"
   },
@@ -40,7 +50,7 @@
   },
   "Config": {
     "position": "Zhvillues Full-stack",
-    "description": "Përshëndetje 👋, Unë jam student. Aktualisht jam {age} vjeç dhe kam disa projekte të vogla. Kaloj më shumë kohë me projektet e mia dhe çiklizmin sesa me mësimet."
+    "description": "Jam zhvillues full-stack dhe studioj statistikë në Universitetin e Tregtisë të Stambollit. Ndërtoj aplikacione ueb të shkallëzueshme me Next.js, Go dhe Python, dhe përdor njohuritë e mia në statistikë dhe analizë të dhënash për të krijuar produkte të bazuara në të dhëna."
   },
   "Education": {
     "title": "Arsimi",
@@ -59,6 +69,73 @@
       }
     },
     "current": "Aktualisht"
+  },
+  "Experience": {
+    "title": "Përvoja e Punës",
+    "present": "Aktualisht",
+    "showAll": "Shfaq të gjitha ({count} më shumë)",
+    "showLess": "Shfaq më pak",
+    "types": {
+      "internship": "Praktikë",
+      "selfEmployed": "I vetëpunësuar",
+      "partTime": "Me kohë të pjesshme",
+      "fullTime": "Me kohë të plotë",
+      "contract": "Me kontratë",
+      "freelance": "Freelance"
+    },
+    "modes": {
+      "onSite": "Në vend",
+      "hybrid": "Hibrid",
+      "remote": "Në distancë"
+    },
+    "locations": {
+      "istanbul": "Stamboll, Turqi",
+      "london": "Zona e Londrës, Mbretëria e Bashkuar"
+    },
+    "roles": {
+      "itoLongTerm": {
+        "title": "Praktikant afatgjatë në statistikë",
+        "description": "Praktikant afatgjatë në Njësinë e Statistikës së ITOSAM (Qendra e Kërkimeve Strategjike e Dhomës së Tregtisë së Stambollit)."
+      },
+      "itoSummer": {
+        "title": "Praktikant veror në statistikë",
+        "description": "Praktikant veror në Njësinë e Statistikës së ITOSAM (Qendra e Kërkimeve Strategjike e Dhomës së Tregtisë së Stambollit)."
+      },
+      "meyaArchitect": {
+        "title": "Arkitekt sistemesh",
+        "description": "Si Arkitekt Sistemesh në Meya Teknoloji, projektoj dhe mbikëqyr infrastrukturën bazë, mjediset e serverëve dhe arkitekturën backend që fuqizojnë produktet tona."
+      },
+      "meyaCofounder": {
+        "title": "Bashkëthemelues",
+        "description": "Si Bashkëthemelues i Meya Teknoloji, drejtoj strategjinë e përgjithshme teknologjike, vizionin e produktit dhe zbatimin operacional."
+      },
+      "statsPresident": {
+        "title": "President",
+        "description": "Drejtoj bordin ekzekutiv dhe ekipet operative për të udhëhequr strategjinë e komunitetit, marrëdhëniet institucionale dhe eventet teknike për anëtarët."
+      },
+      "statsDataHead": {
+        "title": "Drejtues i Njësisë së të Dhënave dhe Zhvillimit",
+        "description": "Drejtova strategjinë e të dhënave, infrastrukturën dixhitale dhe integritetin akademik të komunitetit. Zhvillova sisteme të brendshme, kreva analiza të dhënash dhe mbështeta koordinimin ndërmjet njësive."
+      },
+      "statsItHead": {
+        "title": "Drejtues i Komitetit të IT-së",
+        "description": "Drejtova komitetin e IT-së për të menaxhuar mjetet dixhitale të komunitetit, për të mbështetur teknologjinë e eventeve dhe për të thjeshtuar proceset e ekipit."
+      },
+      "archiveOfficer": {
+        "title": "Zyrtar arkivi",
+        "description": "Njësia Ligjore e Beyoğlu-t, Stamboll"
+      },
+      "codeSharePartner": {
+        "title": "Partner menaxhues"
+      },
+      "codeShareDev": {
+        "title": "Zhvillues softuerësh"
+      },
+      "kondaInterviewer": {
+        "title": "Intervistues në terren",
+        "description": "Kreva punë në terren për anketa kombëtare, përfshirë intervista ballë për ballë dhe mbledhje të dhënash. Sigurova të dhëna të sakta dhe të besueshme duke ndjekur standardet metodologjike dhe duke komunikuar drejtpërdrejt me pjesëmarrësit."
+      }
+    }
   },
   "AboutMe": {
     "title": "Rreth Meje",
@@ -83,10 +160,16 @@
       "frontendStackValue": "Next.js, React, Tailwind CSS",
       "focusAreas": "Fushat e Fokusit",
       "focusAreasValue": "CI/CD, Modelimi i të Dhënave, Llogaritja Statistikore"
-    }
+    },
+    "headline": "Zhvillues Full-stack · Student i Statistikës",
+    "currentRolesTitle": "Rolet aktuale",
+    "atAGlance": "Shkurtimisht",
+    "connect": "Lidhu me mua",
+    "resumeTitle": "CV"
   },
   "Projects": {
     "title": "Projektet",
+    "subtitle": "Një përzgjedhje aplikacionesh ueb dhe mjetesh që i kam çuar nga ideja deri në publikim.",
     "visitSite": "Vizito Faqen",
     "liveDemo": "Demo Live",
     "github": "Github",
@@ -94,13 +177,11 @@
     "aboutProject": "Rreth Këtij Projekti",
     "descriptions": {
       "pickin": "Një sistem shortesh minimalist dhe i shpejtë. Ofron përditësime në kohë reale, një strukturë pjesëmarrjeje të sigurt dhe një ndërfaqe moderne.",
-      "doraai": "Për jetë që fillojnë të nesërmen në shëndet.",
       "ticaretIstatistik": "Ky projekt thekson Programin e Statistikës të Universitetit të Tregtisë të Stambollit, duke ofruar një përmbledhje të shkurtër të strukturës, fushëveprimit dhe mundësive për studentët dhe palët e interesuara.",
       "codeShare": "Një platformë ku mund të ndani kodin tuaj dhe të fitoni para."
     },
     "detailDescriptions": {
       "pickinDetail": "Pickin.co është një sistem shortesh minimalist dhe me performancë të lartë i mundësuar nga Redis dhe PostgreSQL në backend me një frontend Next.js. Ofron përditësime të shorteshit në kohë reale, një strukturë pjesëmarrjeje të sigurt dhe transparente, si dhe një ndërfaqe moderne elegante të projektuar për shpejtësi dhe besueshmëri.",
-      "doraaiDetail": "DORA AI (Doğumda Risk Analizi) është një sistem analize të rrezikut të lindjes i mundësuar nga inteligjenca artificiale, i ndërtuar me Python dhe FastAPI në backend dhe Next.js në frontend. Përdor modele të mësimit të makinerisë për të parashikuar dhe vlerësuar rreziqet shëndetësore gjatë lindjes, duke ndihmuar profesionistët mjekësorë të marrin vendime të bazuara në të dhëna për lindje më të sigurta.",
       "ticaretIstatistikDetail": "Ticaret İstatistik është një projekt ueb që prezanton Programin e Statistikës të Universitetit të Tregtisë të Stambollit. I ndërtuar me Next.js dhe Tailwind CSS, paraqet kurrikulën e programit, stafin akademik, fushat e kërkimit dhe mundësitë e karrierës në një format të pastër dhe të aksesueshëm për studentët e ardhshëm dhe palët e interesuara.",
       "codeShareDetail": "Code Share është një platformë ueb e ndërtuar me React.js dhe Tailwind CSS ku zhvilluesit mund të ndajnë fragmentet e tyre të kodit publikisht. Ofron një ndërfaqe të thjeshtë dhe intuitive për publikimin, zbulimin dhe organizimin e shembujve të kodit në gjuhë të ndryshme programimi."
     },
@@ -113,14 +194,9 @@
     "caseStudies": {
       "pickinProblem": "Sistemet tradicionale të shorteve vuanin nga shorte të paqarta, përditësime të vonuara të pjesëmarrësve dhe pyetje integriteti që gërryenin besimin para se të shpallej edhe një çmim i vetëm.",
       "pickinApproach": "Redis kryen transmetimin e shortit në mënyrë nën-sekonde ndërsa PostgreSQL është regjistri autoritativ i pjesëmarrësve. Një frontend Next.js transmeton përditësimet në kohë reale dhe zgjedhja e fituesit kryhet në një transaksion të vetëm atomik — kështu UI dhe baza e të dhënave nuk mund të ndryshojnë kurrë.",
-      "pickinOutcome": "Publikon një rrjedhë pjesëmarrjeje të verifikueshme ku çdo shorte mund të riluhet nga regjistri. Mekanika transparente u bë argumenti kryesor i shitjes në bisedat e para me partnerët.",
-      "doraaiProblem": "Vlerësimi i rrezikut të lindjes në shumë klinika ende mbështetet në intuitë dhe në të dhëna të shpërndara, duke lënë të papërdorura sinjalet e matshme të rrezikut dhe duke bërë transferimet ndër-specialiste të paqëndrueshme.",
-      "doraaiApproach": "Modele të mësimit të makinerisë të stërvitura mbi të dhëna historike të anonimizuara të lindjes, të shërbyera përmes një endpoint inferimi FastAPI, me një panel klinik Next.js që nxjerr në pah faktorët kryesorë të rrezikut që qëndrojnë prapa çdo parashikimi — kështu rekomandimi nuk është kurrë një kuti e zezë.",
-      "doraaiOutcome": "Dorëzoi një prototip funksional që shërben parashikime të shpjegueshme në kohë reale. Zbërthimi i faktorëve të rrezikut për çdo parashikim — jo rezultati i papërpunuar i probabilitetit — ishte veçoria që klinicistët e theksonin vazhdimisht në reagime."
+      "pickinOutcome": "Publikon një rrjedhë pjesëmarrjeje të verifikueshme ku çdo shorte mund të riluhet nga regjistri. Mekanika transparente u bë argumenti kryesor i shitjes në bisedat e para me partnerët."
     },
     "featured": "Të zgjedhura",
-    "all": "Të gjitha",
-    "searchInAll": "Kërko në të gjitha projektet",
     "searchPlaceholder": "Kërko projekte...",
     "noProjectsFound": "Asnjë projekt nuk përputhet me filtrat tuaja.",
     "showingCount": "Duke shfaqur {count} nga {total} projekte",
@@ -138,14 +214,109 @@
       "pickinMilestone1": "Infrastruktura backend dhe dizajni i bazës së të dhënave",
       "pickinMilestone2": "Sistemi i shorteshit në kohë reale u implementua",
       "pickinMilestone3": "Versioni beta publik",
-      "doraaiMilestone1": "Faza e kërkimit dhe mbledhja e të dhënave",
-      "doraaiMilestone2": "Trajnimi dhe vërtetimi i modelit ML",
-      "doraaiMilestone3": "Integrimi i frontend-it dhe testet klinike",
       "ticaretMilestone1": "Fillimi i projektit dhe planifikimi i përmbajtjes",
       "ticaretMilestone2": "Lançimi i faqes së internetit",
       "codeshareMilestone1": "Zhvillimi i platformës filloi",
       "codeshareMilestone2": "Publikimi publik me veçoritë e ndarjes së kodit"
-    }
+    },
+    "viewDetails": "Shiko detajet"
+  },
+  "OpenSource": {
+    "title": "Burim i hapur",
+    "subtitle": "Librari, mjete dhe aplikacione që i zhvilloj hapur në GitHub. Yjet dhe përditësimet vijnë drejtpërdrejt nga GitHub.",
+    "githubProfile": "GitHub-i im",
+    "stats": {
+      "repos": "Repo publike",
+      "stars": "Yje gjithsej",
+      "languages": "Gjuhë",
+      "since": "Repoja e parë"
+    },
+    "featuredTitle": "Të veçuara",
+    "featuredDescription": "Projektet ku kam investuar më shumë dhe që vazhdoj t'i zhvilloj.",
+    "languagesTitle": "Gjuhët",
+    "languagesDescription": "Repot sipas gjuhës kryesore. Kliko një gjuhë për të filtruar.",
+    "languageShare": "{count} repo · {share}%",
+    "allLanguages": "Të gjitha",
+    "allTitle": "Të gjitha repot",
+    "count": "{count} repo",
+    "countWithLanguage": "{count} repo në {language}",
+    "sort": {
+      "label": "Rendit",
+      "recent": "Më të rejat",
+      "stars": "Yje",
+      "name": "Emri"
+    },
+    "archived": "Arkivuar",
+    "updated": "Përditësuar {date}",
+    "starsLabel": "{count} yje",
+    "forksLabel": "{count} fork",
+    "topics": "Temat",
+    "noDescription": "Ende pa përshkrim.",
+    "viewOnGithub": "GitHub",
+    "docs": "Dokumentimi",
+    "visitSite": "Vizito faqen",
+    "loading": "Po ngarkohen repot…",
+    "error": "GitHub nuk është i arritshëm tani.",
+    "errorAction": "Shiko repot në GitHub"
+  },
+  "Consulting": {
+    "title": "Konsulencë statistikore",
+    "subtitle": "Formimin tim në statistikë dhe përvojën në softuer i përdor për të qartësuar pyetjet pas temave të diplomës, anketave dhe të dhënave të biznesit, dhe për t'i kthyer ato në rezultate të kuptueshme.",
+    "ctaEmail": "Më shkruaj me email",
+    "ctaContact": "Faqja e kontaktit",
+    "mailSubject": "Rreth konsulencës statistikore",
+    "servicesTitle": "Çfarë bëj",
+    "services": {
+      "academic": {
+        "title": "Tema diplome & analiza akademike",
+        "description": "Plan analize për tema masteri dhe doktorature si dhe për artikuj, zgjedhja e testeve të duhura, përgatitja e tabelave dhe interpretimi i gjetjeve.",
+        "short": "Plan analize dhe interpretim për tema dhe artikuj.",
+        "methods": "Testime hipotezash · Regresion · ANOVA"
+      },
+      "survey": {
+        "title": "Anketa & shkallë matëse",
+        "description": "Hartimi i pyetësorëve, llogaritja e madhësisë së mostrës, analiza e vlefshmërisë dhe besueshmërisë, analiza faktoriale eksploruese dhe konfirmuese.",
+        "short": "Hartim pyetësorësh, vlefshmëri dhe besueshmëri, analizë faktoriale.",
+        "methods": "Alfa e Cronbach · AFE / AFK · Madhësia e mostrës"
+      },
+      "business": {
+        "title": "Të dhëna biznesi & raportim",
+        "description": "Pastrimi dhe analiza e të dhënave të biznesit, me raporte të rregullta dhe panele që i bëjnë vendimet më të lehta.",
+        "short": "Pastrim të dhënash, analizë, raporte dhe panele.",
+        "methods": "Pastrim të dhënash · Analizë KPI · Panele"
+      },
+      "modelling": {
+        "title": "Parashikim & mësim makinerik",
+        "description": "Parashikime me modele regresioni, serish kohore dhe klasifikimi, si dhe një shpjegim i thjeshtë i asaj që thotë modeli.",
+        "short": "Modele regresioni, serish kohore dhe klasifikimi.",
+        "methods": "Seri kohore · Klasifikim · Vlerësim modeli"
+      }
+    },
+    "toolsTitle": "Mjetet që përdor",
+    "toolsDescription": "I zgjedh sipas punës dhe mjedisit që përdor tashmë ti.",
+    "processTitle": "Si punojmë",
+    "steps": {
+      "call": {
+        "title": "Njohja",
+        "description": "Flasim për pyetjen tënde kërkimore, të dhënat dhe afatet."
+      },
+      "plan": {
+        "title": "Plani i analizës",
+        "description": "Zgjedh metodat e përshtatshme dhe qartësoj fushën dhe kohëzgjatjen."
+      },
+      "analysis": {
+        "title": "Analiza",
+        "description": "Përgatis të dhënat, kryej analizat dhe krijoj tabelat e grafikët."
+      },
+      "delivery": {
+        "title": "Dorëzimi & shpjegimi",
+        "description": "Dorëzoj rezultatet në një raport, i kalojmë bashkë dhe u përgjigjem pyetjeve të tua."
+      }
+    },
+    "ctaTitle": "Ke një grup të dhënash apo një pyetje kërkimore?",
+    "ctaDescription": "Shkruaj shkurt se me çfarë po punon dhe të shohim si mund të ndihmoj.",
+    "homeDescription": "Formimin tim në statistikë e përdor edhe për analizën e temave të diplomës, anketave dhe të dhënave të biznesit: zgjedh metodën e duhur dhe i raportoj rezultatet qartë.",
+    "homeLink": "Rreth konsulencës"
   },
   "Contact": {
     "availability": "I disponueshëm për projekte të reja",
@@ -173,7 +344,7 @@
     "mailSubject": "Mesazh i ri nga {name} përmes portfolit",
     "copyEmail": "Kopjo emailin në clipboard",
     "copied": "U kopjua në clipboard",
-    "downloadResume": "Shkarko CV-në",
+    "downloadResume": "Shiko CV-në",
     "socialTitle": "Ose më gjej në"
   },
   "NotFound": {
@@ -190,7 +361,8 @@
     "toggleLight": "Kalo në Modalitetin e Ndritshëm",
     "switchLocale": "Ndrysho Gjuhën",
     "navigate": "Navigo",
-    "select": "Zgjidh"
+    "select": "Zgjidh",
+    "secret": "Gjete një sekret…"
   },
   "Footer": {
     "tagline": "Ndërtoj produkte të personalizuara në kryqëzimin e inxhinierisë full-stack dhe të të dhënave.",
@@ -203,6 +375,37 @@
   },
   "ThemeToggle": {
     "label": "Ndrysho temën"
+  },
+  "Skins": {
+    "picker": "Zgjidh temën",
+    "default": {
+      "name": "Klasik",
+      "description": "Pamja e thjeshtë standarde"
+    },
+    "blood": {
+      "name": "Dexter",
+      "description": "Xhama mikroskopi me gjak dhe pika"
+    },
+    "mentalist": {
+      "name": "The Mentalist",
+      "description": "Një fytyrë e qeshur e kuqe dhe një filxhan çaj"
+    },
+    "chem": {
+      "name": "Breaking Bad",
+      "description": "Tabela periodike dhe laboratori i kimisë"
+    },
+    "portal": {
+      "name": "Rick and Morty",
+      "description": "Portale, hapësirë dhe një disk fluturues"
+    },
+    "sith": {
+      "name": "Star Wars",
+      "description": "Teh i kuq energjie dhe yje"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Rrjeta, qyteti dhe faqe komiku"
+    }
   },
   "TechStack": {
     "framerMotion": "Bibliotekë e fuqishme animacionesh për React.",
@@ -230,5 +433,105 @@
     "pytorch": "Framework për mësimin e thellë.",
     "scikitlearn": "Mësimi i makinerisë në Python.",
     "r": "Gjuhë për llogaritje statistikore dhe grafikë."
+  },
+  "Games": {
+    "found": "Gjete një sekret",
+    "close": "Mbyll",
+    "best": "Më i miri: {score}",
+    "playAgain": "Luaj përsëri",
+    "default": {
+      "title": "Këtu s'ka asgjë të fshehur…",
+      "text": "…por temat e tjera kanë. Zgjidh një, sekreti të pret atje."
+    },
+    "blood": {
+      "title": "Analiza e njollave të gjakut",
+      "intro": "Çdo njollë zgjatet në drejtimin ku fluturoi gjaku dhe bishti i saj tregon larg burimit. Gjej nga erdhi gjaku dhe kliko murin.",
+      "keyboard": "Tastiera: synoje me shigjetat, shëno me Enter.",
+      "round": "Raundi {n}/{total}",
+      "done": "Analiza përfundoi",
+      "total": "Gjithsej: {score}/{max}",
+      "error": "Gabimi: {cm} cm",
+      "points": "+{points} pikë",
+      "next": "Raundi tjetër",
+      "finish": "Shiko rezultatin",
+      "stats": "Gabimi mesatar {mean} cm · devijimi standard {sd} cm",
+      "wallLabel": "Një mur me njolla gjaku. Shëno nga erdhi gjaku."
+    },
+    "mentalist": {
+      "title": "Karta në mendjen tënde",
+      "pick": "Mendo një kartë dhe mos ma thuaj. Në cilën kolonë është?",
+      "again": "Mirë. Në cilën kolonë tani?",
+      "last": "Hera e fundit: cila kolonë?",
+      "thinking": "Po mendoj…",
+      "column": "Kolona {n}",
+      "columnLabel": "Karta ime është në kolonën {n}",
+      "reveal": "Karta jote është {card}.",
+      "how": "Si e bëre?",
+      "explain": "Çdo herë e vura kolonën që zgjodhe në mes dhe i shpërndava kartat përsëri. Pas tre raundesh karta jote bie gjithmonë në mes të 21 kartave, e 11-ta. Jo lexim mendjesh, thjesht matematikë."
+    },
+    "chem": {
+      "title": "Sinteza",
+      "intro": "Kap atomet e recetës me balonën tënde dhe plotëso molekulën. Një atom që nuk është në recetë, ose një më tepër, e ndot balonën; ke 3 jetë. Me çdo molekulë atomet bien më shpejt. Mos e humb Ld-në e artë!",
+      "controls": "Tërhiq balonën me mi ose me gisht; në tastierë ← → ose A / D.",
+      "start": "Fillo",
+      "target": "Objektivi #{n}",
+      "score": "Pikë: {score}",
+      "lives": "Të kanë mbetur {n} jetë",
+      "bonus": "Loadium! +{points}",
+      "complete": "{formula} ✓ +{points}",
+      "over": "Balona u ndot!",
+      "result": "{score} pikë · {n} molekula",
+      "canvasLabel": "Laboratori: pllaka elementesh që bien nga lart dhe balona poshtë",
+      "molecules": {
+        "water": "ujë",
+        "salt": "kripë guzhine",
+        "carbonDioxide": "dioksid karboni",
+        "ammonia": "amoniak",
+        "methane": "metan",
+        "limestone": "gur gëlqeror",
+        "bakingSoda": "sodë buke",
+        "sulfuricAcid": "acid sulfurik"
+      }
+    },
+    "portal": {
+      "title": "Gjuajtje me portal",
+      "intro": "Topi bie në portalin e gjelbër dhe del nga portali yt me të njëjtën shpejtësi. Vendose portalin e daljes në zonën me vija, tërhiq për të synuar dhe çoje topin te shenja.",
+      "keyboard": "Tastiera: lëviz me shigjetat, rrotullo me A/D, gjuaj me Hapësirë.",
+      "level": "Niveli {n}/{total}",
+      "done": "Të gjitha nivelet u kaluan",
+      "total": "Gjithsej: {score}/{max}",
+      "launch": "Gjuaj",
+      "success": "Goditje! +{points}",
+      "crash": "U përplas me një shkëmb.",
+      "fell": "Ra në boshllëk.",
+      "lost": "Topi humbi.",
+      "retry": "Provo përsëri",
+      "next": "Niveli tjetër",
+      "finish": "Shiko rezultatin",
+      "canvasLabel": "Fusha e lojës me portale: portali i gjelbër i hyrjes, zona me vija dhe shenja."
+    },
+    "sith": {
+      "title": "Roja e kristalit",
+      "intro": "Mbroje kristalin në mes nga lazerët që vijnë nga çdo anë. Rrotullo tehun: lazeri që e godet kthehet mbrapsht. Sa më shumë radhazi, aq më shumë rritet shumëzuesi; pas tre goditjesh kristali çahet.",
+      "controls": "Rrotulloje tehun me mi ose me gisht; në tastierë ← → ose A / D.",
+      "start": "Fillo",
+      "score": "Pikë: {score}",
+      "combo": "×{n}",
+      "lives": "Të kanë mbetur {n} jetë",
+      "over": "Kristali u ça!",
+      "result": "{score} pikë · {n} të kthyera",
+      "canvasLabel": "Një kristal në mes, një teh rreth tij dhe lazerë që vijnë"
+    },
+    "spider": {
+      "title": "Lëkundja në rrjetë",
+      "intro": "Lëkunde merimangën e vogël mbi qytet nga një grep te tjetri. Mbaje të shtypur për të hedhur rrjetën te grepi përpara dhe për t'u lëkundur; sa më gjatë ta mbash, aq më shumë shkurtohet filli dhe aq më shpejt shkon. Lëshoje për të fluturuar. Sa larg mund të shkosh pa rënë në rrugë?",
+      "controls": "Mbaje të shtypur miun ose gishtin; në tastierë Hapësirë ose ↑.",
+      "start": "Fillo",
+      "hint": "Mbaje të shtypur",
+      "distance": "{m} m",
+      "over": "Re në rrugë!",
+      "result": "{m} metra · {n} lëkundje",
+      "canvasLabel": "Grepa mbi qytet dhe një merimangë e vogël e varur në rrjetën e saj"
+    }
   }
 }

@@ -106,22 +106,22 @@ export default function TechStack() {
   const tAbout = useTranslations("AboutMe");
 
   return (
-    <div className="mb-16">
-      <motion.h3
+    <section className="card p-7 md:p-8">
+      <motion.h2
         initial={{ opacity: 0, y: -6 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.05, duration: 0.45 }}
         viewport={{ once: true }}
-        className="display text-2xl md:text-3xl mb-2 text-center text-balance"
+        className="display text-xl md:text-2xl mb-1.5 text-balance"
       >
         {tAbout("techStackTitle")}
-      </motion.h3>
+      </motion.h2>
       <motion.p
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ delay: 0.1, duration: 0.45 }}
         viewport={{ once: true }}
-        className="text-center text-[color:var(--muted-foreground)] text-sm md:text-base mb-10 text-pretty max-w-xl mx-auto"
+        className="text-[color:var(--muted-foreground)] text-sm md:text-base mb-8 text-pretty max-w-2xl"
       >
         {tAbout("techStackDescription")}
       </motion.p>
@@ -167,6 +167,6 @@ export default function TechStack() {
           </motion.div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

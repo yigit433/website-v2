@@ -1,12 +1,12 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import AboutHeader from "@/components/AboutMe/AboutHeader";
-import NameBadge from "@/components/AboutMe/NameBadge";
-import ContactCard from "@/components/AboutMe/ContactCard";
+import ProfileHeader from "@/components/AboutMe/ProfileHeader";
+import CurrentRoles from "@/components/AboutMe/CurrentRoles";
+import ResumeCard from "@/components/AboutMe/ResumeCard";
 import BioAndSocial from "@/components/AboutMe/BioAndSocial";
 import DetailList from "@/components/AboutMe/DetailList";
 import TechStack from "@/components/AboutMe/TechStack";
-import ResumeLink from "@/components/Contact/ResumeLink";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -39,20 +39,24 @@ export default async function AboutMe({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const tContact = await getTranslations({ locale, namespace: "Contact" });
-
   return (
-    <section className="py-16 px-4 max-w-6xl mx-auto">
-      <AboutHeader />
-      <NameBadge />
-      <ContactCard />
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
-        <BioAndSocial />
-        <DetailList />
+    <section className="py-12 md:py-16 px-6 max-w-6xl mx-auto flex flex-col gap-6">
+      <ProfileHeader />
+
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        <div className="lg:col-span-2 flex flex-col gap-6">
+          <div className="card p-7 md:p-8">
+            <AboutHeader />
+            <BioAndSocial />
+          </div>
+          <CurrentRoles />
+        </div>
+        <div className="lg:sticky lg:top-28 flex flex-col gap-6">
+          <DetailList />
+          <ResumeCard />
+        </div>
       </div>
-      <div className="flex justify-center mb-16">
-        <ResumeLink label={tContact("downloadResume")} variant="ghost" />
-      </div>
+
       <TechStack />
     </section>
   );
