@@ -14,6 +14,7 @@ import SmileyMark from "@/components/Theme/SmileyMark";
 import PortalMark from "@/components/Theme/PortalMark";
 import SecretMark from "@/components/Games/SecretMark";
 import SaberMark from "@/components/Theme/SaberMark";
+import SpiderMark from "@/components/Theme/SpiderMark";
 import { FlaskConical } from "lucide-react";
 
 const Navbar = () => {
@@ -75,6 +76,9 @@ const Navbar = () => {
             </SecretMark>
             <SecretMark className="skin-sith">
               <SaberMark className="w-[18px] h-[18px]" />
+            </SecretMark>
+            <SecretMark className="skin-spider">
+              <SpiderMark className="w-5 h-5" />
             </SecretMark>
             {Config.siteName}
           </h1>

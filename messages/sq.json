@@ -401,6 +401,10 @@
     "sith": {
       "name": "Star Wars",
       "description": "Teh i kuq energjie dhe yje"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Rrjeta, qyteti dhe faqe komiku"
     }
   },
   "TechStack": {
@@ -517,6 +521,17 @@
       "over": "Kristali u ça!",
       "result": "{score} pikë · {n} të kthyera",
       "canvasLabel": "Një kristal në mes, një teh rreth tij dhe lazerë që vijnë"
+    },
+    "spider": {
+      "title": "Lëkundja në rrjetë",
+      "intro": "Lëkunde merimangën e vogël mbi qytet nga një grep te tjetri. Mbaje të shtypur për të hedhur rrjetën te grepi përpara dhe për t'u lëkundur; sa më gjatë ta mbash, aq më shumë shkurtohet filli dhe aq më shpejt shkon. Lëshoje për të fluturuar. Sa larg mund të shkosh pa rënë në rrugë?",
+      "controls": "Mbaje të shtypur miun ose gishtin; në tastierë Hapësirë ose ↑.",
+      "start": "Fillo",
+      "hint": "Mbaje të shtypur",
+      "distance": "{m} m",
+      "over": "Re në rrugë!",
+      "result": "{m} metra · {n} lëkundje",
+      "canvasLabel": "Grepa mbi qytet dhe një merimangë e vogël e varur në rrjetën e saj"
     }
   }
 }

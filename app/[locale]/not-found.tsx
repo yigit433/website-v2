@@ -10,6 +10,8 @@ import PaintedSmiley from "@/components/Theme/PaintedSmiley";
 import ElementTile from "@/components/Theme/ElementTile";
 import Portal from "@/components/Theme/Portal";
 import Saber from "@/components/Theme/Saber";
+import SpiderWeb from "@/components/Theme/SpiderWeb";
+import HangingSpider from "@/components/Theme/HangingSpider";
 
 export default function NotFoundPage() {
   const t = useTranslations("NotFound");
@@ -38,6 +40,12 @@ export default function NotFoundPage() {
       <div className="skin-sith flex flex-col items-center gap-4">
         <Saber flicker className="h-4 w-60 md:w-72 -rotate-6" />
         <span aria-hidden="true" className="sith-tag">TK-404</span>
+      </div>
+      {/* Spider-Man: a torn web, its spider dangling from what's left. */}
+      <div className="skin-spider relative w-44 md:w-52">
+        <SpiderWeb torn seed={404} spokes={12} rings={6} strokeWidth={1.2} className="spider-web w-full opacity-80" />
+        <HangingSpider length={52} className="absolute left-1/2 top-1/2 -translate-x-1/2" />
+        <span aria-hidden="true" className="comic-tag absolute -bottom-1 -right-8 rotate-6">#404</span>
       </div>
       <motion.p
         initial={{ opacity: 0, y: 12 }}

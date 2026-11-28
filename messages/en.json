@@ -401,6 +401,10 @@
     "sith": {
       "name": "Star Wars",
       "description": "A red energy blade and the stars"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Webs, the city and comic panels"
     }
   },
   "TechStack": {
@@ -517,6 +521,17 @@
       "over": "The crystal cracked!",
       "result": "{score} points · {n} deflected",
       "canvasLabel": "A crystal in the middle, a blade around it and lasers coming in"
+    },
+    "spider": {
+      "title": "Web Swing",
+      "intro": "Swing the little spider across the city from hook to hook. Hold to shoot a web at the hook ahead and swing; the longer you hold, the more the strand reels in and the faster you go. Let go to fly. How far can you get before you hit the street?",
+      "controls": "Hold the mouse button or your finger down; on a keyboard, Space or ↑.",
+      "start": "Start",
+      "hint": "Hold",
+      "distance": "{m} m",
+      "over": "You hit the street!",
+      "result": "{m} metres · {n} swings",
+      "canvasLabel": "Hooks above the city and a little spider hanging from its web"
     }
   }
 }

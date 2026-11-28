@@ -16,6 +16,7 @@ import MentalistBackdrop from "@/components/Theme/MentalistBackdrop";
 import ChemBackdrop from "@/components/Theme/ChemBackdrop";
 import PortalBackdrop from "@/components/Theme/PortalBackdrop";
 import SithBackdrop from "@/components/Theme/SithBackdrop";
+import SpiderBackdrop from "@/components/Theme/SpiderBackdrop";
 import { SkinProvider, skinInitScript } from "@/components/Theme/SkinProvider";
 
 const geistSans = Geist({
@@ -75,6 +76,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <ChemBackdrop />
         <PortalBackdrop />
         <SithBackdrop />
+        <SpiderBackdrop />
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
             <SkinProvider>

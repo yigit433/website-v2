@@ -12,6 +12,8 @@ import Flask from "@/components/Theme/Flask";
 import HazardStripe from "@/components/Theme/HazardStripe";
 import Saucer from "@/components/Theme/Saucer";
 import { SaberHilt } from "@/components/Theme/Saber";
+import SpiderWeb from "@/components/Theme/SpiderWeb";
+import HangingSpider from "@/components/Theme/HangingSpider";
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -47,6 +49,19 @@ export default function Footer() {
       <HazardStripe className="skin-chem absolute inset-x-0 top-0 h-2 rounded-none" />
       <div aria-hidden="true" className="skin-portal portal-beam absolute inset-x-0 top-0 h-[2px]" />
       <div aria-hidden="true" className="skin-sith saber-line absolute inset-x-0 top-0 h-[2px]" />
+      {/* Spider-Man: a web in the top corner, a spider hanging off the edge */}
+      <SpiderWeb
+        seed={62}
+        from={90}
+        to={180}
+        spokes={6}
+        rings={6}
+        cx={200}
+        cy={0}
+        r={198}
+        className="skin-spider spider-web pointer-events-none absolute right-0 top-0 w-44 md:w-56 opacity-30"
+      />
+      <HangingSpider length={44} className="skin-spider pointer-events-none absolute right-[5%] top-0 hidden lg:block" />
       <div className="footer-body max-w-5xl mx-auto px-6 pt-14 pb-10 grid grid-cols-2 md:grid-cols-12 gap-x-6 gap-y-10">
         {/* Brand + tagline */}
         <div className="col-span-2 md:col-span-6 flex flex-col gap-5">

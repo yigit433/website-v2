@@ -401,6 +401,10 @@
     "sith": {
       "name": "Star Wars",
       "description": "Rote Energieklinge und Sterne"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Netze, die Stadt und Comic-Panels"
     }
   },
   "TechStack": {
@@ -517,6 +521,17 @@
       "over": "Der Kristall ist zersprungen!",
       "result": "{score} Punkte · {n} abgewehrt",
       "canvasLabel": "Ein Kristall in der Mitte, eine Klinge darum und anfliegende Laser"
+    },
+    "spider": {
+      "title": "Netzschwung",
+      "intro": "Schwing die kleine Spinne von Haken zu Haken über die Stadt. Halte gedrückt, um ein Netz zum nächsten Haken zu schießen und zu schwingen; je länger du hältst, desto kürzer wird der Faden und desto schneller wirst du. Lass los, um zu fliegen. Wie weit kommst du, bevor du auf der Straße landest?",
+      "controls": "Maustaste oder Finger gedrückt halten; auf der Tastatur Leertaste oder ↑.",
+      "start": "Los",
+      "hint": "Gedrückt halten",
+      "distance": "{m} m",
+      "over": "Auf der Straße gelandet!",
+      "result": "{m} Meter · {n} Schwünge",
+      "canvasLabel": "Haken über der Stadt und eine kleine Spinne an ihrem Netz"
     }
   }
 }

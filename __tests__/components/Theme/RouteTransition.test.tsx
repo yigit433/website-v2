@@ -69,6 +69,7 @@ describe("RouteTransition", () => {
     ["chem", ".rt-tile-hot"],
     ["portal", ".rt-portal"],
     ["sith", ".rt-door-top"],
+    ["spider", ".rt-panel"],
   ])("plays the %s skin's own effect", (skin, selector) => {
     renderOverlay(skin);
     act(() => requestRouteTransition(() => {}));

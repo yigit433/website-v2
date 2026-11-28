@@ -79,6 +79,9 @@ export default function FeaturedProjects() {
                 <span aria-hidden="true" className="skin-sith sith-tag absolute right-3 top-3 z-10">
                   TK-{String(i + 1).padStart(2, "0")}
                 </span>
+                <span aria-hidden="true" className="skin-spider comic-tag absolute right-3 top-3 z-10">
+                  #{String(i + 1).padStart(2, "0")}
+                </span>
                 <span aria-hidden="true" className="skin-portal dimension-tag hand absolute right-3 top-3 z-10 rotate-2">
                   C-{String(i + 1).padStart(2, "0")}
                 </span>

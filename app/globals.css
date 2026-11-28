@@ -490,6 +490,83 @@
   --btn-primary-hover-bg: #d81f2a;
 }
 
+/* ── Skin: "Spider-Man" ───────────────────────────────────────────────────
+   Comic-book red and blue: newsprint by day, the city at night. */
+:root[data-skin="spider"] {
+  --background: #f5f2ea;
+  --background-elevated: #fffdf8;
+  --foreground: #14161f;
+  --muted-foreground: #5a5f6e;
+
+  --spider-red: #d7232f;
+  --spider-blue: #1f4aa8;
+  --web: #2a3042;
+  --comic-ink: #0b0d14;
+
+  --color-icewhite: #fffdf8;
+  --color-babyblue: #b9c9ee;
+  --color-nightblue-light: #1f4aa8;
+  --color-nightblue-dark: #0e1a3a;
+  --color-grey: #a7abb7;
+
+  --accent: #c8102e;
+  --accent-soft: rgba(200, 16, 46, 0.08);
+  --accent-ring: rgba(200, 16, 46, 0.35);
+
+  --card-bg: rgba(255, 253, 248, 0.82);
+  --card-border: rgba(20, 22, 31, 0.1);
+
+  --shadow-tint: 20 24 40;
+  --shadow-sm: 0 1px 2px rgba(var(--shadow-tint) / 0.08);
+  --shadow-md: 0 4px 14px rgba(var(--shadow-tint) / 0.1),
+    0 1px 2px rgba(var(--shadow-tint) / 0.06);
+  --shadow-lg: 0 18px 40px rgba(var(--shadow-tint) / 0.15),
+    0 4px 12px rgba(var(--shadow-tint) / 0.08);
+
+  --btn-bg: #fffdf8;
+  --btn-text: #14161f;
+  --btn-hover-bg: #1f4aa8;
+  --btn-hover-text: #fffdf8;
+  --btn-primary-hover-bg: #c8102e;
+}
+
+:root.dark[data-skin="spider"] {
+  --background: #070b19;
+  --background-elevated: #0d1328;
+  --foreground: #e9edf7;
+  --muted-foreground: #97a0b8;
+
+  --spider-red: #ff3b47;
+  --spider-blue: #4f7dff;
+  --web: #dfe6f5;
+
+  --color-icewhite: #f4f6fc;
+  --color-babyblue: #9db7ff;
+  --color-nightblue-light: #2a56c4;
+  --color-nightblue-dark: #0b1430;
+  --color-grey: #5c6479;
+
+  --accent: #ff4655;
+  --accent-soft: rgba(255, 70, 85, 0.12);
+  --accent-ring: rgba(255, 70, 85, 0.42);
+
+  --card-bg: rgba(16, 22, 44, 0.68);
+  --card-border: rgba(233, 237, 247, 0.08);
+
+  --shadow-tint: 0 0 0;
+  --shadow-sm: 0 1px 2px rgba(0 0 0 / 0.4);
+  --shadow-md: 0 6px 18px rgba(0 0 0 / 0.45),
+    0 1px 2px rgba(0 0 0 / 0.3);
+  --shadow-lg: 0 24px 60px rgba(0 0 0 / 0.6),
+    0 6px 18px rgba(0 0 0 / 0.4);
+
+  --btn-bg: #111830;
+  --btn-text: #e9edf7;
+  --btn-hover-bg: #2a56c4;
+  --btn-hover-text: #f4f6fc;
+  --btn-primary-hover-bg: #e8323f;
+}
+
 /* ───────────────────────────────────────────────
    Base
    ─────────────────────────────────────────────── */
@@ -594,6 +671,20 @@ body::before {
     radial-gradient(1100px 600px at 88% -12%, rgba(255, 42, 42, 0.16), transparent 60%),
     radial-gradient(900px 520px at -10% 108%, rgba(120, 10, 20, 0.16), transparent 58%),
     radial-gradient(1600px 900px at 50% 50%, transparent 55%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+/* Spider-Man: red up top, blue city glow below */
+:root[data-skin="spider"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(215, 35, 47, 0.12), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(31, 74, 168, 0.12), transparent 58%);
+}
+
+:root.dark[data-skin="spider"] body::before {
+  background:
+    radial-gradient(1100px 600px at 88% -12%, rgba(255, 59, 71, 0.13), transparent 60%),
+    radial-gradient(900px 520px at -10% 108%, rgba(79, 125, 255, 0.18), transparent 58%),
+    radial-gradient(1600px 900px at 50% 50%, transparent 58%, rgba(0, 0, 0, 0.5) 100%);
 }
 
 /* Fixed grain overlay — breaks digital flatness */
@@ -747,6 +838,14 @@ body::before {
   background-image: linear-gradient(100deg, #ff4b4b 0%, #ffd2d2 50%, #ff4b4b 100%);
 }
 
+:root[data-skin="spider"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #c8102e 0%, #1f4aa8 50%, #c8102e 100%);
+}
+
+:root.dark[data-skin="spider"] .text-accent-gradient {
+  background-image: linear-gradient(100deg, #ff4655 0%, #8fadff 50%, #ff4655 100%);
+}
+
 /* ───────────────────────────────────────────────
    Surfaces
    ─────────────────────────────────────────────── */
@@ -860,11 +959,13 @@ body::before {
 :root:not([data-skin="chem"]) .skin-chem,
 :root:not([data-skin="portal"]) .skin-portal,
 :root:not([data-skin="sith"]) .skin-sith,
+:root:not([data-skin="spider"]) .skin-spider,
 :root[data-skin="blood"] .skin-default,
 :root[data-skin="mentalist"] .skin-default,
 :root[data-skin="chem"] .skin-default,
 :root[data-skin="portal"] .skin-default,
 :root[data-skin="sith"] .skin-default,
+:root[data-skin="spider"] .skin-default,
 :root[data-skin="blood"] .skin-not-blood,
 :root[data-skin="chem"] .skin-not-chem {
   display: none !important;
@@ -917,6 +1018,16 @@ body::before {
 
 :root[data-skin="sith"] {
   scrollbar-color: var(--saber) transparent;
+  scrollbar-width: thin;
+}
+
+:root[data-skin="spider"] ::selection {
+  background: var(--spider-red);
+  color: #fffdf8;
+}
+
+:root[data-skin="spider"] {
+  scrollbar-color: var(--spider-red) transparent;
   scrollbar-width: thin;
 }
 
@@ -1123,6 +1234,11 @@ body::before {
 
 :root[data-skin="sith"] .footer-wordmark {
   color: var(--saber);
+  opacity: 0.12;
+}
+
+:root[data-skin="spider"] .footer-wordmark {
+  color: var(--spider-red);
   opacity: 0.12;
 }
 
@@ -1564,6 +1680,138 @@ body::before {
   }
   100% {
     transform: scaleX(1.08);
+    opacity: 0;
+  }
+}
+
+/* ── Spider-Man art ───────────────────────────────────────────────────── */
+
+/* Spider webs (backdrop, hero, click marks) are drawn in the web colour. */
+.spider-web {
+  color: var(--web);
+}
+
+/* A strand of silk under headings: it shoots out from the left when it
+   appears (scaleX, on the compositor). */
+.web-strand {
+  transform-origin: left center;
+  animation: web-shoot 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+@keyframes web-shoot {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* A spider letting itself down on a thread, gently bobbing. The thread runs
+   up past the top of its box so the bob never shows its end. */
+.spider-dangle {
+  animation: spider-dangle 3.8s ease-in-out infinite alternate;
+}
+
+@keyframes spider-dangle {
+  from {
+    transform: translateY(-6px);
+  }
+  to {
+    transform: translateY(6px);
+  }
+}
+
+/* Backdrop: halftone dots in the top corner, a web, the skyline below */
+.halftone-corner {
+  background-image: radial-gradient(var(--spider-red) 1.3px, transparent 1.7px);
+  background-size: 11px 11px;
+  -webkit-mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%);
+  mask-image: radial-gradient(circle at 100% 0, #000 0, transparent 70%);
+  opacity: 0.14;
+}
+
+.dark .halftone-corner {
+  opacity: 0.16;
+}
+
+.backdrop-web {
+  opacity: 0.12;
+}
+
+.dark .backdrop-web {
+  opacity: 0.1;
+}
+
+.skyline {
+  color: var(--foreground);
+  opacity: 0.06;
+}
+
+.skyline-windows {
+  display: none;
+}
+
+.dark .skyline {
+  color: #121b40;
+  opacity: 0.75;
+}
+
+.dark .skyline-windows {
+  display: inline;
+  fill: #ffd66b;
+  opacity: 0.4;
+}
+
+/* Comic issue number stuck on project images */
+.comic-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  background: var(--spider-red);
+  color: #fffdf8;
+  border: 2px solid var(--comic-ink, #0b0d14);
+  border-radius: 3px;
+  box-shadow: 3px 3px 0 #0b0d14;
+  font-size: 0.8rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  transform: skewX(-8deg);
+}
+
+/* Comic sound-effect burst */
+.comic-burst {
+  filter: drop-shadow(3px 3px 0 #0b0d14);
+}
+
+/* The portrait in front of a web; give it room on stacked layouts */
+@media (max-width: 939px) {
+  :root[data-skin="spider"] .hero-photo {
+    margin-block: 1.5rem;
+  }
+}
+
+/* Click web: a little web splats open where you click, then fades */
+.click-web {
+  position: fixed;
+  z-index: 90;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: web-pop 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes web-pop {
+  0% {
+    transform: translate(-50%, -50%) scale(0) rotate(var(--rot));
+    opacity: 1;
+  }
+  30% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot));
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot));
     opacity: 0;
   }
 }
@@ -2099,6 +2347,106 @@ body::before {
 
 .route-transition[data-phase="reveal"] .rt-seam {
   animation: rt-fade-out 0.18s ease-in both;
+}
+
+/* Spider-Man: three comic panels slam in from alternate sides, gutters and
+   all, and a "THWIP!" burst pops up; on reveal they slide on out. Each panel
+   is one viewport-sized layer that only translates. */
+.rt-spider {
+  --rt-paper: #fffdf6;
+  --rt-ink: #0b0d14;
+  position: absolute;
+  inset: 0;
+}
+
+.dark .rt-spider {
+  --rt-paper: #111a3a;
+}
+
+.rt-panel {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+  animation: rt-panel-from-left 0.42s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+
+.rt-panel svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rt-panel-1 {
+  animation-name: rt-panel-from-right;
+  animation-delay: 0.07s;
+}
+
+.rt-panel-2 {
+  animation-delay: 0.14s;
+}
+
+/* New names for the way out, so the animations restart (see .rt-door). */
+.route-transition[data-phase="reveal"] .rt-panel {
+  animation: rt-panel-to-right 0.4s cubic-bezier(0.7, 0, 0.25, 1) 0.1s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-panel-1 {
+  animation-name: rt-panel-to-left;
+  animation-delay: 0.17s;
+}
+
+.route-transition[data-phase="reveal"] .rt-panel-2 {
+  animation-delay: 0.24s;
+}
+
+@keyframes rt-panel-from-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes rt-panel-from-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes rt-panel-to-right {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes rt-panel-to-left {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.rt-burst {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: min(62vmin, 340px);
+  translate: -50% -50%;
+  animation: rt-burst-in 0.32s cubic-bezier(0.3, 1.5, 0.5, 1) 0.3s both;
+}
+
+.route-transition[data-phase="reveal"] .rt-burst {
+  animation: rt-burst-out 0.16s ease-in both;
+}
+
+@keyframes rt-burst-in {
+  from {
+    transform: scale(0) rotate(-14deg);
+  }
+}
+
+@keyframes rt-burst-out {
+  to {
+    transform: scale(0.4) rotate(8deg);
+    opacity: 0;
+  }
 }
 /* ───────────────────────────────────────────────
    View Transitions API (progressive enhancement)

@@ -8,6 +8,7 @@ import SmileyMark from "@/components/Theme/SmileyMark";
 import HexMark from "@/components/Theme/HexMark";
 import PortalMark from "@/components/Theme/PortalMark";
 import KyberMark from "@/components/Theme/KyberMark";
+import WebMark from "@/components/Theme/WebMark";
 import SectionUnderline from "@/components/Theme/SectionUnderline";
 
 export default function EducationTimeline({ className = "" }: { className?: string }) {
@@ -82,6 +83,10 @@ export default function EducationTimeline({ className = "" }: { className?: stri
               <KyberMark
                 muted={!isCurrent}
                 className="skin-sith absolute left-[-37px] top-[9px] w-[18px] h-[18px] bg-[color:var(--background)]"
+              />
+              <WebMark
+                muted={!isCurrent}
+                className="skin-spider absolute left-[-37px] top-[9px] w-[18px] h-[18px] rounded-full bg-[color:var(--background)]"
               />
 
               <div className="card card-hover p-6 md:p-7">

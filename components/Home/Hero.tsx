@@ -18,6 +18,10 @@ import Portal from "@/components/Theme/Portal";
 import PortalWave from "@/components/Theme/PortalWave";
 import Saucer from "@/components/Theme/Saucer";
 import Saber from "@/components/Theme/Saber";
+import SpiderWeb from "@/components/Theme/SpiderWeb";
+import WebStrand from "@/components/Theme/WebStrand";
+import HangingSpider from "@/components/Theme/HangingSpider";
+import ComicBurst from "@/components/Theme/ComicBurst";
 
 export default function Hero() {
     const tHome = useTranslations("Home");
@@ -61,6 +65,7 @@ export default function Hero() {
                     <HazardStripe className="skin-chem mt-4 h-2.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                     <PortalWave className="skin-portal mt-3 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                     <Saber className="skin-sith mt-4 h-3.5 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
+                    <WebStrand className="skin-spider mt-3 h-4 w-2/3 max-w-sm mx-auto min-[940px]:mx-0" />
                 </div>
 
                 <p className="text-base sm:text-lg md:text-xl leading-relaxed text-[color:var(--muted-foreground)] text-pretty max-w-xl min-[940px]:max-w-none">
@@ -80,11 +85,15 @@ export default function Hero() {
             </div>
             {/* Portrait, dressed per skin: evidence slides (Dexter), a painted
                 smiley on the wall and a cup of tea (The Mentalist), periodic tiles
-                (Breaking Bad), stepping out of a portal (Rick and Morty) or in
-                front of an ignited blade (Star Wars). */}
+                (Breaking Bad), stepping out of a portal (Rick and Morty), in
+                front of an ignited blade (Star Wars) or of a web, a spider
+                letting itself down beside it (Spider-Man). */}
             <div className="hero-photo relative isolate">
                 <div className="skin-sith pointer-events-none absolute left-1/2 top-1/2 -z-10 w-[380px] sm:w-[440px] md:w-[520px] -translate-x-1/2 -translate-y-1/2 -rotate-[32deg]">
                     <Saber className="h-5 w-full" />
+                </div>
+                <div className="skin-spider spider-web pointer-events-none absolute left-1/2 top-1/2 -z-10 w-[380px] sm:w-[460px] md:w-[540px] -translate-x-1/2 -translate-y-1/2 opacity-45">
+                    <SpiderWeb seed={433} spokes={16} rings={9} strokeWidth={1.1} className="w-full" />
                 </div>
                 <div className="skin-mentalist pointer-events-none absolute -top-16 -right-24 -z-10 w-60 md:w-72 rotate-[8deg] opacity-90">
                     <PaintedSmiley seed={9} className="w-full" />
@@ -126,6 +135,12 @@ export default function Hero() {
                 </span>
                 <span aria-hidden="true" className="skin-sith sith-tag pointer-events-none absolute -bottom-4 -left-6 -rotate-3">
                     TK-433
+                </span>
+                {/* On wider screens the backdrop's own spider hangs nearby instead. */}
+                <HangingSpider length={90} className="skin-spider pointer-events-none absolute -top-24 right-6 md:hidden" />
+                <ComicBurst text="THWIP!" className="skin-spider pointer-events-none absolute -top-6 -left-14 w-32 md:w-36 -rotate-12 max-[940px]:hidden" />
+                <span aria-hidden="true" className="skin-spider comic-tag pointer-events-none absolute -bottom-4 -left-6 -rotate-3">
+                    #433
                 </span>
             </div>
         </motion.section>

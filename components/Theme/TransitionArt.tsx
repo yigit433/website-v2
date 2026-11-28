@@ -3,6 +3,7 @@ import type { CSSProperties } from "react";
 import Config from "@/yigit433.config";
 import type { Skin } from "./SkinProvider";
 import Portal from "./Portal";
+import ComicBurst from "./ComicBurst";
 import { dripPath, seeded } from "./random";
 
 /** Viewport size, where the transition started and a seed for its shapes. */
@@ -168,6 +169,51 @@ function SithArt() {
   );
 }
 
+const COMIC_INK = "#0b0d14";
+
+/**
+ * Spider-Man: three comic panels slam in from alternate sides, cut on a
+ * slant, halftone-dotted, and a "THWIP!" burst pops up over them. The panels
+ * share their edges, so no page shows between them; the gutters are drawn
+ * on as a white band in an ink outline.
+ */
+function SpiderArt({ vw, vh }: ArtProps) {
+  const cut1 = vh * 0.36;
+  const cut2 = vh * 0.67;
+  const slant = vh * 0.07;
+  const panels = [
+    { points: [0, 0, vw, 0, vw, cut1 - slant, 0, cut1 + slant], fill: "var(--spider-red, #d7232f)", dots: "rgba(0,0,0,0.16)" },
+    { points: [0, cut1 + slant, vw, cut1 - slant, vw, cut2 + slant, 0, cut2 - slant], fill: "var(--rt-paper)", dots: "rgba(31,74,168,0.22)" },
+    { points: [0, cut2 - slant, vw, cut2 + slant, vw, vh, 0, vh], fill: "var(--spider-blue, #1f4aa8)", dots: "rgba(0,0,0,0.2)" },
+  ];
+
+  return (
+    <div className="rt-spider">
+      {panels.map((p, i) => {
+        const points = p.points.join(" ");
+        return (
+          <div key={i} className={`rt-panel rt-panel-${i}`}>
+            <svg viewBox={`0 0 ${vw} ${vh}`} preserveAspectRatio="none">
+              <defs>
+                <pattern id={`rt-dots-${i}`} width="12" height="12" patternUnits="userSpaceOnUse">
+                  <circle cx="6" cy="6" r="2.4" fill={p.dots} />
+                </pattern>
+              </defs>
+              <polygon points={points} fill={p.fill} />
+              <polygon points={points} fill={`url(#rt-dots-${i})`} />
+              <polygon points={points} fill="none" stroke={COMIC_INK} strokeWidth="16" strokeLinejoin="round" />
+              <polygon points={points} fill="none" stroke="var(--rt-paper)" strokeWidth="8" strokeLinejoin="round" />
+            </svg>
+          </div>
+        );
+      })}
+      <div className="rt-burst">
+        <ComicBurst text="THWIP!" seed={9} className="w-full" />
+      </div>
+    </div>
+  );
+}
+
 export default function TransitionArt({ skin, ...props }: ArtProps & { skin: Skin }) {
   switch (skin) {
     case "blood":
@@ -180,6 +226,8 @@ export default function TransitionArt({ skin, ...props }: ArtProps & { skin: Ski
       return <PortalArt {...props} />;
     case "sith":
       return <SithArt />;
+    case "spider":
+      return <SpiderArt {...props} />;
     default:
       return <ClassicArt />;
   }

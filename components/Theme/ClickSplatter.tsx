@@ -6,6 +6,7 @@ import { seeded, splatterShapes } from "./random";
 import PaintedSmiley from "./PaintedSmiley";
 import BubbleBurst from "./BubbleBurst";
 import Portal from "./Portal";
+import SpiderWeb from "./SpiderWeb";
 
 type Mark = {
   id: number;
@@ -13,7 +14,7 @@ type Mark = {
   y: number;
   seed: number;
   rot: number;
-  kind: "splatter" | "smiley" | "bubbles" | "portal" | "slash";
+  kind: "splatter" | "smiley" | "bubbles" | "portal" | "slash" | "web";
 };
 
 const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
@@ -22,6 +23,7 @@ const KIND_BY_SKIN: Record<string, Mark["kind"]> = {
   chem: "bubbles",
   portal: "portal",
   sith: "slash",
+  spider: "web",
 };
 
 const LIFETIME_MS = 1100;
@@ -31,7 +33,8 @@ const MAX_MARKS = 6;
  * Leaves a short-lived mark wherever the visitor clicks, depending on the
  * active skin: a blood splatter (Dexter), a painted smiley (The Mentalist) or
  * a puff of bubbles drifting upwards (Breaking Bad), a tiny portal that
- * opens and snaps shut (Rick and Morty) or a blade slash (Star Wars).
+ * opens and snaps shut (Rick and Morty), a blade slash (Star Wars) or a
+ * little web splatting open (Spider-Man).
  * Nothing happens on the Classic skin or for users who prefer reduced motion.
  */
 export default function ClickSplatter() {
@@ -77,6 +80,14 @@ export default function ClickSplatter() {
 
         if (m.kind === "slash") {
           return <div key={m.id} aria-hidden="true" className="click-slash" style={style} />;
+        }
+
+        if (m.kind === "web") {
+          return (
+            <div key={m.id} aria-hidden="true" className="click-web spider-web w-14" style={style}>
+              <SpiderWeb seed={m.seed} spokes={8} rings={4} strokeWidth={1.5} className="w-full" />
+            </div>
+          );
         }
 
         if (m.kind === "portal") {

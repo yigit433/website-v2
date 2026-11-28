@@ -401,6 +401,10 @@
     "sith": {
       "name": "Star Wars",
       "description": "Kırmızı ışın kılıcı ve yıldızlar"
+    },
+    "spider": {
+      "name": "Spider-Man",
+      "description": "Ağlar, şehir ve çizgi roman"
     }
   },
   "TechStack": {
@@ -517,6 +521,17 @@
       "over": "Kristal çatladı!",
       "result": "{score} puan · {n} yansıtma",
       "canvasLabel": "Ortada bir kristal, çevresinde kılıç ve dışarıdan gelen lazerler"
+    },
+    "spider": {
+      "title": "Ağ Salıncağı",
+      "intro": "Küçük örümceği şehrin üstünde kancadan kancaya salla. Basılı tutunca öndeki kancaya ağ atar ve salınırsın; tuttukça ip kısalır, hızlanırsın. Bırakınca uçarsın. Sokağa düşmeden ne kadar uzağa gidebilirsin?",
+      "controls": "Fareyle ya da parmağınla basılı tut; klavyede Boşluk ya da ↑.",
+      "start": "Başla",
+      "hint": "Basılı tut",
+      "distance": "{m} m",
+      "over": "Sokağa düştün!",
+      "result": "{m} metre · {n} salınım",
+      "canvasLabel": "Şehrin üstünde kancalar ve ağına asılı küçük bir örümcek"
     }
   }
 }
