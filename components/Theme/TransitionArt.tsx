@@ -118,19 +118,38 @@ function ChemArt({ vw, vh }: ArtProps) {
 }
 
 /**
- * Rick and Morty: a portal snaps open where you clicked and its green light
- * floods the screen (the flood is centred on the click via --rt-x/--rt-y).
- * The portal keeps a fixed, modest size: scaling it up to cover the screen
- * made a layer of several thousand pixels that stuttered even on fast GPUs.
+ * Rick and Morty: a portal snaps open where you clicked, then grows and drifts
+ * to the middle of the screen until it fills it, its green light flooding in
+ * behind.
+ *
+ * Sized for Gecko (Firefox, Zen): it runs a transform animation off the main
+ * thread only while the element's on-screen bounding box stays under
+ * (1.125 × the viewport's longer side)² in area, and below 4096 device pixels
+ * a side. Past that every frame waits on the main thread and the transition
+ * stutters. The box of a spinning square is up to √2 wider than the square,
+ * so the portal grows (by transform, never by layout) to the limit / √2. It
+ * is drawn without its halo, so that whole box is portal.
  */
-function PortalArt({ x, y, seed }: ArtProps) {
+function PortalArt({ vw, vh, x, y, seed }: ArtProps) {
+  const size = Math.min(0.9 * Math.min(vw, vh), 760);
+  const dpr = typeof window === "undefined" ? 1 : window.devicePixelRatio || 1;
+  const grown = Math.min(1.1 * Math.max(vw, vh), 4000 / dpr) / Math.SQRT2;
+
   return (
     <>
       <div className="rt-portal-flood" />
-      <div className="rt-portal" style={{ left: x, top: y }}>
-        <div className="rt-portal-spin">
-          <Portal seed={seed} arms={7} animated={false} className="w-full" />
-        </div>
+      <div
+        className="rt-portal"
+        style={cssVars({
+          left: x,
+          top: y,
+          width: size,
+          "--rt-grow": (grown / size).toFixed(3),
+          "--rt-dx": `${Math.round(vw / 2 - x)}px`,
+          "--rt-dy": `${Math.round(vh / 2 - y)}px`,
+        })}
+      >
+        <Portal seed={seed} arms={7} animated={false} halo={false} className="w-full" />
       </div>
     </>
   );

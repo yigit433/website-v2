@@ -9,14 +9,19 @@ type Props = {
   /** Spin the arms and rims inside the SVG. Turn off for very large portals,
       where rotating the whole element is far cheaper. */
   animated?: boolean;
+  /** Draw the soft glow around the rim. Without it the drawing is cropped to
+      the rim, so the portal itself fills the element. */
+  halo?: boolean;
   className?: string;
 };
 
 const round = (n: number) => Math.round(n * 10) / 10;
 
-/** One spiral arm winding out from the centre, as a polyline path. */
+/** One spiral arm winding out from the centre, as a polyline path. Enough
+    steps that it still looks curved when the route transition blows the
+    portal up to cover the screen. */
 function spiralArm(startAngle: number, turn: number, rStart: number, rEnd: number) {
-  const steps = 18;
+  const steps = 48;
   let d = "";
   for (let i = 0; i <= steps; i++) {
     const t = i / steps;
@@ -27,12 +32,16 @@ function spiralArm(startAngle: number, turn: number, rStart: number, rEnd: numbe
   return d;
 }
 
-/** One layer of the portal: a full-size SVG stacked on the others. */
-function Layer({ spin, children }: { spin?: string; children: ReactNode }) {
+/** One layer of the portal: a full-size SVG stacked on the others. The spin
+    goes on a wrapping <div>: Chrome won't run a transform animation on an
+    <svg> element on the compositor, only on HTML elements. */
+function Layer({ viewBox, spin, children }: { viewBox: string; spin?: string; children: ReactNode }) {
   return (
-    <svg viewBox="0 0 200 200" className={`absolute inset-0 h-full w-full overflow-visible ${spin ?? ""}`}>
-      {children}
-    </svg>
+    <div className={`absolute inset-0 ${spin ?? ""}`}>
+      <svg viewBox={viewBox} className="h-full w-full overflow-visible">
+        {children}
+      </svg>
+    </div>
   );
 }
 
@@ -40,11 +49,11 @@ function Layer({ spin, children }: { spin?: string; children: ReactNode }) {
  * A swirling green portal: a glowing halo, a wobbly rim and spiral arms that
  * keep turning (CSS, paused for reduced motion).
  *
- * Each moving part is its own stacked <svg> that rotates as a whole. Rotating
- * an element is done by the GPU compositor; rotating shapes *inside* one SVG
- * would make the browser repaint the whole SVG on every frame.
+ * Each moving part is its own stacked <svg> whose wrapper rotates as a whole.
+ * Rotating an HTML element is done by the GPU compositor; rotating shapes
+ * *inside* one SVG would make the browser repaint the whole SVG every frame.
  */
-export default function Portal({ seed = 1, arms = 6, animated = true, className = "w-40" }: Props) {
+export default function Portal({ seed = 1, arms = 6, animated = true, halo = true, className = "w-40" }: Props) {
   const rand = seeded(seed);
   // useId output may contain characters that break url(#…) references.
   const uid = useId().replace(/[^a-zA-Z0-9_-]/g, "");
@@ -56,20 +65,24 @@ export default function Portal({ seed = 1, arms = 6, animated = true, className 
     light: i % 2 === 0,
   }));
   const spin = (name: string) => (animated ? name : undefined);
+  // The rim reaches at most 72 × 1.06 + half its 4px stroke ≈ 78.3 from the centre.
+  const viewBox = halo ? "0 0 200 200" : "21 21 158 158";
 
   return (
     <div aria-hidden="true" className={`relative aspect-square ${className}`}>
-      <Layer>
-        <defs>
-          <radialGradient id={`${uid}-halo`}>
-            <stop offset="55%" stopColor="var(--portal-bright)" stopOpacity="0.55" />
-            <stop offset="100%" stopColor="var(--portal-bright)" stopOpacity="0" />
-          </radialGradient>
-        </defs>
-        <circle cx="100" cy="100" r="99" fill={`url(#${uid}-halo)`} />
-      </Layer>
+      {halo && (
+        <Layer viewBox={viewBox}>
+          <defs>
+            <radialGradient id={`${uid}-halo`}>
+              <stop offset="55%" stopColor="var(--portal-bright)" stopOpacity="0.55" />
+              <stop offset="100%" stopColor="var(--portal-bright)" stopOpacity="0" />
+            </radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="99" fill={`url(#${uid}-halo)`} />
+        </Layer>
+      )}
 
-      <Layer spin={spin("portal-wobble")}>
+      <Layer viewBox={viewBox} spin={spin("portal-wobble")}>
         <defs>
           <radialGradient id={`${uid}-body`}>
             <stop offset="0%" stopColor="#f6ffdc" />
@@ -81,7 +94,7 @@ export default function Portal({ seed = 1, arms = 6, animated = true, className 
         <path d={rim} fill={`url(#${uid}-body)`} stroke="#c9f76a" strokeWidth="4" />
       </Layer>
 
-      <Layer spin={spin("portal-swirl")}>
+      <Layer viewBox={viewBox} spin={spin("portal-swirl")}>
         <g fill="none" strokeLinecap="round">
           {spirals.map((s, i) => (
             <path
@@ -95,7 +108,7 @@ export default function Portal({ seed = 1, arms = 6, animated = true, className 
         </g>
       </Layer>
 
-      <Layer spin={spin("portal-wobble-reverse")}>
+      <Layer viewBox={viewBox} spin={spin("portal-wobble-reverse")}>
         <path d={innerRim} fill="none" stroke="#e9ffb3" strokeOpacity="0.45" strokeWidth="2" />
         <circle cx="100" cy="100" r="13" fill="#fbfff0" opacity="0.9" />
       </Layer>

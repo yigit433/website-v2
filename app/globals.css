@@ -1132,9 +1132,10 @@ body::before {
 
 /* ── Rick and Morty art ───────────────────────────────────────────────── */
 
-/* Portal: arms swirl fast, the rims drift slowly the other way. Each is a
-   whole stacked <svg> (see Portal.tsx), so the compositor rotates it without
-   repainting. */
+/* Portal: arms swirl fast, the rims drift slowly the other way. Each spins
+   the HTML wrapper of a whole stacked <svg> (see Portal.tsx), so the
+   compositor rotates it without repainting. Keep these on HTML elements:
+   Chrome runs transform animations of <svg> elements on the main thread. */
 .portal-swirl {
   animation: portal-spin 9s linear infinite;
 }
@@ -1665,10 +1666,12 @@ body::before {
   }
 }
 
-/* Rick and Morty: a portal snaps open at the click and its light floods the
-   screen; on reveal the light fades and the portal closes. Only opacity and
-   transform animate, on layers no bigger than the viewport (a portal scaled up
-   to cover the screen was a ~190 MB layer at 2x and stuttered). */
+/* Rick and Morty: a portal snaps open at the click, then grows and drifts to
+   the middle until it fills the screen while its light floods in behind; on
+   reveal the light fades and the portal collapses. Only opacity and transform
+   animate, and even spinning the portal's box stays within 1.1× the
+   viewport's longer side: beyond 1.125×, Firefox and Zen move the animation
+   off the compositor and it stutters (sizes are worked out in TransitionArt). */
 .rt-portal-flood {
   position: absolute;
   inset: 0;
@@ -1690,37 +1693,60 @@ body::before {
   animation: rt-fade-out 0.45s ease-in both;
 }
 
+/* One element carries every transform: the static grow scale, the opening
+   (transform + translate) and the endless spin (rotate). */
 .rt-portal {
+  --rt-centre: calc(-50% + var(--rt-dx, 0px)) calc(-50% + var(--rt-dy, 0px));
   position: absolute;
-  width: min(90vmin, 760px);
   translate: -50% -50%;
+  /* The keyframes below scale from 0 to 1 on top of this grow scale. */
+  scale: var(--rt-grow, 1);
   will-change: transform;
-  animation: rt-portal-in 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation:
+    rt-portal-in 0.6s both,
+    rt-portal-turn 4s linear infinite;
 }
 
-.rt-portal-spin {
-  animation: portal-spin 4s linear infinite;
-}
-
+/* Same spin animation name, so the turning carries on instead of restarting. */
 .route-transition[data-phase="reveal"] .rt-portal {
-  animation: rt-portal-out 0.6s cubic-bezier(0.6, 0, 0.2, 1) both;
+  animation:
+    rt-portal-out 0.6s cubic-bezier(0.6, 0, 0.2, 1) both,
+    rt-portal-turn 4s linear infinite;
 }
 
-@keyframes rt-portal-in {
-  from {
-    transform: scale(0) rotate(-200deg);
-  }
+@keyframes rt-portal-turn {
   to {
+    rotate: 360deg;
+  }
+}
+
+/* Two beats: the portal snaps open at the click at about its normal size,
+   then grows and drifts to the middle of the screen. */
+@keyframes rt-portal-in {
+  0% {
+    transform: scale(0) rotate(-200deg);
+    translate: -50% -50%;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  45% {
+    transform: scale(0.42) rotate(-70deg);
+    translate: -50% -50%;
+    animation-timing-function: cubic-bezier(0.55, 0, 0.3, 1);
+  }
+  100% {
     transform: scale(1) rotate(0deg);
+    translate: var(--rt-centre);
   }
 }
 
 @keyframes rt-portal-out {
   from {
     transform: scale(1) rotate(0deg);
+    translate: var(--rt-centre);
   }
   to {
     transform: scale(0) rotate(220deg);
+    translate: var(--rt-centre);
   }
 }
 

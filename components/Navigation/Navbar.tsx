@@ -58,7 +58,11 @@ const Navbar = () => {
             <BloodDrop className="skin-blood w-3 h-4" />
             <SmileyMark className="skin-mentalist w-[18px] h-[18px]" />
             <FlaskConical className="skin-chem w-[18px] h-[18px] text-[color:var(--accent)]" strokeWidth={2} />
-            <PortalMark className="skin-portal portal-mark-spin w-[18px] h-[18px]" />
+            {/* Spun on a wrapper: Chrome only runs transform animations of
+                HTML elements, not <svg>, on the compositor. */}
+            <span className="skin-portal portal-mark-spin inline-flex">
+              <PortalMark className="w-[18px] h-[18px]" />
+            </span>
             {Config.siteName}
           </h1>
 
