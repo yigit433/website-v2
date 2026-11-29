@@ -17,7 +17,9 @@ export default function CaseStudy({ caseStudy }: { caseStudy: CaseStudyData }) {
   const blocks: Block[] = [
     { num: "01", labelKey: "problemTitle", contentKey: caseStudy.problemKey },
     { num: "02", labelKey: "approachTitle", contentKey: caseStudy.approachKey },
-    { num: "03", labelKey: "outcomeTitle", contentKey: caseStudy.outcomeKey },
+    ...(caseStudy.outcomeKey
+      ? [{ num: "03", labelKey: "outcomeTitle", contentKey: caseStudy.outcomeKey } as const]
+      : []),
   ];
 
   return (
