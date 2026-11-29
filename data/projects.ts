@@ -3,7 +3,8 @@ export type Milestone = { date: string; labelKey: string };
 export type CaseStudy = {
   problemKey: string;
   approachKey: string;
-  outcomeKey: string;
+  /** Left out when there is nothing measured to report yet. */
+  outcomeKey?: string;
 };
 
 export type Project = {
@@ -19,9 +20,107 @@ export type Project = {
   milestones: Milestone[];
   featured?: boolean;
   caseStudy?: CaseStudy;
+  /** Built at a company rather than on my own; shown next to the year. */
+  company?: string;
 };
 
+const MEYA = "Meya Teknoloji";
+
 export const projects: Project[] = [
+  {
+    title: "Meya Teknoloji",
+    slug: "meya-teknoloji",
+    descriptionKey: "meyaTeknoloji",
+    detailDescriptionKey: "meyaTeknolojiDetail",
+    technologies: ["Next.js", "React", "PostgreSQL", "Docker"],
+    image: "/projects/meya-teknoloji/home.jpg",
+    buttons: [{ nameKey: "visitSite", to: "https://meyateknoloji.com" }],
+    screenshots: [
+      "/projects/meya-teknoloji/home.jpg",
+      "/projects/meya-teknoloji/solutions.jpg",
+      "/projects/meya-teknoloji/projects.jpg",
+      "/projects/meya-teknoloji/about.jpg",
+    ],
+    startDate: "2026-10",
+    milestones: [],
+    company: MEYA,
+  },
+  {
+    title: "Meya Canvas",
+    slug: "meya-canvas",
+    descriptionKey: "meyaCanvas",
+    detailDescriptionKey: "meyaCanvasDetail",
+    technologies: ["Next.js", "React", "PostgreSQL", "Docker"],
+    image: "/projects/meya-canvas/panel.jpg",
+    buttons: [{ nameKey: "meyaPage", to: "https://meyateknoloji.com/projects/meya-canvas" }],
+    screenshots: [
+      "/projects/meya-canvas/panel.jpg",
+      "/projects/meya-canvas/site-home.jpg",
+      "/projects/meya-canvas/site-solutions.jpg",
+      "/projects/meya-canvas/site-projects.jpg",
+      "/projects/meya-canvas/site-about.jpg",
+    ],
+    startDate: "2026-10",
+    milestones: [],
+    caseStudy: {
+      problemKey: "meyaCanvasProblem",
+      approachKey: "meyaCanvasApproach",
+    },
+    company: MEYA,
+  },
+  {
+    title: "Meyacove",
+    slug: "meyacove",
+    descriptionKey: "meyacove",
+    detailDescriptionKey: "meyacoveDetail",
+    technologies: [],
+    image: "/projects/meyacove/cover.jpg",
+    buttons: [{ nameKey: "meyaPage", to: "https://meyateknoloji.com/projects/meyacove" }],
+    screenshots: [
+      "/projects/meyacove/cover.jpg",
+      "/projects/meyacove/inbox.jpg",
+      "/projects/meyacove/calendar.jpg",
+      "/projects/meyacove/inbox-dark.jpg",
+      "/projects/meyacove/admin.jpg",
+      "/projects/meyacove/domain.jpg",
+      "/projects/meyacove/archive.jpg",
+      "/projects/meyacove/tenants.jpg",
+    ],
+    startDate: "2026-11",
+    milestones: [],
+    caseStudy: {
+      problemKey: "meyacoveProblem",
+      approachKey: "meyacoveApproach",
+    },
+    company: MEYA,
+  },
+  {
+    title: "Kasave",
+    slug: "kasave",
+    descriptionKey: "kasave",
+    detailDescriptionKey: "kasaveDetail",
+    technologies: ["Flutter", "Next.js"],
+    image: "/projects/kasave/cover.jpg",
+    buttons: [
+      { nameKey: "visitSite", to: "https://kasave.vercel.app/" },
+      { nameKey: "meyaPage", to: "https://meyateknoloji.com/projects/kasave" },
+    ],
+    screenshots: [
+      "/projects/kasave/cover.jpg",
+      "/projects/kasave/home.jpg",
+      "/projects/kasave/features.jpg",
+      "/projects/kasave/app.jpg",
+      "/projects/kasave/faq.jpg",
+      "/projects/kasave/contact.jpg",
+    ],
+    startDate: "2026-10",
+    milestones: [],
+    caseStudy: {
+      problemKey: "kasaveProblem",
+      approachKey: "kasaveApproach",
+    },
+    company: MEYA,
+  },
   {
     title: "Pickin.co",
     slug: "pickin",

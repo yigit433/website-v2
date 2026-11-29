@@ -73,6 +73,7 @@ export default function ProjectCard({ project, index, wide = false, selectedTech
         <div className="flex items-center justify-between gap-3">
           <span className="text-xs font-medium tabular tracking-wide text-[color:var(--muted-foreground)]">
             {project.startDate.slice(0, 4)}
+            {project.company && ` · ${project.company}`}
           </span>
           {project.featured && (
             <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-medium text-[color:var(--accent)] bg-[color:var(--accent-soft)] border border-[color:var(--accent-ring)]">
@@ -91,26 +92,28 @@ export default function ProjectCard({ project, index, wide = false, selectedTech
           {t(`descriptions.${project.descriptionKey}`)}
         </p>
 
-        <div className="mt-5 flex flex-wrap gap-1.5">
-          {project.technologies.map((tech) => {
-            const active = selectedTechs.includes(tech);
-            return (
-              <button
-                key={tech}
-                type="button"
-                onClick={() => onToggleTech(tech)}
-                aria-pressed={active}
-                className={`px-2.5 py-1 rounded-md border text-xs font-medium transition-colors ${
-                  active
-                    ? "border-[color:var(--accent-ring)] bg-[color:var(--accent-soft)] text-[color:var(--foreground)]"
-                    : "border-[color:var(--card-border)] text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)]"
-                }`}
-              >
-                {tech}
-              </button>
-            );
-          })}
-        </div>
+        {project.technologies.length > 0 && (
+          <div className="mt-5 flex flex-wrap gap-1.5">
+            {project.technologies.map((tech) => {
+              const active = selectedTechs.includes(tech);
+              return (
+                <button
+                  key={tech}
+                  type="button"
+                  onClick={() => onToggleTech(tech)}
+                  aria-pressed={active}
+                  className={`px-2.5 py-1 rounded-md border text-xs font-medium transition-colors ${
+                    active
+                      ? "border-[color:var(--accent-ring)] bg-[color:var(--accent-soft)] text-[color:var(--foreground)]"
+                      : "border-[color:var(--card-border)] text-[color:var(--muted-foreground)] hover:text-[color:var(--foreground)] hover:border-[color:var(--accent-ring)]"
+                  }`}
+                >
+                  {tech}
+                </button>
+              );
+            })}
+          </div>
+        )}
 
         <div className="mt-auto pt-6 flex flex-wrap items-center justify-between gap-3">
           <Link

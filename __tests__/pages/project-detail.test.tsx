@@ -97,4 +97,15 @@ describe("ProjectDetailClient", () => {
       expect(screen.getByLabelText("closeGallery")).toBeInTheDocument();
     }
   });
+
+  it("shows only the case study blocks it has", () => {
+    render(
+      <ProjectDetailClient
+        project={{ ...mockProject, caseStudy: { problemKey: "p", approachKey: "a" } }}
+      />
+    );
+    expect(screen.getByText("caseStudy.problemTitle")).toBeInTheDocument();
+    expect(screen.getByText("caseStudy.approachTitle")).toBeInTheDocument();
+    expect(screen.queryByText("caseStudy.outcomeTitle")).not.toBeInTheDocument();
+  });
 });
