@@ -9,9 +9,6 @@ export const metadata: Metadata = {
   },
   description:
     "Portfolio of Yiğit Efe Avcı — a full-stack developer building web products with Next.js, Go, and Python.",
-  icons: {
-    icon: "/favicon.ico",
-  },
 };
 
 export default function RootLayout({
